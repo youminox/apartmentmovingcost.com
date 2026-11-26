@@ -1,0 +1,233 @@
+{
+  "slug": "2nd-floor-walk-up-1-flight-moving-cost",
+  "pillar": "walk-up-stairs-and-elevator-moving-costs",
+  "path": "/walk-up-stairs-and-elevator-moving-costs/2nd-floor-walk-up-1-flight-moving-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "per flight fee 2nd floor walk up 1 flight a1",
+  "title": "2nd-Floor Walk-Up (1 Flight of Stairs) Moving Cost: Per-Flight & Hourly Surcharges",
+  "seoTitle": "2nd-Floor Walk-Up (1 Flight) Moving Cost: Per-Flight & Hourly Fees",
+  "metaDescription": "2nd-floor walk-up (1 flight) moving costs add $55–$95 flat or $65–$175 in hourly stair labor. Compare local totals in our apartment moving cost calculator.",
+  "excerpt": "A single 12-to-16-step flight on a 2nd-floor walk-up apartment adds $118 to $390 to a local full-service move depending on crew size and tariff structure. Learn how US movers split flat per-flight stair fees ($55–$95) from extra hourly carry labor.",
+  "quickAnswer": "A 2nd-floor walk-up (1 flight of stairs, typically 12–16 steps) adds $55–$95 in flat per-flight stair fees plus 0.5 to 1.0 extra hours of crew carry time ($63–$295 depending on a 2- to 4-mover crew), creating a combined walk-up surcharge of $118–$390 on a local move under 15 miles. Full-service 2nd-floor walk-up moves total $758–$1,340 for a studio, $940–$1,800 for a 1-bedroom, and $1,413–$2,708 for a 2-bedroom when you pack yourself, compared to $136–$388 for a DIY rental truck plus boxes.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic editorial shot of two US residential movers in dark work shirts using webbed lifting straps to carry a blanket-wrapped oak dresser down one wooden flight of interior stairs inside a sunlit brick 2nd-floor walk-up apartment building, shot from the ground-floor vestibule looking upward at a 35-degree angle with crisp window daylight, zero text or logos",
+    "alt": "Two movers using lifting straps to carry a padded dresser down one flight of stairs in a 2nd-floor walk-up apartment"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How US Moving Companies Price a 2nd-Floor Walk-Up (1 Flight of Stairs)"
+    },
+    {
+      "type": "p",
+      "text": "Unlike ground-floor units where movers roll four or five stacked boxes straight out the threshold on 4-wheel dollies, a 2nd-floor walk-up forces crews to break dolly stacks at the top landing and hand-carry furniture and cartons down 12 to 16 steps. US residential carriers price that extra physical bottleneck using two separate mechanisms: a flat per-flight stair surcharge ($55–$95 nationally, often marketed as $50–$90 per flight) and the extra hourly clock time (0.5 to 1.0 additional hours) required to complete the carry."
+    },
+    {
+      "type": "p",
+      "text": "Because local intracity apartment moves are primarily billed by the hour—ranging from $125–$165/hr for a 2-mover studio crew up to $220–$295/hr for a 4-mover 3-bedroom crew, plus a standard 1.0-hour depot travel fee—the hourly time penalty alone adds $63–$165 on a studio, $65–$175 on a 1-bedroom, and $88–$235 on a 2-bedroom. When a carrier also assesses a $55–$95 flat stair fee on top of hourly billing, your true cost for that single flight jumps to $118–$330 for most 1- and 2-bedroom renters."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Hidden Exterior-Stoop Flight Trap",
+      "text": "In brownstones, rowhouses, and garden-style apartments from Boston and Chicago to San Francisco, an elevated exterior front stoop of 6 to 8 granite or concrete steps sits outside the lobby door before the interior staircase even begins. Many moving company tariffs define any continuous rise of 7 or more steps as a full flight—meaning a '2nd-floor' walk-up with a tall entry stoop is frequently billed as 2 flights ($110–$190 flat) rather than 1."
+    },
+    {
+      "type": "h2",
+      "text": "Full Cost Breakdown: Ground Floor vs. 2nd-Floor Walk-Up Across Apartment Sizes"
+    },
+    {
+      "type": "p",
+      "text": "The table below benchmarks a standard local move under 15 miles (12-mile average) across studio, 1-bedroom, 2-bedroom, and 3-bedroom apartments. Labor includes each crew's standard 1.0-hour travel fee, transportation covers the $75–$145 local mover truck charge, and packing materials reflect a DIY box kit (vs. full mover-supplied packing, which adds $115 to $850+ depending on apartment size)."
+    },
+    {
+      "type": "table",
+      "caption": "2nd-Floor Walk-Up (1 Flight) Local Move Cost vs. Ground Floor Baseline (<15 Miles, DIY-Packed Boxes)",
+      "headers": [
+        "Apartment Size & Volume",
+        "Crew & Hourly Rate",
+        "Ground Floor Hours & Total",
+        "Walk-Up Extra Time & Flat Fee",
+        "Walk-Up Labor + Truck + Materials",
+        "2nd-Floor Walk-Up Total Range"
+      ],
+      "rows": [
+        [
+          "Studio (250 cu ft / 2,000 lbs)",
+          "2 Movers ($125–$165/hr)",
+          "4.0–5.0 hrs | $640–$1,080",
+          "+0.5–1.0 hr ($63–$165) + $55–$95",
+          "$563–$990 Labor + $75–$145 Truck + $65–$110 Kit",
+          "$758 – $1,340 (+$118–$260 vs. ground)"
+        ],
+        [
+          "1-Bedroom (420 cu ft / 3,200 lbs)",
+          "2 Movers ($130–$175/hr)",
+          "5.0–7.0 hrs | $820–$1,530",
+          "+0.5–1.0 hr ($65–$175) + $55–$95",
+          "$715–$1,400 Labor + $75–$145 Truck + $95–$160 Kit",
+          "$940 – $1,800 (+$120–$270 vs. ground)"
+        ],
+        [
+          "2-Bedroom (680 cu ft / 5,400 lbs)",
+          "3 Movers ($175–$235/hr)",
+          "6.0–8.5 hrs | $1,270–$2,378",
+          "+0.5–1.0 hr ($88–$235) + $55–$95",
+          "$1,138–$2,233 Labor + $75–$145 Truck + $145–$235 Kit",
+          "$1,413 – $2,708 (+$143–$330 vs. ground)"
+        ],
+        [
+          "3-Bedroom (980 cu ft / 7,800 lbs)",
+          "4 Movers ($220–$295/hr)",
+          "7.5–10.5 hrs | $1,930–$3,573",
+          "+0.5–1.0 hr ($110–$295) + $55–$95",
+          "$1,760–$3,393 Labor + $75–$145 Truck + $205–$330 Kit",
+          "$2,095 – $3,963 (+$165–$390 vs. ground)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you add full mover packing on top of a DIY box budget, materials and packing labor rise from $65–$110 to $180–$320 on a studio, $95–$160 to $290–$520 on a 1-bedroom, $145–$235 to $460–$820 on a 2-bedroom, and $205–$330 to $680–$1,180 on a 3-bedroom. Moving 15 to 50 miles across a metro area also increases the carrier's transportation fee from $75–$145 to $140–$260."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing the Four Stair Billing Models Used by US Movers"
+    },
+    {
+      "type": "p",
+      "text": "Not every moving estimate shows a line item labeled '2nd-floor stair fee.' Whether you are reviewing a local non-binding hourly estimate, a state-regulated tariff (such as California's Double Drive Time rules), or an interstate FMCSA binding quote, you will encounter one of four billing structures:"
+    },
+    {
+      "type": "table",
+      "caption": "How Four Carrier Tariff Models Price a Single Flight of Stairs on a 1-Bedroom Move",
+      "headers": [
+        "Carrier Billing Structure",
+        "Typical Upfront Stair Line Item",
+        "Hidden Hourly Clock Impact",
+        "Combined 1BR Stair Cost",
+        "Best Renter Strategy"
+      ],
+      "rows": [
+        [
+          "Hourly-Only (First Flight Waived)",
+          "$0 flat fee on 2nd floor",
+          "+0.5–1.0 hr @ $130–$175/hr",
+          "$65 – $175",
+          "Pre-stage boxes near door to keep delay near 30 mins"
+        ],
+        [
+          "Hourly + Flat Flight Surcharge",
+          "$55–$95 per flight",
+          "+0.5–1.0 hr @ $130–$175/hr",
+          "$120 – $270",
+          "Request whether the flat fee covers both origin and destination"
+        ],
+        [
+          "Interstate Weight / Flat-Rate Tariff",
+          "$55–$95 per flight per address",
+          "Baked into binding quote",
+          "$55–$95 (1 end) or $110–$190 (2 ends)",
+          "Verify flight count in writing under FMCSA binding rules"
+        ],
+        [
+          "Per-Item Heavy Stair Tariff",
+          "$25–$75 per oversized piece",
+          "Applies to safes, upright pianos, Pelotons",
+          "$75 – $160+ above base stair fee",
+          "Disclose heavy appliances and king frames before booking"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Stacked Surcharges That Multiply 2nd-Floor Walk-Up Bills"
+    },
+    {
+      "type": "p",
+      "text": "A 1-flight walk-up rarely exists in isolation inside dense apartment complexes. Three adjacent access conditions frequently stack onto your invoice on move day:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Long-carry fee ($65–$135): When street parking, fire lanes, or gated courtyards force the moving truck more than 75 feet from the stairwell entrance, crews bill a long-carry surcharge alongside extra walking minutes.",
+        "Destination 2nd-floor walk-up (doubles the penalty): Moving out of a 2nd-floor walk-up into another 2nd-floor walk-up applies two stair carry cycles—adding 1.0 to 2.0 total hours and $110 to $190 if flat fees apply at each address.",
+        "Large sectional and king bed disassembly ($60–$130): Tight 90-degree 2nd-floor stairwell landings often prevent intact queen/king bed rails or 3-piece sectionals from pivoting cleanly, requiring crew wrench work before descending.",
+        "Heavy appliances and fitness gear ($75–$160): Front-loading washer/dryer pairs, commercial ellipticals, and spin bikes carry separate heavy-handling stair surcharges when hoisted down narrow treads."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check Both Apartment Leases for COI & Stairway Deposit Rules",
+      "text": "Even walk-up buildings owned by larger property managers frequently demand a Certificate of Insurance (COI) naming the landlord as an additional insured ($1M general liability plus workers' compensation) and charge $100–$300 refundable damage deposits against scuffed stairwell drywall or broken wooden balusters."
+    },
+    {
+      "type": "h2",
+      "text": "DIY Straps and Tie-Down Specs That Eliminate Mover Stair Fees"
+    },
+    {
+      "type": "p",
+      "text": "If you decide to rent a 10-ft to 15-ft box truck ($20–$40 daily base plus $0.99–$1.49 per local mile and ~$3.55/gallon fuel at 10 mpg) instead of paying $940–$1,800 for a full-service 1-bedroom walk-up crew, having purpose-built stair webbing and cargo restraint hardware prevents both back strain and truck-transit shifting:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair up with 2-person forearm lifting straps for dressers and sofas",
+          "text": "Using Forearm Forklift 2-Person Furniture Lifting & Moving Straps (9 ft 4 in adjustable webbing, 800 lb rated for two movers) shifts up to 66% of dresser or appliance weight off your lower back and onto your legs, keeping your arms balanced through narrow 2nd-floor stairwell turns."
+        },
+        {
+          "name": "Add a single-person carry sling for awkward solo box or rug runs",
+          "text": "A Single-Person Box & Mattress Carry Handle Webbing Strap (6 ft adjustable webbing rated for 200 lb single-user carries) lets one helper wrap rolled area rugs or wide 32-ECT medium cartons cleanly without pinching fingers against stair handrails."
+        },
+        {
+          "name": "Anchor wooden rub rails inside the rental truck with heavy ratchet straps",
+          "text": "Once items clear the stairs, lock dresser tiers and mattress stacks to U-Haul or Penske wooden rub rails and E-track slots using E-Track & Rental Truck Wood-Rail Cargo Tie-Down Ratchet Straps (2 in x 16 ft 4-pack, 1,467 lb working load limit and 4,400 lb break strength)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to compare exact numbers for your floor, apartment size, and mileage? Run your move through the Apartment Moving Cost Calculator or test DIY truck savings in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do movers charge a stair fee for the 2nd floor if there is only one flight?",
+      "a": "Many US local movers waive a separate flat fee on the first flight above ground (billing only the extra 0.5 to 1.0 hours on the clock), while others charge a flat $55–$95 per-flight fee in addition to hourly labor. Interstate binding tariffs almost always list a $55–$95 stairway fee per flight."
+    },
+    {
+      "q": "How is a 1-hour travel fee calculated alongside a 2nd-floor stair surcharge?",
+      "a": "Most local moving companies add a flat 1.0-hour travel charge to cover drive time between their truck depot and your origin/destination addresses. That 1.0-hour travel charge is billed at your crew's hourly rate ($130–$175/hr for 2 movers) separately from any $55–$95 stair fee or on-site loading hours."
+    },
+    {
+      "q": "What is the difference between FMCSA binding and non-binding estimates for walk-up apartments?",
+      "a": "Under Federal Motor Carrier Safety Administration (FMCSA) rules for interstate moves, a binding estimate guarantees your total price—including disclosed stair flights—as long as you do not add undisclosed items or extra flights on move day. A non-binding estimate reflects actual weight and on-site access conditions, meaning unlisted stairs can raise your final bill."
+    },
+    {
+      "q": "Are California walk-up moving hours billed differently because of Double Drive Time (DDT)?",
+      "a": "Yes. California moving regulations require licensed intrastate carriers to double the actual driving time between your origin and destination (Double Drive Time) in place of a flat travel fee on moves over 100 minutes or under state tariff rules, while on-site stair carry time is still billed continuously at the hourly crew rate."
+    },
+    {
+      "q": "Do movers require heavy 85-lb quilted blankets and 5-mil mattress bags for a 1-flight walk-up?",
+      "a": "Professional crews routinely wrap wood dressers in 72x80-inch quilted pads (up to 85 lb per dozen density) to protect painted banisters and drywall corners on tight turns, and they strongly recommend sealing mattresses in 5-mil or 6-mil polyethylene bags so fabric never drags across dusty lobby stairs."
+    }
+  ],
+  "amazonProductIds": [
+    "forearm-forklift-2-person-furniture-lifting-and-moving-straps-80",
+    "e-track-and-rental-truck-wood-rail-cargo-tie-down-ratchet-straps",
+    "single-person-box-and-mattress-carry-handle-webbing-strap-with-c"
+  ],
+  "related": [
+    "/walk-up-stairs-and-elevator-moving-costs/",
+    "/walk-up-stairs-and-elevator-moving-costs/2nd-floor-walk-up-1-flight-1-bedroom-time-and-cost/",
+    "/walk-up-stairs-and-elevator-moving-costs/2nd-floor-walk-up-1-flight-2-bedroom-crew-size-guide/",
+    "/walk-up-stairs-and-elevator-moving-costs/2nd-floor-walk-up-1-flight-diy-vs-hiring-movers/",
+    "/moving-dollies-straps-and-sliders/best-solo-mover-tool-kit-lifter-bar-sliders-and-cart/"
+  ]
+}

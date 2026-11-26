@@ -1,0 +1,191 @@
+{
+  "slug": "peak-season-tariff-rates-may-15-to-september-15",
+  "pillar": "moving-quotes-insurance-and-hidden-fees",
+  "path": "/moving-quotes-insurance-and-hidden-fees/peak-season-tariff-rates-may-15-to-september-15/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "peak season tariff rate table",
+  "title": "How Regulated Peak-Season Tariffs (May 15–Sept 15) Raise Base Rates",
+  "seoTitle": "Peak-Season Tariff Rates (May 15–Sept 15): Moving Cost Breakdown",
+  "metaDescription": "See how May 15–Sept 15 peak-season tariff rates raise interstate apartment moves 15%–30% ($1,950–$6,800 full-service vs $950–$3,450 DIY). Run the calculator.",
+  "excerpt": "Between May 15 and September 15, US moving carriers switch to published peak-season tariff tables and slash bottom-line discounts by 5 to 12 points. Understand how summer tariffs reshape interstate and local apartment rates—and how to trim hundreds off a summer move.",
+  "quickAnswer": "From May 15 to September 15, peak-season tariff tables raise full-service apartment moving rates by 15% to 30% (and up to 35% on end-of-month weekends). On a 600-mile interstate move, a 1-bedroom (3,200 lbs) rises from $2,415–$3,920 off-peak to roughly $2,825–$4,980 in summer, compared to $940–$1,390 off-peak or $1,120–$1,740 in peak season for a 12- to 15-foot DIY rental truck.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic bright summer afternoon scene inside a sunlit US one-bedroom apartment with a wrapped fabric sofa inside a clear 4-mil plastic moving cover, neatly taped corrugated cartons marked with bright color-coded room stickers, and a pistol-grip tape dispenser resting on a moving box near open windows overlooking leafy summer trees, warm natural sunlight, editorial documentary style, no text, no words, no logos, no watermarks",
+    "alt": "Summer apartment move staging with plastic-wrapped couch, sealed cartons, and color-coded room sorting stickers"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Triggers the May 15–September 15 Peak-Season Tariff Table"
+    },
+    {
+      "type": "p",
+      "text": "More than 60% of all US residential relocations occur during the 123-day window between May 15 and September 15, driven by college lease turnovers, K–12 school breaks, and military PCS transfer cycles. To manage finite tractor-trailer capacity and vetted crew availability, interstate van lines and state-regulated carriers maintain two distinct rate schedules inside their official tariff books: a Non-Peak (October 1–May 14) table and a Peak-Season (May 15–September 15) table."
+    },
+    {
+      "type": "p",
+      "text": "Peak-season pricing hits apartment renters through a double mechanism. First, the published base linehaul rates (per hundredweight and mileage bracket) step up by roughly 8% to 15% automatically on May 15. Second, carriers tighten their 'bottom-line discount' off the master tariff—shrinking typical winter discounts of 60%–65% down to 48%–55% in June, July, and August. Combined, those two adjustments push net out-of-pocket bills 15% to 30% higher on standard mid-week dates and up to 35% higher around May 31, June 30, July 31, and August 31 lease expirations."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "FMCSA Tariff Transparency Requirement",
+      "text": "Interstate carriers are no longer required to file tariffs with a federal rate board, but under 49 CFR 375.213 and 49 U.S.C. 13702 they MUST maintain a written tariff available for shipper inspection and apply the exact peak or off-peak table effective on your pickup date—not the date you requested the quote."
+    },
+    {
+      "type": "h2",
+      "text": "Off-Peak vs. Peak-Season Cost Comparison by Apartment Size (600-Mi Interstate)"
+    },
+    {
+      "type": "p",
+      "text": "Using national baseline benchmarks for a 600-mile interstate move ($0.42–$0.64/lb plus $780–$1,350 transport off-peak, plus mover packing materials of $180–$820), the table below illustrates how a typical 18%–28% peak-season tariff lift changes full-service totals versus one-way DIY rental trucks (which also see 15%–25% summer one-way mileage surges on popular outbound corridors, assuming $3.55/gal fuel at 10 mpg)."
+    },
+    {
+      "type": "table",
+      "caption": "600-Mile Interstate Move: Off-Peak vs. May 15–Sept 15 Peak-Season Totals",
+      "headers": [
+        "Apartment Size & Weight",
+        "Off-Peak Full-Service (Linehaul + Transport + Pack)",
+        "Peak-Season Full-Service (+18%–28% Tariff Lift)",
+        "Off-Peak DIY Truck + Fuel + Supplies",
+        "Peak-Season DIY Truck (+15%–25% Summer Demand)"
+      ],
+      "rows": [
+        [
+          "Studio (2,000 lb / 250 cu ft)",
+          "$1,800–$2,950",
+          "$2,125–$3,775",
+          "$806–$1,103 (10-ft truck)",
+          "$920–$1,360 (10-ft truck)"
+        ],
+        [
+          "1-Bedroom (3,200 lb / 420 cu ft)",
+          "$2,414–$3,918",
+          "$2,850–$5,015",
+          "$926–$1,261 (12–15 ft truck)",
+          "$1,060–$1,555 (12–15 ft truck)"
+        ],
+        [
+          "2-Bedroom (5,400 lb / 680 cu ft)",
+          "$3,508–$5,626",
+          "$4,140–$7,200",
+          "$1,066–$1,465 (15–20 ft truck)",
+          "$1,225–$1,810 (15–20 ft truck)"
+        ],
+        [
+          "3-Bedroom (7,800 lb / 980 cu ft)",
+          "$4,736–$7,522",
+          "$5,590–$9,630",
+          "$1,228–$1,701 (20–26 ft truck)",
+          "$1,410–$2,100 (20–26 ft truck)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On local in-town moves under 15 miles, hourly crew rates follow a similar summer curve: a two-person crew billed at $130–$175/hr in winter (plus 1.0 travel hour) commonly climbs to $155–$215/hr on June and August Saturdays, while three-person 2-bedroom crews move from $175–$235/hr to $210–$285/hr. In California, local intrastate hourly moves also double drive time (DDT) between origin and destination, amplifying summer rate hikes when highway traffic slows transit."
+    },
+    {
+      "type": "h2",
+      "text": "How Peak-Season Accessorials and Building COI Deadlines Tighten"
+    },
+    {
+      "type": "p",
+      "text": "Linehaul is not the only line item that tightens during summer peak. Apartment access fees and carrier scheduling policies also become far less forgiving between May 15 and September 15:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Freight elevator bottlenecks: High-rise buildings booked solid on May 31 or August 31 strictly enforce 2- to 4-hour freight-elevator windows ($45–$95 staging fee). Missing your slot forces movers into shared passenger elevators ($85–$175) or incurs $150–$250/hr crew wait time.",
+        "Walk-up stair surcharges stay fixed or step up: Expect $55–$95 for 2nd-floor stairs, $110–$190 for 3rd-floor stairs, and $185–$340 for 4th- to 5th-floor walk-ups—plus heat-related fatigue that stretches hourly local moves by 15%–25%.",
+        "Longer interstate delivery spreads: A 600-mile regional move that delivers in 3–5 days in November often carries a 7- to 14-day spread in July, increasing the chance you need short-term lodging if your pickup date slips.",
+        "Stricter COI lead times: Insurance desks get backed up during summer peak. Request your building's required Certificate of Insurance wording 14 to 21 days early so you are not turned away at the loading dock."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "State-Regulated Peak Tariffs vs. Federal Deregulated Lanes"
+    },
+    {
+      "type": "p",
+      "text": "While federal interstate moves are governed by each carrier's private tariff book under FMCSA oversight, several states—including California (BHGS), New York (NYSDOT), Illinois, and Texas—maintain specific intrastate disclosure rules or maximum-rate ceilings. In California, for example, the Bureau of Household Goods and Services enforces a Maximum Rate Tariff (MAX 4) on distance moves and strict 'Not-to-Exceed' caps on local hourly moves, meaning a carrier cannot invent an arbitrary 'summer surge fee' that wasn't published in their written agreement before loading."
+    },
+    {
+      "type": "h2",
+      "text": "Five Proven Tactics to Cut 15%–25% Off a Peak-Season Apartment Move"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Shift pickup to May 10–14 or September 16–22 if lease flexibility exists",
+          "text": "Because tariff tables flip strictly by pickup date, moving just 48 hours before May 15—or negotiating a 3-day lease overlap past September 15—instantly restores off-peak base rates and larger carrier discounts."
+        },
+        {
+          "name": "Target mid-month Tuesdays and Wednesdays",
+          "text": "Even inside summer peak, demand plunges between the 6th and 22nd of the month. Mid-week pickups unlock better local hourly tiers and 4%–8% stronger interstate discounts than the final four days of any summer month."
+        },
+        {
+          "name": "Book 6 to 8 weeks ahead to lock binding capacity",
+          "text": "Major van lines allocate peak-season trailer space by booking timestamp. Reserving in late April for a late-June move secures higher discount tiers and avoids last-minute broker markups."
+        },
+        {
+          "name": "Self-pack efficiently to drop $290–$820 in summer packing labor",
+          "text": "Peak-season packer crews are the scarcest resource of all. Pack your own 1- or 2-bedroom apartment using a heavy-duty pistol-grip 2-inch tape gun, wrap fabric couches in a 4.0-mil clear poly sofa bag (fits up to 96 inches) to block summer humidity and truck dust, and apply high-contrast 3\"x2\" color-coded room labels so movers unload straight into the right bedrooms without burning hourly clock time."
+        },
+        {
+          "name": "Benchmark a hybrid DIY truck + 2-hour loading help",
+          "text": "Adding 2-hour local loading helpers ($170–$290) at each end to a 15-foot rental truck still undercuts peak-season full-service interstate tariffs by $1,200 to $2,800 on a 600-mile 1-bedroom relocation."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Date That Sets Your Tariff Rate",
+      "text": "In interstate moving tariffs, the physical pickup (loading) date—not the estimate date and not the delivery date—determines whether your shipment falls under the May 15–September 15 peak table. A quote signed May 2 for a May 18 pickup will always be billed at peak tariff rates."
+    },
+    {
+      "type": "cta",
+      "text": "Test how shifting your move date or switching to a DIY truck changes your summer budget—run your exact apartment size, mileage, and stair access in our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do moving companies use May 15 to September 15 as their exact peak-season dates?",
+      "a": "The May 15–September 15 window originates from historic interstate household goods tariff standards (formerly Tariff 400N) aligned with US school-year closures, university lease turnovers, and peak military relocation volume. Although individual carriers now publish their own tariffs, almost all major US van lines retain those exact cutoff dates."
+    },
+    {
+      "q": "Does booking in March lock in off-peak rates for a July pickup?",
+      "a": "No. Tariff rate tables are governed by the actual load date. Booking in March for a July move secures truck availability and often earns a better peak-season discount (e.g., 54% instead of 48% off tariff), but the base linehaul table will still be the May 15–September 15 peak schedule."
+    },
+    {
+      "q": "How much more does a 1-bedroom apartment move cost during summer peak?",
+      "a": "On a 600-mile interstate move (3,200 lbs), a 1-bedroom typically jumps from $2,415–$3,920 off-peak to $2,850–$5,015 during peak season—an increase of roughly $435 to $1,100 before stair or shuttle fees. On local under-15-mile moves, summer hourly rates add $25–$40 per hour to a 2-mover crew, or $125–$280 across a 5- to 7-hour move."
+    },
+    {
+      "q": "Do rental truck companies also raise prices between May 15 and September 15?",
+      "a": "Yes, especially on one-way interstate corridors leaving major college towns and high-outmigration metros at the end of May, June, July, and August. While local daily base rates ($20–$70/day) stay fairly steady, one-way mileage rates can climb 15%–25% above off-peak benchmarks ($0.78–$1.58/mi depending on truck size)."
+    },
+    {
+      "q": "How can color-coded labels and sofa covers save money on a peak-season move?",
+      "a": "During summer peak, crews work tight back-to-back schedules and hourly overruns cost $155–$285/hr. High-contrast color-coded room labels eliminate crew guesswork during unloading, while pre-slipping a 4.0-mil clear poly sofa bag onto upholstered furniture prevents last-minute mover shrink-wrap surcharges ($45–$90) and protects fabric from summer rain or truck grime."
+    }
+  ],
+  "amazonProductIds": [
+    "heavy-duty-clear-4-mil-sofa-and-couch-moving-protection-bag-fits",
+    "scotch-h180-heavy-duty-pistol-grip-2-inch-packing-tape-gun-dispe",
+    "color-coded-apartment-moving-box-labels-for-4-bedrooms-and-fragi"
+  ],
+  "related": [
+    "/moving-quotes-insurance-and-hidden-fees/",
+    "/moving-quotes-insurance-and-hidden-fees/peak-season-tariff-rates-may-15-to-september-15-red-flags-to-avoid/",
+    "/moving-quotes-insurance-and-hidden-fees/peak-season-tariff-rates-may-15-to-september-15-verification-checklist/",
+    "/moving-quotes-insurance-and-hidden-fees/arbitration-and-small-claims-court-against-movers/",
+    "/moving-dollies-straps-and-sliders/best-dolly-and-slider-kit-for-protecting-luxury-vinyl-lvt/"
+  ]
+}

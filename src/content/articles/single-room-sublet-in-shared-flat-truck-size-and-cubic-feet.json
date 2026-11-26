@@ -1,0 +1,236 @@
+{
+  "slug": "single-room-sublet-in-shared-flat-truck-size-and-cubic-feet",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/single-room-sublet-in-shared-flat-truck-size-and-cubic-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "load dimensions cuft single room sublet in shared flat u30",
+  "title": "10-Ft vs. 15-Ft vs. 20-Ft Truck for a Single Room in a Shared 3BR Flat",
+  "seoTitle": "Single-Room Shared Flat Truck Size: 10-Ft vs. 15-Ft & Cu Ft Math",
+  "metaDescription": "Single-room sublet in a shared 3BR flat averages 150–250 cu ft (1,200–2,000 lbs), fitting a 10-ft truck ($101–$161 DIY) or 2 movers. Check our calculator.",
+  "excerpt": "See exact load dimensions in cubic feet, pound weight estimates, crew headcount, and 10-ft vs. 15-ft vs. 20-ft rental truck sizing for moving a single bedroom out of a shared 3BR flat. Learn why over-sizing a truck triggers cargo shifting.",
+  "quickAnswer": "A single bedroom in a shared 3BR flat averages 150 to 250 cu ft and 1,200 to 2,000 lbs—fitting comfortably inside a 10-ft box truck (~380–405 cu ft bay) or 9-ft cargo van (~245–260 cu ft) at $20–$30 daily base plus $0.99–$1.39/mi local. Only step up to a 15-ft truck (~750–765 cu ft) if you also own shared living-room furniture pushing volume past 300 cu ft or need a pull-out loading ramp; a 20-ft truck leaves 75% empty air that causes furniture tipping.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic open rear cargo bay of a compact 10-foot moving truck parked along a tree-lined American city residential street, showing a single-bedroom load tightly anchored to wooden interior rub rails with heavy orange cargo ratchet straps, quilted blankets wrapped over a wood dresser and full mattress, modular rolling dollies resting on the deck, and stacked boxes occupying half the bay, bright afternoon daylight, wide shot, zero text or logos",
+    "alt": "Rear view inside a 10-foot rental moving truck showing a single-bedroom apartment load tied securely to wooden side rails with ratchet straps"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Single-Room Load Dimensions: Exact Cubic Feet & Weight Math"
+    },
+    {
+      "type": "p",
+      "text": "When moving a private bedroom (`140–220 sq ft`) out of a shared 3-bedroom apartment, calculating exact load dimensions prevents paying extra rental fees for empty truck space—or arriving on moving morning with a van that cannot fit an `80-inch` full mattress and tall `5-drawer` dresser."
+    },
+    {
+      "type": "p",
+      "text": "Across national apartment relocation data, a furnished single room aligns with the minimalist-to-standard `studio` envelope (`0.85x` to `1.0x` of `250 cu ft` and `2,000 lbs`). A furnished sublet (clothing, desk chair, monitor, bedding, and `10–15` boxes) measures roughly `120–160 cu ft` (`950–1,300 lbs`). Adding your own queen or full mattress, bed frame, dresser, study desk, mini-fridge, and `20–24` cartons hits the `215–250 cu ft` (`1,700–2,000 lbs`) ceiling."
+    },
+    {
+      "type": "h2",
+      "text": "10-Ft vs. 15-Ft vs. 20-Ft Rental Truck Comparison for Shared Flats"
+    },
+    {
+      "type": "p",
+      "text": "Because retail rental trucks jump sharply in interior length, deck height, and curb footprint, comparing exact cargo dimensions against a `150–250 cu ft` room makes the optimal pick clear:"
+    },
+    {
+      "type": "table",
+      "caption": "10-Ft vs. 15-Ft vs. 20-Ft Truck Sizing for a Single Bedroom in a Shared 3BR Flat",
+      "headers": [
+        "Truck Class & Typical Interior Bay",
+        "Usable Capacity (cu ft / lbs)",
+        "Single-Room Fill % (200–250 cu ft)",
+        "Daily Base + Local Mile Rate",
+        "Verdict for Shared 3BR Sublet"
+      ],
+      "rows": [
+        [
+          "9-Ft Cargo Van (~9'6\" x 5'7\" x 4'8\")",
+          "~245–260 cu ft / ~3,700 lbs",
+          "75%–95% filled",
+          "$20–$30 base + $0.99–$1.39/mi",
+          "Best if moving boxes + twin/full mattress only (tight for queen)"
+        ],
+        [
+          "10-Ft Box Truck (~9'11\" x 6'4\" x 6'2\")",
+          "~380–405 cu ft / ~2,850 lbs",
+          "50%–65% filled",
+          "$20–$30 base + $0.99–$1.39/mi",
+          "Ideal sweet spot: fits queen bed, dresser, desk & easy street parking"
+        ],
+        [
+          "15-Ft Box Truck (~15'0\" x 7'8\" x 7'2\")",
+          "~750–765 cu ft / ~6,385 lbs",
+          "25%–33% filled",
+          "$30–$40 base + $1.09–$1.49/mi",
+          "Use ONLY if hauling shared living-room sofa or need a pull-out ramp"
+        ],
+        [
+          "20-Ft Box Truck (~19'6\" x 7'8\" x 7'2\")",
+          "~1,015–1,100 cu ft / ~5,700 lbs",
+          "18%–25% filled",
+          "$40–$55 base + $1.19–$1.59/mi",
+          "Severe overkill; 75%+ empty space causes severe load shift"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Item-by-Item Cubic-Foot Breakdown for a Shared 3BR Bedroom"
+    },
+    {
+      "type": "p",
+      "text": "Before reserving a vehicle, tally your actual piece dimensions using `Length × Width × Height (in inches) ÷ 1,728` to confirm cubic feet. Below is a typical full single-room inventory totaling `236 cu ft` (`~1,860 lbs`)—right inside the `250 cu ft` studio cap."
+    },
+    {
+      "type": "table",
+      "caption": "Room-by-Room Load Dimensions for an Unfurnished Single Bedroom (cu ft & lbs)",
+      "headers": [
+        "Bedroom & Shared Kitchen Item",
+        "Typical Dimensions (L x W x H)",
+        "Cubic Feet (cu ft)",
+        "Estimated Weight (lbs)"
+      ],
+      "rows": [
+        [
+          "Queen Mattress + Disassembled Frame",
+          "80\" x 60\" x 14\" (upright edge)",
+          "39 cu ft",
+          "145 lbs"
+        ],
+        [
+          "5-Drawer Wood Bedroom Dresser",
+          "36\" x 19\" x 48\"",
+          "19 cu ft",
+          "155 lbs"
+        ],
+        [
+          "Work-From-Home Desk + Task Chair",
+          "48\" x 24\" x 30\" + 24\" cube",
+          "30 cu ft",
+          "95 lbs"
+        ],
+        [
+          "Compact Bookcase & Nightstand",
+          "30\" x 12\" x 60\" + 18\" cube",
+          "16 cu ft",
+          "85 lbs"
+        ],
+        [
+          "Mini-Fridge / Microwave / Floor Lamp",
+          "20\" x 20\" x 34\" + misc",
+          "12 cu ft",
+          "75 lbs"
+        ],
+        [
+          "23 Corrugated Cartons + 1 Wardrobe Box",
+          "8 small, 10 med, 5 large + wardrobe",
+          "85 cu ft",
+          "920 lbs"
+        ],
+        [
+          "Air Gap, Blankets & Unstacked Irregular Void",
+          "~15%–20% truck packing clearance",
+          "35 cu ft",
+          "385 lbs (misc bags/totes)"
+        ],
+        [
+          "Total Single-Bedroom Shipment",
+          "Fits 10-Ft Box Truck (58% bay load)",
+          "236 cu ft",
+          "1,860 lbs"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware the Half-Empty Truck Trap & Check Ramp Availability on 10-Ft Models",
+      "text": "Most 10-ft box trucks use a low step-in rear bumper deck rather than a pull-out walk-in loading ramp, which works fine for 2-person lifting of dressers and mattresses. If you step up to a 15-ft or 20-ft truck solely to get a ramp, your 250 cu ft room leaves 500–850 cu ft of empty air—without wood-rail ratchet straps locking your stack tight against the front bulkhead, heavy cartons slam forward at the first red light."
+    },
+    {
+      "type": "h2",
+      "text": "Crew Headcount & Gear for Narrow Shared-Flat Corridors"
+    },
+    {
+      "type": "p",
+      "text": "Professional movers assign a `2-mover` crew (`$125–$165/hr`) for `150–250 cu ft` single-room loads, billing `3.0–4.0` on-site hours plus `1.0` travel hour (`4.0–5.0` total hours = `$500–$825`). If you rent a `10-ft` truck yourself (`$36–$51` for a 12-mile local trip including fuel at `$3.55/gal` / `10 mpg`), pairing your move with rolling dollies, lifting straps, and cargo tie-downs protects both your back and your roommates' hallway paint:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Lock your half-filled 10-ft or 15-ft cargo stack securely against interior wooden truck side rails using E-Track & Rental Truck Wood-Rail Cargo Tie-Down Ratchet Straps 2\" x 16 ft (4-Pack), built with 1,467-lb working load limits and 4,400-lb break strength so mattresses and dressers never tip on urban turns.",
+        "Carry heavy 5-drawer dressers and mini-fridges down 2nd- or 3rd-floor walk-up staircases cleanly using Forearm Forklift 2-Person Furniture Lifting & Moving Straps (800-Lb OSHA Accepted), utilizing 9 ft 4 in adjustable 800-lb rated webbing that reduces lower-back strain by 66%.",
+        "Glide stacked boxes and upright furniture down tight shared hallways without marking oak thresholds using Interlocking 4-Wheel Plastic Furniture Dollies 500-Lb Capacity (4-Pack), which snap together without tools to match square box stacks or wide dresser bases."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Measure & Lock Down a Single-Room Load"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inventory Shared vs. Personal Living Room Furniture First",
+          "text": "Confirm with roommates ahead of time whether the living-room sofa, TV stand, or bar stools belong to you; adding one 84-inch sofa shifts your requirement cleanly from a 9-ft cargo van to a 10-ft or 15-ft box truck."
+        },
+        {
+          "name": "Check Queen Mattress Length Against Cargo Van Bulkheads",
+          "text": "An 80\" x 60\" queen mattress laid diagonally or angled behind front seats barely fits some 9-ft cargo vans (`~114\"` length, `~56\"` roof height), whereas a `10-ft` box truck (`~74\"` interior height) takes a queen mattress upright effortlessly."
+        },
+        {
+          "name": "Build a Flush Wall Tier Across the Truck Front Bulkhead",
+          "text": "Stand your bagged mattress flat against one side wall, stack heavy small boxes along the floor front, place light pillows on top, and cinch two horizontal ratchet straps across wooden rub rails."
+        },
+        {
+          "name": "Verify Parallel Curb Parking Clearance Before Booking Longer Trucks",
+          "text": "In dense metro neighborhoods where shared 3BR flats dominate, a `10-ft` truck fits inside standard `18–20 ft` passenger curb spots, whereas a `20-ft` truck requires `28+ ft` of clear street length."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your bedroom furniture list and box count in the Apartment Moving Cost Calculator to confirm cubic feet and crew hours, or compare 10-ft DIY truck totals against 2 movers in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a queen bed, dresser, desk, and 20 boxes fit in a 10-ft rental truck?",
+      "a": "Yes—a full single-bedroom load averages `200–250 cu ft` (`1,600–2,000 lbs`), filling roughly `50%–65%` of a standard `10-ft` box truck's `~380–405 cu ft` interior cargo bay with room to spare for mirrors and chairs."
+    },
+    {
+      "q": "When should I rent a 15-ft truck instead of a 10-ft truck for a single room in a shared flat?",
+      "a": "Step up to a `15-ft` truck (`~750–765 cu ft`, `$30–$40` daily base) only if you also own the shared flat's sectional sofa, dining table, or heavy Peloton/home gym setup pushing your load above `300 cu ft`, or if you specifically require a pull-out loading ramp."
+    },
+    {
+      "q": "Can a single bedroom fit inside a standard cargo van instead of a box truck?",
+      "a": "Yes, if your room is sublet-furnished or you only have a full/twin mattress, disassembled desk, and `10–15` boxes (`<180 cu ft`). A `9-ft` cargo van (`~245–260 cu ft`, `~56\"` interior height) gets very tight when loading upright `60\"`-wide queen mattresses and tall dressers."
+    },
+    {
+      "q": "How many professional movers do I need for a 200–250 cu ft single-room sublet?",
+      "a": "A `2-mover` crew (`$125–$165/hr`) handles single-bedroom moves cleanly in `3.0–4.0` on-site hours plus the mandatory `1.0-hour` travel fee (`$500–$825` labor on ground/elevator access, rising if navigating 3rd- or 4th-floor walk-up stairs)."
+    },
+    {
+      "q": "How do I keep boxes from falling over in a half-empty 15-ft or 20-ft rental truck?",
+      "a": "Stack cargo tightly against the forward bulkhead wall—never spread out down the truck floor—and lock two 2-inch cargo ratchet straps (`1,467 lb` WLL) across the rental truck's wooden side rub rails so items stay pressed against the cab wall."
+    }
+  ],
+  "amazonProductIds": [
+    "interlocking-4-wheel-plastic-furniture-dollies-500-lb-capacity-4",
+    "forearm-forklift-2-person-furniture-lifting-and-moving-straps-80",
+    "e-track-and-rental-truck-wood-rail-cargo-tie-down-ratchet-straps"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/single-room-sublet-in-shared-flat-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/cost-to-move-a-300-sq-ft-apartment/",
+    "/moving-cost-by-apartment-size/cost-to-move-a-350-sq-ft-apartment/",
+    "/moving-dollies-straps-and-sliders/2-wheel-hand-truck-vs-4-wheel-furniture-dolly-when-to-use/"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "currency": "USD",
+  "version": "2026-11",
+  "fuelPricePerGallon": 3.55,
+  "truckMpg": 10,
+  "apartmentSizes": {
+    "studio": {
+      "label": "Studio Apartment (350–550 sq ft)",
+      "shortLabel": "Studio",
+      "sqFtRange": "350–550 sq ft",
+      "cubicFeet": 250,
+      "weightLbs": 2000,
+      "crewSize": 2,
+      "baseHours": [3.0, 4.0],
+      "travelHours": 1.0,
+      "hourlyCrewRate": [125, 165],
+      "recommendedTruck": "10-ft Box Truck / Cargo Van",
+      "truckDailyBase": [20, 30],
+      "truckPerMileLocal": [0.99, 1.39],
+      "truckOneWayPerMile": [0.78, 1.15],
+      "materialsKit": {
+        "smallBoxes": 8,
+        "mediumBoxes": 10,
+        "largeBoxes": 5,
+        "wardrobeBoxes": 1,
+        "tapeRolls": 3,
+        "movingBlankets": 6,
+        "mattressBags": 1,
+        "amazonDiyCost": [65, 110],
+        "moverPackedCost": [180, 320]
+      }
+    },
+    "1-bedroom": {
+      "label": "1-Bedroom Apartment (600–850 sq ft)",
+      "shortLabel": "1-Bedroom",
+      "sqFtRange": "600–850 sq ft",
+      "cubicFeet": 420,
+      "weightLbs": 3200,
+      "crewSize": 2,
+      "baseHours": [4.0, 6.0],
+      "travelHours": 1.0,
+      "hourlyCrewRate": [130, 175],
+      "recommendedTruck": "12–15 ft Moving Truck",
+      "truckDailyBase": [30, 40],
+      "truckPerMileLocal": [1.09, 1.49],
+      "truckOneWayPerMile": [0.88, 1.28],
+      "materialsKit": {
+        "smallBoxes": 12,
+        "mediumBoxes": 15,
+        "largeBoxes": 8,
+        "wardrobeBoxes": 2,
+        "tapeRolls": 5,
+        "movingBlankets": 12,
+        "mattressBags": 1,
+        "amazonDiyCost": [95, 160],
+        "moverPackedCost": [290, 520]
+      }
+    },
+    "2-bedroom": {
+      "label": "2-Bedroom Apartment (900–1,250 sq ft)",
+      "shortLabel": "2-Bedroom",
+      "sqFtRange": "900–1,250 sq ft",
+      "cubicFeet": 680,
+      "weightLbs": 5400,
+      "crewSize": 3,
+      "baseHours": [5.0, 7.5],
+      "travelHours": 1.0,
+      "hourlyCrewRate": [175, 235],
+      "recommendedTruck": "15–20 ft Moving Truck",
+      "truckDailyBase": [40, 55],
+      "truckPerMileLocal": [1.19, 1.59],
+      "truckOneWayPerMile": [0.98, 1.42],
+      "materialsKit": {
+        "smallBoxes": 18,
+        "mediumBoxes": 22,
+        "largeBoxes": 12,
+        "wardrobeBoxes": 3,
+        "tapeRolls": 7,
+        "movingBlankets": 18,
+        "mattressBags": 2,
+        "amazonDiyCost": [145, 235],
+        "moverPackedCost": [460, 820]
+      }
+    },
+    "3-bedroom": {
+      "label": "3-Bedroom Apartment (1,300–1,800 sq ft)",
+      "shortLabel": "3-Bedroom",
+      "sqFtRange": "1,300–1,800 sq ft",
+      "cubicFeet": 980,
+      "weightLbs": 7800,
+      "crewSize": 4,
+      "baseHours": [6.5, 9.5],
+      "travelHours": 1.0,
+      "hourlyCrewRate": [220, 295],
+      "recommendedTruck": "20–26 ft Moving Truck",
+      "truckDailyBase": [50, 70],
+      "truckPerMileLocal": [1.29, 1.69],
+      "truckOneWayPerMile": [1.10, 1.58],
+      "materialsKit": {
+        "smallBoxes": 25,
+        "mediumBoxes": 30,
+        "largeBoxes": 16,
+        "wardrobeBoxes": 4,
+        "tapeRolls": 10,
+        "movingBlankets": 24,
+        "mattressBags": 3,
+        "amazonDiyCost": [205, 330],
+        "moverPackedCost": [680, 1180]
+      }
+    },
+    "4-bedroom-loft": {
+      "label": "4-Bedroom / Large Loft (1,900+ sq ft)",
+      "shortLabel": "4BR / Penthouse",
+      "sqFtRange": "1,900–2,600 sq ft",
+      "cubicFeet": 1280,
+      "weightLbs": 10200,
+      "crewSize": 4,
+      "baseHours": [8.5, 12.0],
+      "travelHours": 1.25,
+      "hourlyCrewRate": [235, 315],
+      "recommendedTruck": "26-ft Moving Truck",
+      "truckDailyBase": [60, 85],
+      "truckPerMileLocal": [1.39, 1.79],
+      "truckOneWayPerMile": [1.22, 1.72],
+      "materialsKit": {
+        "smallBoxes": 32,
+        "mediumBoxes": 38,
+        "largeBoxes": 22,
+        "wardrobeBoxes": 5,
+        "tapeRolls": 12,
+        "movingBlankets": 30,
+        "mattressBags": 4,
+        "amazonDiyCost": [265, 420],
+        "moverPackedCost": [920, 1560]
+      }
+    }
+  },
+  "distances": {
+    "local-15": {
+      "label": "Local In-Town (Under 15 miles)",
+      "shortLabel": "< 15 mi Local",
+      "miles": 12,
+      "isLongDistance": false,
+      "moverTransportFee": [75, 145],
+      "diyDays": 1
+    },
+    "metro-50": {
+      "label": "Extended Metro (15–50 miles)",
+      "shortLabel": "15–50 mi Metro",
+      "miles": 35,
+      "isLongDistance": false,
+      "moverTransportFee": [140, 260],
+      "diyDays": 1
+    },
+    "intrastate-200": {
+      "label": "Intrastate Regional (50–250 miles)",
+      "shortLabel": "50–250 mi Regional",
+      "miles": 160,
+      "isLongDistance": true,
+      "moverPerLbRate": [0.22, 0.36],
+      "moverTransportFee": [380, 690],
+      "diyDays": 2
+    },
+    "interstate-600": {
+      "label": "Interstate Regional (250–1,000 miles)",
+      "shortLabel": "250–1,000 mi Interstate",
+      "miles": 600,
+      "isLongDistance": true,
+      "moverPerLbRate": [0.42, 0.64],
+      "moverTransportFee": [780, 1350],
+      "diyDays": 3
+    },
+    "cross-country-1800": {
+      "label": "Cross-Country (1,000–2,500+ miles)",
+      "shortLabel": "1,000+ mi Cross-Country",
+      "miles": 1800,
+      "isLongDistance": true,
+      "moverPerLbRate": [0.68, 0.98],
+      "moverTransportFee": [1450, 2480],
+      "diyDays": 5
+    }
+  },
+  "accessTypes": {
+    "ground-floor": {
+      "label": "Ground Floor / Direct Loading Dock",
+      "shortLabel": "Ground Floor",
+      "extraHours": [0, 0],
+      "flatSurcharge": [0, 0],
+      "note": "Fastest curb-to-door rolling access with 4-wheel dollies."
+    },
+    "freight-elevator": {
+      "label": "Reserved Service / Freight Elevator",
+      "shortLabel": "Freight Elevator",
+      "extraHours": [0.5, 1.0],
+      "flatSurcharge": [45, 95],
+      "note": "Includes elevator staging time and COI building check-in."
+    },
+    "passenger-elevator": {
+      "label": "Shared Passenger Elevator (No Reservation)",
+      "shortLabel": "Shared Elevator",
+      "extraHours": [1.0, 1.75],
+      "flatSurcharge": [85, 175],
+      "note": "Smaller cab capacity and resident traffic slow loading cycles."
+    },
+    "stairs-2nd": {
+      "label": "Walk-Up Stairs — 2nd Floor (1 Flight)",
+      "shortLabel": "2nd Floor Walk-Up",
+      "extraHours": [0.5, 1.0],
+      "flatSurcharge": [55, 95],
+      "note": "1 flight (~12–16 steps); lifting straps recommended for dressers & sofas."
+    },
+    "stairs-3rd": {
+      "label": "Walk-Up Stairs — 3rd Floor (2 Flights)",
+      "shortLabel": "3rd Floor Walk-Up",
+      "extraHours": [1.0, 1.75],
+      "flatSurcharge": [110, 190],
+      "note": "2 flights of stairs; adds 20%–30% more crew carrying time."
+    },
+    "stairs-4th-5th": {
+      "label": "Walk-Up Stairs — 4th or 5th Floor (3–4 Flights)",
+      "shortLabel": "4th–5th Floor Walk-Up",
+      "extraHours": [1.75, 3.0],
+      "flatSurcharge": [185, 340],
+      "note": "High-exertion walk-up; movers often assign an extra carrier or per-flight fee."
+    }
+  },
+  "furnitureLoads": {
+    "minimalist": {
+      "label": "Minimalist / Light Furniture",
+      "multiplier": 0.85,
+      "note": "Bed, compact desk, small loveseat, and 15–25 boxes."
+    },
+    "standard": {
+      "label": "Standard Apartment Furniture",
+      "multiplier": 1.00,
+      "note": "Typical sofa, queen bed, dresser, dining set, TV stand, and full closets."
+    },
+    "heavy": {
+      "label": "Heavy / Fully Furnished",
+      "multiplier": 1.22,
+      "note": "Solid-wood dressers, large sectional, bookcases, and dense kitchenware."
+    }
+  },
+  "addOns": {
+    "longCarry": {
+      "label": "Long Carry (>75 ft from Truck to Door)",
+      "cost": [65, 135]
+    },
+    "sectionalOrKingBed": {
+      "label": "Large Sectional Sofa & King Bed Disassembly",
+      "cost": [60, 130]
+    },
+    "heavyAppliances": {
+      "label": "Washer/Dryer or Peloton / Heavy Gym Gear",
+      "cost": [75, 160]
+    },
+    "fullMoverPacking": {
+      "label": "Movers Pack All Boxes (vs. Packing Yourself)",
+      "multiplierOnMoverMat": 1.0
+    },
+    "diyLoadingHelpers": {
+      "label": "Hire 2-Hour Loading Help for DIY Rental Truck",
+      "cost": [170, 290]
+    }
+  }
+}

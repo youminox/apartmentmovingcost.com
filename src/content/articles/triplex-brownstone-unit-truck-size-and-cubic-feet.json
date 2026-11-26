@@ -1,0 +1,202 @@
+{
+  "slug": "triplex-brownstone-unit-truck-size-and-cubic-feet",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/triplex-brownstone-unit-truck-size-and-cubic-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "van capacity sizing triplex brownstone unit u12",
+  "title": "Triplex Brownstone Unit Truck Size: 10-Ft vs. 15-Ft vs. 20-Ft vs. 26-Ft Capacity",
+  "seoTitle": "Triplex Brownstone Truck Size: 15-Ft vs. 20-Ft vs. 26-Ft Capacity",
+  "metaDescription": "Triplex brownstone truck size and cubic-feet guide: match 680–1,280 cu ft and 5,400–10,200 lbs to 15-ft, 20-ft, or 26-ft trucks in our cost calculator.",
+  "excerpt": "Sizing a rental truck or commercial moving van for a three-level triplex brownstone requires balancing 680 to 1,280+ cubic feet of household goods against narrow historic street curbs and low tree canopies. Compare 10-ft, 15-ft, 20-ft, and 26-ft truck capacities, shipment weights, and two-shuttle urban alternatives.",
+  "quickAnswer": "A 10-ft truck (250 cu ft / 2,000 lbs) fits only one room or studio level and fails completely for a triplex brownstone unit. A standard 2-bedroom brownstone triplex (680 cu ft / 5,400 lbs) requires a 15–20 ft truck with 3 movers (20-ft mandatory for heavy 830 cu ft loads), a standard 3-bedroom triplex (980 cu ft / 7,800 lbs) requires a 20–26 ft truck with 4 movers, and a 4-bedroom brownstone triplex (1,280 cu ft / 10,200 lbs) demands a full 26-ft truck—or two 15-ft shuttle trucks if narrow historic brownstone streets block 26-ft curb access.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic urban street view along a historic tree-lined row of brownstone townhouses showing a 15-foot and a 20-foot white moving box truck parked along a tight cobblestone curb beside tall wrought-iron stoops, rear ramps lowered with stacks of kraft cartons and quilted furniture pads ready to load, morning light, 35mm photography, zero text or logos",
+    "alt": "15-foot and 20-foot rental moving trucks parked along a tight historic brownstone residential block"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Three-Level Brownstones Fool Renters on Van & Box Truck Capacity"
+    },
+    {
+      "type": "p",
+      "text": "Historic three-level brownstones hide volume vertically. Because parlor ceilings soar 11 to 13 feet high and dining areas connect across three separate stories, renters underestimate how much taller bookcases, tall parlor mirrors, heirloom sideboards, and multi-floor rugs expand once loaded onto a flat truck deck. A triplex rarely packs at minimalist density; most long-term brownstone households run between standard (1.00x) and heavy (1.22x) furniture loads."
+    },
+    {
+      "type": "p",
+      "text": "At the same time, brownstone neighborhoods present the hardest truck-parking geometry in urban America. Narrow one-way streets, overhanging street trees below 13 feet, and tightly parked sedans often make maneuvering a single 26-foot commercial box truck difficult—forcing smart movers and DIY renters to weigh single-truck capacity against two smaller 15-foot trucks."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why a 10-Ft Truck or Cargo Van Never Works for a Brownstone Triplex",
+      "text": "A 10-ft box truck or high-roof cargo van holds roughly 250 usable cubic feet and 2,000 lbs—sized strictly for a 350–550 sq ft studio apartment. Loading a standard 980 cu ft 3-bedroom brownstone triplex into a 10-ft truck would require 4 full round trips up and down 3-story stairs, quadrupling fuel, mileage, and stair exhaustion."
+    },
+    {
+      "type": "h2",
+      "text": "10-Ft vs. 15-Ft vs. 20-Ft vs. 26-Ft Truck Capacity for Triplex Brownstones"
+    },
+    {
+      "type": "p",
+      "text": "Every commercial and rental fleet truck has both a real-world packable volume (roughly 80% to 85% of advertised gross interior cubic feet after accounting for awkward furniture geometry) and a daily/mileage cost profile. Compare the four main US box truck sizes directly against triplex brownstone loads:"
+    },
+    {
+      "type": "table",
+      "caption": "10-Ft vs. 15-Ft vs. 20-Ft vs. 26-Ft Truck Sizing & Cost Matrix for Triplex Brownstone Moves (USD)",
+      "headers": [
+        "Truck Length & Fleet Spec",
+        "Real Usable Cargo Space & Payload",
+        "Brownstone Triplex Fit",
+        "Recommended Crew & Travel",
+        "DIY Daily Base & Local / One-Way Mileage"
+      ],
+      "rows": [
+        [
+          "10-Ft Box Truck / Cargo Van (Studio Baseline)",
+          "~250 – 320 cu ft usable | ~2,000 – 3,000 lbs",
+          "Too small for full triplex (single room / garden study overflow only)",
+          "2 Movers (1.0 hr travel) — $125–$165/hr",
+          "$20–$30/day | $0.99–$1.39/mi local | $0.78–$1.15/mi one-way"
+        ],
+        [
+          "15-Ft Moving Truck (1BR / Light 2BR Baseline)",
+          "~610 – 650 cu ft usable | ~6,000 – 6,400 lbs",
+          "Fits Minimalist 2-BR Triplex (578 cu ft) or 1/2 of a 2-truck split",
+          "2–3 Movers (1.0 hr travel) — $130–$235/hr",
+          "$30–$40/day | $1.09–$1.49/mi local | $0.88–$1.28/mi one-way"
+        ],
+        [
+          "20-Ft Moving Truck (2BR / Light 3BR Baseline)",
+          "~810 – 860 cu ft usable | ~6,800 – 8,000 lbs",
+          "Ideal for Standard 2-BR (680 cu ft), Heavy 2-BR (830 cu ft) & Minimalist 3-BR (833 cu ft)",
+          "3–4 Movers (1.0 hr travel) — $175–$295/hr",
+          "$40–$55/day | $1.19–$1.59/mi local | $0.98–$1.42/mi one-way"
+        ],
+        [
+          "26-Ft Moving Truck (3BR / 4BR Loft Baseline)",
+          "~1,350 – 1,450 cu ft usable | ~10,000 – 12,800 lbs",
+          "Mandatory for Standard 3-BR (980 cu ft), Heavy 3-BR (1,196 cu ft) & 4-BR Triplex (1,280 cu ft)",
+          "4 Movers (1.0–1.25 hr travel) — $220–$315/hr",
+          "$50–$85/day | $1.29–$1.79/mi local | $1.10–$1.72/mi one-way"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cubic-Foot & Weight Math Across Minimalist, Standard & Heavy Brownstone Loads"
+    },
+    {
+      "type": "p",
+      "text": "To keep from mis-sizing your truck on a three-story brownstone, multiply standard bedroom cubic volume by 0.85x if you live lightly or by 1.22x if your brownstone holds solid-wood bookcases, upright dining buffets, a sectional sofa, and heavy cookware:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "2-Bedroom Brownstone Triplex: Drops to 578 cu ft / 4,590 lbs (minimalist, borderline 15-ft fit), sits at 680 cu ft / 5,400 lbs (standard, safely requires a 20-ft truck), and swells to 830 cu ft / 6,588 lbs (heavy, completely maxing out a 20-ft truck).",
+        "3-Bedroom Brownstone Triplex: Runs 833 cu ft / 6,630 lbs (minimalist, tight 20-ft fit), hits 980 cu ft / 7,800 lbs (standard, step up to a 26-ft truck), and reaches 1,196 cu ft / 9,516 lbs (heavy, strictly requires a 26-ft commercial truck).",
+        "4-Bedroom Full Brownstone Triplex: Ranges from 1,088 cu ft / 8,670 lbs (minimalist) to 1,280 cu ft / 10,200 lbs (standard) and 1,562 cu ft / 12,444 lbs (heavy—exceeding a single 26-ft rental truck unless minimalist-pruned or split with an overflow cargo van)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "One 26-Ft Box Truck vs. Two 15-Ft Shuttle Trucks on Narrow Historic Streets"
+    },
+    {
+      "type": "p",
+      "text": "A 26-ft box truck stands roughly 12.5 to 13.5 feet tall and needs 40 to 45 feet of straight curb space to load safely off its rear ramp. On historic brownstone blocks lined with low London plane tree branches, tight corner turns, and narrow 9-foot traffic lanes, pulling a 26-ft truck up to the front stoop can be physically impossible—or force the driver to park around the avenue corner and trigger a $65 to $135 long-carry surcharge plus 1 to 2 extra hours of crew walking."
+    },
+    {
+      "type": "p",
+      "text": "In that scenario, running two 15-ft box trucks ($60–$80/day combined base rent vs. $60–$85/day for one 26-ft truck) delivers ~1,220–1,300 usable cubic feet across two nimble 24-foot curb footprints that weave cleanly around parked brownstone blocks. You pay more per mile locally ($2.18–$2.98/mi combined across two trucks vs. $1.39–$1.79/mi for one 26-ft truck) and need two licensed drivers for DIY moves, yet on local 12-mile brownstone relocations, avoiding a 150-foot alley carry easily pays back the $25 extra in mileage."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why Heavy 26-Ft Trucks Carry a 1.25-Hour Dispatch Fee",
+      "text": "When a professional carrier sends a 26-ft truck for a 1,280 cu ft / 10,200 lb brownstone triplex, expect a 1.25-hour portal-to-portal travel fee ($294–$394 at $235–$315/hr) rather than the standard 1.0-hour fee, reflecting commercial parkway detours, slower urban speeds, and pre-trip loading-dock inspections."
+    },
+    {
+      "type": "h2",
+      "text": "Loading Sequence & Blanket-Wrapping Strategy to Hit 85% Usable Truck Volume"
+    },
+    {
+      "type": "p",
+      "text": "Even an accurately sized 20-ft or 26-ft truck runs out of floor space if furniture sits side-by-side in a loose single layer instead of being stacked vertically to the 8-foot ceiling. Use durable quilted pads and doorway protection so your loading crew can tier boxes cleanly over wood furniture while protecting historic brownstone trim:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Simpli-Magic 72\" x 80\" Padded Moving Blankets (12-Pack, 65 lb/dz Mid-Weight): Twelve 80 x 72 in mid-weight pads wrap dining tables, chests, and sideboards for floor-to-ceiling truck tiering, providing half of a 3-bedroom brownstone's 24-blanket requirement.",
+        "72\" x 80\" Camo & Blue Quilted All-Purpose Furniture Moving Blankets (6-Pack): Combining one 6-pack with a 12-pack hits the exact 18-blanket quota for a 2-bedroom brownstone triplex (or pair two 12-packs plus a 6-pack for a 30-blanket 4-bedroom triplex) so metal truck rails never gouge wood finishes.",
+        "Door Jamb & Banister Padded Neoprene Protector Sleeves (3-Piece Walk-Up Set): Snapping these 54-inch tall spring-clamp guards onto narrow parlor doorframes and stair turns lets stair teams move bulky dressers faster without hesitating over tight historic woodwork."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Curb Clearance & Stairwell Bottleneck Check Before Truck Pickup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit All Three Floors and Apply the 1.22x Heavy Check",
+          "text": "Count sofas, beds, dressers, bookcases, and total cartons across garden/parlor/upper stories. If your unit holds solid oak pieces or dense books, multiply standard volume by 1.22—pushing a 2-BR from a 15-ft into a 20-ft truck, or a 3-BR into a 26-ft truck."
+        },
+        {
+          "name": "Check Street Tree Height and Turning Radii Before Selecting a 26-Ft Truck",
+          "text": "Walk the curb outside both your old and new brownstones looking for low tree limbs under 13 feet and tight 90-degree corners. If a 26-ft truck cannot turn onto the block, book two 15-ft shuttle trucks for local moves or request a carrier shuttle van."
+        },
+        {
+          "name": "Reserve Curb Space and Stage 18 to 30 Blankets Inside the Cargo Box",
+          "text": "Reserve 35–45 feet of curb directly opposite your stoop and hang blankets across the front truck bulkhead wall before rolling out the first parlor armoire or bedroom dresser."
+        },
+        {
+          "name": "Build Vertical Tiers Using Base Appliances and Uniform 32-ECT Boxes",
+          "text": "Place washer/dryers, heavy book boxes, and wrapped dressers against the cab wall first, strap each completed 4-foot vertical wall to the truck E-tracks with ratchet straps, and tuck mattresses vertically along the side rail."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Still deciding between a 15-ft, 20-ft, or 26-ft truck—or comparing one 26-ft moving van against two 15-ft rentals for your brownstone? Model your exact cubic volume, mileage, and stair flights inside the Apartment Moving Cost Calculator or run side-by-side numbers in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 2-bedroom brownstone triplex fit in a 15-ft truck if I pack tightly?",
+      "a": "A 15-ft truck holds roughly 610–650 usable cubic feet, so it only works for a minimalist 2-bedroom triplex (578 cu ft / 4,590 lbs). A standard 2-bedroom triplex (680 cu ft / 5,400 lbs) or heavy 2-bedroom triplex (830 cu ft / 6,588 lbs) requires stepping up to a 20-ft truck to avoid leaving sofas or patio gear behind."
+    },
+    {
+      "q": "Is one 26-ft truck or two 15-ft trucks cheaper for a 3-bedroom brownstone triplex?",
+      "a": "On a short 12-mile local move, one 26-ft truck ($50–$85/day + $1.29–$1.79/mi) is slightly cheaper on truck rent, yet two 15-ft trucks ($60–$80/day + $2.18–$2.98/mi combined) offer ~1,250 usable cubic feet and easily park on tight historic blocks—avoiding $65–$135 long-carry fees. On 160-to-600-mile one-way trips, however, one 26-ft truck saves $400–$800+ in mileage and fuel."
+    },
+    {
+      "q": "How does a 10 MPG rental truck fuel budget add up across local vs. interstate brownstone moves?",
+      "a": "At $3.55 per gallon and roughly 10 miles per gallon, a 12-mile local move (24 miles round trip) burns under $9 in fuel, while a 160-mile intrastate move costs ~$57 in gas, a 600-mile interstate haul runs ~$213, and a 1,800-mile cross-country drive reaches ~$639 in fuel alone."
+    },
+    {
+      "q": "Do commercial movers charge extra if a 26-ft truck cannot park directly in front of my brownstone?",
+      "a": "Yes. If narrow streets or missing curb reservations force the truck to park more than 75 feet from your front stoop door, movers assess a $65–$135 long-carry fee (plus extra hourly stair/walk time), or on interstate van lines must transfer goods via a smaller shuttle truck."
+    },
+    {
+      "q": "How many pounds of moving blankets should I count toward my truck payload limit?",
+      "a": "A 12-pack of standard 65 lb/doz blankets adds 65 lbs, while 24 to 30 heavy 85 lb/doz pro blankets add 170 to 213 lbs—negligible compared to a 7,800–10,200 lb household shipment, yet vital for protecting heavy wood pieces so you can load vertically without wasting cubic footage."
+    }
+  ],
+  "amazonProductIds": [
+    "simpli-magic-72-x-80-padded-moving-blankets-12-pack-65-lb-dz-mid",
+    "72-x-80-camo-and-blue-quilted-all-purpose-furniture-moving-blank",
+    "door-jamb-and-banister-padded-neoprene-protector-sleeves-3-piece"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/triplex-brownstone-unit-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/garden-level-basement-english-flat-moving-cost/",
+    "/moving-cost-by-apartment-size/garden-level-basement-english-flat-truck-size-and-cubic-feet/",
+    "/moving-blankets-and-mattress-bags/best-padded-chair-and-table-leg-protector-booties/"
+  ]
+}

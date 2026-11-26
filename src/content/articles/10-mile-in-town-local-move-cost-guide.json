@@ -1,0 +1,253 @@
+{
+  "slug": "10-mile-in-town-local-move-cost-guide",
+  "pillar": "local-vs-long-distance-apartment-moves",
+  "path": "/local-vs-long-distance-apartment-moves/10-mile-in-town-local-move-cost-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "distance benchmark 10 mile in town local move d4",
+  "title": "10-Mile In-Town Local Apartment Move Cost Guide: Full-Service vs. DIY Pricing",
+  "seoTitle": "10-Mile In-Town Local Move Cost Guide: Studio to 4BR Budgets (2026)",
+  "metaDescription": "A 10-mile local apartment move runs $640–$3,573+ with movers or $127–$506 DIY across Studio to 3BR units. Compare hourly vs. weight tariffs in our calculator.",
+  "excerpt": "A 10-mile cross-town move sits comfortably inside local hourly dispatch zones yet stretches across every apartment tier from $127 DIY Studio trucks to $4,700+ full-service 4-bedroom lofts. Compare hourly vs. weight-tariff pricing, truck mileage, and building access surcharges.",
+  "quickAnswer": "A 10-mile in-town local apartment move averages $640–$1,080 for a Studio, $820–$1,530 for a 1-Bedroom, $1,270–$2,378 for a 2-Bedroom, and $1,930–$3,573 for a 3-Bedroom with licensed full-service movers when you pack your own boxes. Choosing a DIY rental truck drops out-of-pocket costs to $127–$210 (Studio 10-ft van), $174–$290 (1BR 15-ft truck), $241–$379 (2BR 15–20 ft truck), and $318–$496 (3BR 20–26 ft truck) including ~20 odometer miles, $7 in fuel ($3.55/gal at 10 mpg), waivers, and DIY packing kits.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic wide-angle daytime shot of a mid-rise American apartment complex courtyard where a 15-foot rental box truck and a commercial moving van are parked in adjacent loading bays as crew members roll boxed furniture along the concrete walkway, natural overcast light, zero text or logos or watermarks",
+    "alt": "A commercial moving van and a 15-foot rental box truck parked in loading bays outside an American apartment complex courtyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How 10-Mile In-Town Moves Are Priced: Hourly Clocks vs. Weight Tariffs"
+    },
+    {
+      "type": "p",
+      "text": "In the US moving industry, a 10-mile relocation across town sits squarely in the local (<15-mile) tariff tier. Unlike intrastate moves exceeding 50 miles ($0.22–$0.36/lb) or interstate shipments crossing state lines ($0.42–$0.98/lb), almost every 10-mile apartment move is billed **by the hour** rather than by certified scale weight. That means your invoice reflects three pillars: crew hourly labor (active load/drive/unload hours plus a 1.0–1.25-hour depot travel fee), a flat $75–$145 local transport fee, and packing materials."
+    },
+    {
+      "type": "p",
+      "text": "Understanding the distinction matters: on a weight-based tariff, purging 500 pounds of old furniture directly trims per-pound freight charges. On an hourly 10-mile local move, decluttering cuts cost only if it shrinks the total crew-hours needed—or lets you drop from a 3-person crew down to 2 movers."
+    },
+    {
+      "type": "h2",
+      "text": "2026 10-Mile Local Apartment Cost Table: Studio Through 4-Bedroom Loft"
+    },
+    {
+      "type": "p",
+      "text": "The benchmark table below models ground-floor or loading-dock access for a standard furniture load moving 10 miles point-to-point. Full-service ranges assume you pack your own boxes (with mover-packed totals shown beside them). DIY rental figures reflect 20 total odometer miles (depot pickup, 10-mile apartment haul, and lot return), 2.0 gallons of fuel ($3.55/gal at 10 mpg), standard damage waivers, and DIY packing supplies."
+    },
+    {
+      "type": "table",
+      "caption": "Complete 10-Mile In-Town Apartment Move Pricing Matrix (Full-Service vs. DIY Rental Truck)",
+      "headers": [
+        "Apartment Size",
+        "Crew, Hours & Labor",
+        "Mover Total (DIY-Packed / Mover-Packed)",
+        "DIY Truck Size & Breakdown",
+        "DIY All-In Total (incl. Waivers & Kit)"
+      ],
+      "rows": [
+        [
+          "Studio (350–550 sq ft | 250 cu ft, 2,000 lb)",
+          "2 movers, 4.0–5.0 hrs @ $125–$165 = $500–$825",
+          "$640 – $1,080 / $755 – $1,290",
+          "10-ft van: $20–$30 base + $20–$28 mi + $7 fuel + $65–$110 kit",
+          "$127 – $210"
+        ],
+        [
+          "1-Bedroom (600–850 sq ft | 420 cu ft, 3,200 lb)",
+          "2 movers, 5.0–7.0 hrs @ $130–$175 = $650–$1,225",
+          "$820 – $1,530 / $1,015 – $1,890",
+          "15-ft truck: $30–$40 base + $22–$30 mi + $7 fuel + $95–$160 kit",
+          "$174 – $290"
+        ],
+        [
+          "2-Bedroom (900–1,250 sq ft | 680 cu ft, 5,400 lb)",
+          "3 movers, 6.0–8.5 hrs @ $175–$235 = $1,050–$1,998",
+          "$1,270 – $2,378 / $1,585 – $2,963",
+          "15–20 ft truck: $40–$55 base + $24–$32 mi + $7 fuel + $145–$235 kit",
+          "$241 – $379"
+        ],
+        [
+          "3-Bedroom (1,300–1,800 sq ft | 980 cu ft, 7,800 lb)",
+          "4 movers, 7.5–10.5 hrs @ $220–$295 = $1,650–$3,098",
+          "$1,930 – $3,573 / $2,405 – $4,423",
+          "20–26 ft truck: $50–$70 base + $26–$34 mi + $7 fuel + $205–$330 kit",
+          "$318 – $496"
+        ],
+        [
+          "4BR / Loft (1,900+ sq ft | 1,280 cu ft, 10,200 lb)",
+          "4 movers, 9.75–13.25 hrs @ $235–$315 = $2,291–$4,174",
+          "$2,631 – $4,739 / $3,286 – $5,879",
+          "26-ft truck: $60–$85 base + $28–$36 mi + $7 fuel + $265–$420 kit",
+          "$395 – $608"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Stair Flights, Elevators & Add-On Charges That Skew Local Quotes"
+    },
+    {
+      "type": "p",
+      "text": "Online base quotes assume ideal curb-to-door rolling paths. In real American apartment buildings, stair flights, unreserved passenger elevators, and >75-foot courtyard carries regularly add 15% to 35% to a 10-mile full-service invoice."
+    },
+    {
+      "type": "table",
+      "caption": "Accessorial Fees & Load Multipliers Applied to 10-Mile Local Moves",
+      "headers": [
+        "Modifier / Add-On",
+        "Extra Crew Time",
+        "Flat Surcharge",
+        "Practical Impact on a 10-Mile Budget"
+      ],
+      "rows": [
+        [
+          "Reserved Freight Elevator",
+          "+0.5 – 1.0 hr",
+          "+$45 – $95",
+          "Adds COI check-in & dock staging time"
+        ],
+        [
+          "Shared Passenger Elevator",
+          "+1.0 – 1.75 hrs",
+          "+$85 – $175",
+          "Smaller cab forces double walks; heavy time bleed"
+        ],
+        [
+          "2nd-Floor Walk-Up (1 Flight)",
+          "+0.5 – 1.0 hr",
+          "+$55 – $95",
+          "Manageable DIY with straps; modest mover add-on"
+        ],
+        [
+          "3rd-Floor Walk-Up (2 Flights)",
+          "+1.0 – 1.75 hrs",
+          "+$110 – $190",
+          "Adds 20%–30% carry time; hybrid helpers popular"
+        ],
+        [
+          "4th–5th Floor Walk-Up (3–4 Flights)",
+          "+1.75 – 3.0 hrs",
+          "+$185 – $340",
+          "High-exertion stairs; often requires extra carrier"
+        ],
+        [
+          "Long Carry (>75 ft to Curb)",
+          "Included in base clock",
+          "+$65 – $135",
+          "Triggered by gated courtyards & alley parking"
+        ],
+        [
+          "Sectional & King Bed Disassembly",
+          "~0.5 hr",
+          "+$60 – $130",
+          "Eliminated by removing bolts yourself beforehand"
+        ],
+        [
+          "Heavy Appliances / Peloton Bike",
+          "~0.5 hr",
+          "+$75 – $160",
+          "Applies to stacked laundry & commercial gym gear"
+        ],
+        [
+          "2-Hr Hybrid DIY Loading Helpers",
+          "2.0 hrs labor-only",
+          "$170 – $290 total",
+          "Paired with a DIY rental truck for stairs/heavy lifts"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Intrastate vs. Interstate Rules on 10-Mile Metro Moves",
+      "text": "If your 10-mile move stays within one state, state regulators set tariff rules—including California's Double Drive Time (DDT) mandate, which doubles the 25-minute drive between apartments to 50 billed minutes instead of a flat 1-hour depot fee. If your 10-mile move crosses a state border (such as Manhattan to Jersey City or DC to Arlington), federal FMCSA rules take over, requiring written binding or non-binding estimates and formal $0.60/lb vs. Full Value Protection options."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Audit Before Signing Any 10-Mile Moving Estimate"
+    },
+    {
+      "type": "p",
+      "text": "Before paying a deposit to a local carrier or reserving a weekend rental truck, lock down these four pricing details in writing:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify hourly minimum blocks, travel fee, and fuel/transport fee separately",
+          "text": "Confirm whether the quote wraps the $75–$145 transport charge and 1.0-hour depot fee into the rate or adds them at billing, and check 2- to 4-hour minimum labor clauses."
+        },
+        {
+          "name": "Run the 2-hour hybrid helper math against full-service rates",
+          "text": "Pairing a $174–$290 1-bedroom DIY truck setup with $170–$290 in 2-hour loading helpers totals $344–$580—capturing heavy lifting help at less than half the $820–$1,530 full-service bill."
+        },
+        {
+          "name": "Confirm building Certificate of Insurance (COI) and parking permits",
+          "text": "High-rise buildings that mandate a $1M/$2M COI often disallow uncertified labor-only helpers, making full-service movers mandatory for freight elevator access."
+        },
+        {
+          "name": "Source DIY cartons and quilted pads outside moving-day markups",
+          "text": "Buying boxes, tape, and pads yourself keeps material costs between $65 and $330 (Studio through 3BR), avoiding $180–$1,180 mover-supplied packing markups."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "High-Value Packing Tape & Quilted Blanket Specs for 10-Mile Moves"
+    },
+    {
+      "type": "p",
+      "text": "Whether you load a 15-ft rental truck yourself or pack boxes ahead of a full-service crew to shave $200–$850 off materials, sticking with commercial acrylic tape and properly weighted moving blankets stops split box seams and furniture scratches:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Heavy-Volume Box Sealing: BOMEI PACK Commercial 2.7-Mil Clear Acrylic Moving Tape 65 yd (12-Roll Case + Gun) delivers 780 total yards of 1.88 in x 65 yd 2.7-mil anti-splitting acrylic tape plus a handheld dispenser—sized to cover 3-bedroom box counts (10+ rolls) cleanly.",
+        "2–3BR Heavy Furniture Padding: Sure-Max 12 Pro Moving & Packing Blankets 80\" x 72\" (85 lb/dz Heavy-Duty Quilted) give you 12 double-stitched zig-zag polyester/cotton blankets at professional 85 lb/doz loft to shield dressers, wood tables, and narrow apartment door jambs.",
+        "1–2BR Standard Coverage: Simpli-Magic 72\" x 80\" Padded Moving Blankets (12-Pack, 65 lb/dz Mid-Weight) offer 12 versatile 80 x 72 in 65 lb/doz mid-weight quilted pads sized for wrapping dining chairs, bookcases, and elevator cab walls."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to tailor these 10-mile benchmarks to your exact square footage, walk-up stairs, and zip codes? Plug your move details into our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is a 10-mile move almost the same price as a 5-mile move with full-service movers?",
+      "a": "Both 5-mile and 10-mile relocations sit inside the <15-mile local tier ($75–$145 transport fee and 1.0-hour depot travel fee). An extra 5 miles adds only 10 to 15 minutes on the road—adding roughly $25 to $75 on an hourly crew clock rather than shifting into per-pound distance tariffs."
+    },
+    {
+      "q": "When does a 10-mile move switch from hourly billing to weight/volume tariffs?",
+      "a": "Across almost all US markets, carriers apply hourly rates up to 35–50 miles intrastate. Weight-based tariffs ($0.22–$0.36/lb regional or $0.42–$0.98/lb interstate) generally trigger once moves exceed 50–100 miles, though crossing a state line on a 10-mile metro move triggers federal FMCSA estimate paperwork."
+    },
+    {
+      "q": "How much gas and mileage should I budget for a 10-mile DIY rental truck?",
+      "a": "Factor round-trip odometer mileage from the rental lot to your old apartment, 10 miles to the new place, and back to the lot—typically 20 to 25 billed miles ($22–$42 across 15-ft to 26-ft trucks at $1.09–$1.69/mi) plus 2.0 to 2.5 gallons of fuel ($7–$9 at $3.55/gal and 10 mpg)."
+    },
+    {
+      "q": "How much should I tip local movers on a 10-mile apartment move?",
+      "a": "While optional, standard US etiquette for smooth service is $20–$40 per mover for half-day moves (4–5 hours) and $40–$60 per mover for full-day 2- or 3-bedroom moves (6–10 hours), handed individually at completion."
+    },
+    {
+      "q": "Does rental truck insurance cover broken furniture or overhead clearance strikes?",
+      "a": "Basic rental waivers (CDW/LDW) cover vehicle collision damage but frequently exclude overhead bridges/carports unless you buy an upgraded roof policy—and none cover cargo inside the box. By contrast, licensed movers provide $0.60/lb Released Value free and offer Full Value Protection upgrades."
+    }
+  ],
+  "amazonProductIds": [
+    "bomei-pack-commercial-27-mil-clear-acrylic-moving-tape-65-yd-12-",
+    "sure-max-12-pro-moving-and-packing-blankets-80-x-72-85-lb-dz-hea",
+    "simpli-magic-72-x-80-padded-moving-blankets-12-pack-65-lb-dz-mid"
+  ],
+  "related": [
+    "/local-vs-long-distance-apartment-moves/",
+    "/local-vs-long-distance-apartment-moves/10-mile-in-town-local-move-1-bedroom-budget/",
+    "/local-vs-long-distance-apartment-moves/10-mile-in-town-local-move-2-bedroom-and-3-bedroom-cost/",
+    "/local-vs-long-distance-apartment-moves/10-mile-in-town-local-move-transit-time-and-delivery-window/",
+    "/moving-boxes-and-wardrobe-kits/best-computer-monitor-and-desktop-pc-moving-boxes/"
+  ]
+}

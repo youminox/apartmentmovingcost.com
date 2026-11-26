@@ -1,0 +1,392 @@
+{
+  "slug": "complete-apartment-moving-budget-spreadsheet-template",
+  "pillar": "apartment-moving-cost-guides",
+  "path": "/apartment-moving-cost-guides/complete-apartment-moving-budget-spreadsheet-template/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "master relocation budget checklist ledger",
+  "title": "Complete Apartment Moving Budget Worksheet: 25 Line Items to Track",
+  "seoTitle": "Master Relocation Budget Checklist Ledger: 25 Moving Line Items",
+  "metaDescription": "Master relocation budget checklist ledger: track 25 apartment moving line items ($142–$10,124+). Compare movers vs. DIY truck rates in our calculator.",
+  "excerpt": "Build a realistic master relocation budget checklist ledger covering all 25 line items across mover labor, rental trucks, building access fees, packing materials, and move-out recovery. Compare true full-service vs. DIY totals from studio units to 4-bedroom lofts so lease transitions never blindside your cash flow.",
+  "quickAnswer": "A complete US apartment moving budget typically totals $640–$4,739 locally (under 15 miles) with full-service movers and self-packed boxes—or $101–$531 for a DIY rental truck plus materials—before housing deposits, cleaning, and contingency reserves. Across 25 tracked line items, long-distance apartment relocations scale from $1,084–$3,498 regionally (160 mi) up to $3,626–$10,124+ cross-country (1,800 mi) with carriers, versus $353–$3,303+ for a one-way DIY truck move.",
+  "readingMinutes": 10,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic wide-angle morning photograph inside a sunlit hardwood-floor US apartment living room showing an open silver laptop displaying blank spreadsheet grid lines on a small oak dining table beside neatly stacked brown corrugated moving boxes, a clear tape dispenser, and quilted furniture pads draped over a wooden chair, natural daylight through a tall window, 35mm DSLR shot, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Open laptop on an oak dining table next to stacked corrugated moving boxes and quilted furniture blankets inside a sunlit US apartment"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Single-Line Moving Quotes Miss 30% to 45% of Real Apartment Costs"
+    },
+    {
+      "type": "p",
+      "text": "Most renters anchor their relocation budget to a single number—either an hourly mover rate ($125–$315/hr) or a rental truck banner rate ($20–$85/day)—only to watch actual cash outflows climb 30% to 45% during move week. Mandatory 1.0–1.25 hour portal-to-portal dispatch fees, walk-up stair charges, building Certificate of Insurance (COI) requirements, highway tolls, 10 MPG truck fuel, and move-out deep cleaning routinely add $450 to $1,800 outside the base carrier quote."
+    },
+    {
+      "type": "p",
+      "text": "Using a structured master relocation budget checklist ledger solves that blind spot by separating fixed baseline contracts from variable apartment triggers before you book a crew or reserve a 15-ft truck. Whether you are moving 420 cu ft out of a 1-bedroom (3,200 lbs) across town or shipping 980 cu ft from a 3-bedroom (7,800 lbs) across state lines, tracking all 25 line items below keeps both upfront deposits and moving-day add-ons accounted for."
+    },
+    {
+      "type": "h2",
+      "text": "The 25-Line-Item Master Relocation Budget Checklist Ledger"
+    },
+    {
+      "type": "p",
+      "text": "Copy the 25 line items below directly into Google Sheets or Excel as your master relocation budget checklist ledger, using a standard 1-bedroom apartment (600–850 sq ft, 420 cu ft, 3,200 lbs) as the reference column alongside variable interstate and unit-size scaling triggers."
+    },
+    {
+      "type": "table",
+      "caption": "25-Item Master Apartment Moving Budget Worksheet (1-Bedroom Local Baseline + Variable Scaling Triggers)",
+      "headers": [
+        "# & Budget Line Item",
+        "1BR Full-Service Benchmark",
+        "1BR DIY Rental Truck Benchmark",
+        "Scaling Formula / Variable Trigger"
+      ],
+      "rows": [
+        [
+          "1. Base Moving Crew Hourly Labor",
+          "$520 – $1,050 (2 movers, 4–6h @ $130–$175/hr)",
+          "$0 (or $170–$290 for 2-hr loading help)",
+          "Studio 3–4h ($125–$165/hr) up to 4BR 8.5–12h ($235–$315/hr)"
+        ],
+        [
+          "2. Dispatch & Travel Time Fee",
+          "$130 – $175 (1.0 hr at crew rate)",
+          "$0",
+          "1.0 hr standard local; 1.25 hrs for 4BR/Lofts; California DDT rules"
+        ],
+        [
+          "3. Carrier Truck / Linehaul Transport",
+          "$75 – $145 local (<15 mi)",
+          "$30 – $40/day + $1.09–$1.49/mi local",
+          "Metro 35 mi: $140–$260; Interstate: $0.22–$0.98/lb + $380–$2,480"
+        ],
+        [
+          "4. Truck Fuel (10 MPG @ $3.55/gal) & Tolls",
+          "Included in local fee / carrier surcharge",
+          "$4 – $18 local; $57–$639 one-way + tolls",
+          "Divide route miles by 10 MPG × $3.55/gal; add $10–$85 turnpike tolls"
+        ],
+        [
+          "5. Furniture Load Complexity Variance",
+          "-$98 to +$231 (-15% to +22% labor)",
+          "May jump truck size (+$10–$15/day)",
+          "0.85x minimalist vs. 1.0x standard vs. 1.22x solid-wood/sectional load"
+        ],
+        [
+          "6. Walk-Up Stair Flight Surcharges",
+          "$55 – $340 flat + 0.5–3.0 crew hrs",
+          "$0 cash (adds 1–3 hrs + loading help)",
+          "2nd fl: $55–$95; 3rd fl: $110–$190; 4th–5th fl: $185–$340"
+        ],
+        [
+          "7. Freight or Shared Elevator Staging",
+          "$45 – $175 flat + 0.5–1.75 crew hrs",
+          "$0 – $500 refundable HOA/building deposit",
+          "Reserved freight: 0.5–1.0h; shared passenger cab: 1.0–1.75h"
+        ],
+        [
+          "8. Certificate of Insurance (COI) Endorsement",
+          "$0 – $75 per building",
+          "$0 (unless building requires vendor only)",
+          "Additional-insured wording ($1M–$2M) for mid-rise/high-rise towers"
+        ],
+        [
+          "9. Long-Carry (>75 ft) & Shuttle Fees",
+          "$65 – $135 long carry",
+          "$0 (park closer with shorter 12–15 ft box)",
+          "Interstate narrow-street semi-truck shuttle transfers add $250–$650"
+        ],
+        [
+          "10. Bulky Sectional & King Bed Disassembly",
+          "$60 – $130 flat / labor time",
+          "$0 – $15 (metric hex set & hardware bags)",
+          "Applies to modular sectionals, storage beds, and glass dining tables"
+        ],
+        [
+          "11. Heavy Appliances & Peloton Handling",
+          "$75 – $160 specialty carry",
+          "$0 – $40 (rent heavy appliance dolly)",
+          "Licensed gas-line disconnect/cap-off adds $95–$220 if required"
+        ],
+        [
+          "12. Moving Boxes, Wardrobes & Acrylic Tape",
+          "$95 – $160 self-pack; $290–$520 mover-pack",
+          "$95 – $160 (12 sm, 15 med, 8 lg, 2 ward)",
+          "Studio $65–$110 DIY up to 4BR $265–$420 DIY ($920–$1,560 mover-pack)"
+        ],
+        [
+          "13. Quilted Furniture Pads & Stretch Wrap",
+          "Included in carrier service",
+          "$25 – $85 (12 blankets + stretch film)",
+          "Studio uses ~6 pads; 2BR needs ~18 pads; 4BR uses ~30 pads"
+        ],
+        [
+          "14. Mattress Bags & Upholstery Plastic Covers",
+          "$25 – $45 per carrier-bagged mattress",
+          "$18 – $55 (1–2 bags + sofa sleeve)",
+          "Budget 1 bag (Studio/1BR), 2 (2BR), 3 (3BR), or 4 (4BR)"
+        ],
+        [
+          "15. Door Jamb, Banister & Floor Protection",
+          "Included (verify floor Masonite in quote)",
+          "$25 – $60 reusable jamb/banister sleeves",
+          "Prevents $200–$600 landlord deductions on narrow turnarounds"
+        ],
+        [
+          "16. Dollies, E-Track Straps & Hand Trucks",
+          "Included on carrier truck",
+          "$25 – $75 truck accessory rental/purchase",
+          "4-wheel platform dolly + appliance hand truck + 1,000-lb tie-downs"
+        ],
+        [
+          "17. Moving Valuation vs. Truck Damage Waiver",
+          "$0 ($0.60/lb basic) or $120–$350 FVP",
+          "$15 – $45/day SafeMove / cargo waiver",
+          "Full Value Protection typically runs 1%–2% of declared inventory value"
+        ],
+        [
+          "18. Curb Parking Permits & Meter Bagging",
+          "$0 – $180 municipal permit",
+          "$0 – $180 (or $75–$250 ticket risk)",
+          "Required in dense downtown zones without dedicated loading docks"
+        ],
+        [
+          "19. Move-In Deposits & Overlap Rent",
+          "$1,400 – $4,500+ lease cash outlay",
+          "$1,400 – $4,500+ lease cash outlay",
+          "First month + deposit + $50–$400 pet/app fees + 2–7 days overlap rent"
+        ],
+        [
+          "20. Utility Activation, ISP & Renter's Policy",
+          "$40 – $220 setup / transfers",
+          "$40 – $220 setup / transfers",
+          "Electric/gas start ($25–$90), internet setup ($0–$100), policy transfer"
+        ],
+        [
+          "21. Overnight Truck Hold / 30-Day Storage (SIT)",
+          "$150 – $450/night layover; $110–$290/mo SIT",
+          "$30 – $40 extra truck day + padlock",
+          "Triggered when lease-end at noon precedes new-key handoff next day"
+        ],
+        [
+          "22. Junk Haul-Away & Transfer Station Dump",
+          "$140 – $550 pro (1/8 to 1/2 dump load)",
+          "$45 – $120 landfill tipping fee run",
+          "Purging 150 cu ft early trims ~0.75–1.5 hrs local mover labor"
+        ],
+        [
+          "23. Move-Out Deep Cleaning & Wall Patch",
+          "$210 – $320 pro 1BR turnover clean",
+          "$35 – $85 DIY spackle, blades, degreaser",
+          "Studio $160–$240; 2BR $290–$440; 3BR $380–$560 pro clean"
+        ],
+        [
+          "24. Crew Gratuity, Water & Highway Lodging",
+          "$40 – $160 crew tip + cold drinks",
+          "$140 – $240/night interstate hotels",
+          "$20–$50/mover local half-day; 2–5 nights lodging on 600–1,800 mi drives"
+        ],
+        [
+          "25. Unplanned Relocation Contingency (10%–15%)",
+          "$120 – $300 local; $350–$800 interstate",
+          "$50 – $150 local; $250–$450 one-way",
+          "Absorbs traffic overtime, extra boxes, or emergency loading help"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Furniture Density Swings Labor by Nearly 40% Spread",
+      "text": "Two 1-bedroom apartments with identical 750 sq ft footprints rarely cost the same to move. A minimalist setup (0.85x load factor—platform bed, compact loveseat, 15–20 cartons) finishes closer to 4 hours total, whereas a heavy solid-wood setup (1.22x factor—heavy dresser, large sectional, dense bookcases) pushes crew hours past 6–7 hours plus disassembly fees."
+    },
+    {
+      "type": "h2",
+      "text": "Unit-Size & Distance Rollups: Core Relocation Spend vs. True All-In Budget"
+    },
+    {
+      "type": "p",
+      "text": "Before layering in landlord security deposits (which you eventually recover or roll over from your previous unit), examine how core moving spend—crew labor or linehaul freight, truck transport, and packing materials—scales across all five apartment sizes locally (<15 miles) and across regional/interstate mileage bands."
+    },
+    {
+      "type": "table",
+      "caption": "2026–2027 Core Relocation Totals (Excl. Lease Deposits & Optional Junk/Clean Fees)",
+      "headers": [
+        "Apartment Size & Distance",
+        "Crew Labor or Weight Linehaul",
+        "Transport / Truck + Fuel",
+        "Materials (DIY Pack / Pro Pack)",
+        "Full-Service Total (Self / Pro Pack)",
+        "DIY Rental Truck Total (Incl. Materials)"
+      ],
+      "rows": [
+        [
+          "Studio Local (<15 mi, 250 cu ft / 2,000 lbs)",
+          "$500 – $825 (2 movers, 4–5h billed)",
+          "$75 – $145 (DIY 10-ft: $36–$51)",
+          "$65–$110 / $180–$320",
+          "$640–$1,080 / $755–$1,290",
+          "$101 – $161"
+        ],
+        [
+          "1BR Local (<15 mi, 420 cu ft / 3,200 lbs)",
+          "$650 – $1,225 (2 movers, 5–7h billed)",
+          "$75 – $145 (DIY 15-ft: $47–$62)",
+          "$95–$160 / $290–$520",
+          "$820–$1,530 / $1,015–$1,890",
+          "$142 – $222"
+        ],
+        [
+          "2BR Local (<15 mi, 680 cu ft / 5,400 lbs)",
+          "$1,050 – $1,998 (3 movers, 6–8.5h billed)",
+          "$75 – $145 (DIY 20-ft: $59–$78)",
+          "$145–$235 / $460–$820",
+          "$1,270–$2,378 / $1,585–$2,963",
+          "$204 – $313"
+        ],
+        [
+          "3BR Local (<15 mi, 980 cu ft / 7,800 lbs)",
+          "$1,650 – $3,098 (4 movers, 7.5–10.5h billed)",
+          "$75 – $145 (DIY 26-ft: $70–$95)",
+          "$205–$330 / $680–$1,180",
+          "$1,930–$3,573 / $2,405–$4,423",
+          "$275 – $425"
+        ],
+        [
+          "4BR Loft Local (<15 mi, 1,280 cu ft / 10,200 lbs)",
+          "$2,291 – $4,174 (4 movers, 9.75–13.25h billed)",
+          "$75 – $145 (DIY 26-ft: $81–$111)",
+          "$265–$420 / $920–$1,560",
+          "$2,631–$4,739 / $3,286–$5,879",
+          "$346 – $531"
+        ],
+        [
+          "1BR Intrastate Regional (160 mi, 3,200 lbs)",
+          "$704 – $1,152 ($0.22–$0.36/lb)",
+          "$380 – $690 (DIY 2d: $258–$342)",
+          "$95–$160 / $290–$520",
+          "$1,179–$2,002 / $1,374–$2,362",
+          "$353 – $502 (excl. lodging)"
+        ],
+        [
+          "1BR Cross-Country (1,800 mi, 3,200 lbs)",
+          "$2,176 – $3,136 ($0.68–$0.98/lb)",
+          "$1,450 – $2,480 (DIY 5d: $2,373–$3,143)",
+          "$95–$160 / $290–$520",
+          "$3,721–$5,776 / $3,916–$6,136",
+          "$2,468 – $3,303 (excl. hotels)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "FMCSA Estimate Types & State Tariff Rules Affect Column Variance",
+      "text": "On interstate moves across state lines, federal FMCSA rules distinguish between Non-Binding Estimates (final bill adjusts to actual scale weight, capped at 110% due at delivery with 30 days to bill the balance) and Binding Estimates (locked price unless you add inventory or access triggers). Locally, states like California enforce Double Drive Time (DDT) on intrastate hourly billing, meaning transit time between origin and destination apartments is legally doubled instead of charging a flat travel hour."
+    },
+    {
+      "type": "h2",
+      "text": "Spreadsheet Column Setup & Formula Rules That Prevent Budget Creep"
+    },
+    {
+      "type": "p",
+      "text": "A checklist ledger only stops overspending when its columns separate recoverable cash (like utility and apartment security deposits) from sunk relocation expenses (crew wages, fuel, 32-ECT cartons, and tipping fees). Structure your worksheet with six active columns and automatic sum rules:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Column A–B (Category & Line Item): Group rows into Labor & Freight, Building Access, Packing Supplies, Lease/Utility Transition, and Exit Recovery so you can spot which bucket is inflating.",
+        "Column C (Quoted / Low-High Benchmark): Enter both your written mover or truck quote and a realistic upper bound (for instance, 6 billed hours instead of 4.5 hours on a 1-bedroom).",
+        "Column D (Trigger Status — Fixed vs. Conditional): Tag items like COI endorsements, stair fees, or overnight truck holds as 'Conditional' until both building managers confirm elevator rules in writing.",
+        "Column E (Recoverable vs. Sunk Flag): Separate refunded security deposits and refundable elevator holds ($100–$500) into a cash-flow bridge subtotal so they do not distort your net moving cost.",
+        "Column F (Actual Paid & Variance Formula): Use `=F2-C2` across every row, updating receipts the same afternoon you buy boxes, pay fuel pumps, or settle the final Bill of Lading.",
+        "Contingency Row Rule: Lock Row 25 at 10% of sunk moving costs for ground-floor local moves, or 15% when combining walk-up stairs, street parking, or multi-day interstate driving."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Packing & Deposit-Protection Gear That Cuts Hidden Ledger Leaks"
+    },
+    {
+      "type": "p",
+      "text": "Buying piecemeal supplies at retail truck counters on moving morning inflates Line Items 12 through 15 by 40% to 75%, while skipping frame protection invites expensive landlord drywall deductions. Pre-buying standardized packing hardware keeps your materials column predictable—especially when moving a studio or 1-bedroom apartment on a tight DIY or hybrid budget."
+    },
+    {
+      "type": "p",
+      "text": "Start Line Item 12 with the Uboxes Economy Studio & 1-Bedroom Apartment Moving Box Kit (20 Boxes + Tape), which supplies 20 uniform small and medium 32-ECT corrugated cartons alongside acrylic packing tape and a marker—strong enough for dense kitchenware and books without collapsing inside stacked tiers. For Line Item 13 on a DIY rental truck, the 72\" x 80\" Camo & Blue Quilted All-Purpose Furniture Moving Blankets (6-Pack) deliver 65 lb/doz zig-zag stitched padding across an 80 x 72 in footprint, buffering dressers and bookcases against corrugated metal E-track rails during highway turns. Finally, protect Line Item 15—and your security deposit—on tight apartment entries using Door Jamb & Banister Padded Neoprene Protector Sleeves (3-Piece Walk-Up Set), featuring 54\" tall spring-clamp neoprene guards that snap onto door frames and stair rails before bulky sofas clear the threshold."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Sequence to Build, Audit, and Close Your Moving Budget Ledger"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inventory Cubic Volume & Purge Unwanted Gear (28 Days Out)",
+          "text": "Walk each room and estimate cubic feet (250 cu ft studio up to 1,280 cu ft 4BR), tagging worn furniture for donation or dump runs before collecting quotes so you drop load volume early."
+        },
+        {
+          "name": "Verify Both Buildings' COI, Elevator, and Stair Rules (21 Days Out)",
+          "text": "Email origin and destination leasing offices to confirm freight elevator booking slots, COI additional-insured language, stair count, and curb parking distance (>75 ft long-carry triggers)."
+        },
+        {
+          "name": "Compare Three Itemized Quotes Against Your DIY Truck Total (14 Days Out)",
+          "text": "Request written Binding or Not-to-Exceed estimates listing crew size, hourly rate, travel fee, truck fee, and stair/elevator surcharges side-by-side against a 1-day or one-way truck rental plus fuel and materials."
+        },
+        {
+          "name": "Pre-Order Standardized 32-ECT Boxes, Pads, and Jamb Guards (10 Days Out)",
+          "text": "Order your full carton, 5-mil mattress bag, and blanket kit online before packing week so zero last-minute hardware store trips blow up Line Items 12–16."
+        },
+        {
+          "name": "Reconcile Final Bill of Lading, Cleaning, and Deposit Bridge (Move +3 Days)",
+          "text": "Log actual crew hours, fuel receipts, cleaning bills, and utility start fees in Column F, then verify that your old landlord's itemized deposit statement matches your move-out photos."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact apartment size, flight of stairs, mileage, and packing preference into our Apartment Moving Cost Calculator, or benchmark cash savings side-by-side in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do apartment walk-up stair flight surcharges and 1-hour travel fees appear on my budget?",
+      "a": "Most US local movers charge a mandatory 1.0-hour travel fee (1.25 hours for 4BR lofts) at the full crew hourly rate ($125–$315/hr) to cover truck dispatch from their yard and return, though California intrastate moves substitute Double Drive Time (doubling transit minutes between apartments). Walk-up stairs add both extra crew carrying time and flat surcharges: roughly 0.5–1.0 hr + $55–$95 for 2nd floor (1 flight), 1.0–1.75 hrs + $110–$190 for 3rd floor (2 flights), and 1.75–3.0 hrs + $185–$340 for 4th–5th floor walk-ups."
+    },
+    {
+      "q": "Do I really need to budget for a building Certificate of Insurance (COI) and elevator deposit?",
+      "a": "If either apartment is in a professionally managed mid-rise, high-rise, or HOA-governed condo building, yes. Property managers routinely require a $1M–$2M COI naming the owner and management LLC as additional insured ($0–$75 carrier processing fee) plus a refundable $100–$500 freight elevator damage deposit before granting move-in dock clearance."
+    },
+    {
+      "q": "What is the difference between FMCSA Binding and Non-Binding estimates on interstate apartment budgets?",
+      "a": "Under FMCSA rules for interstate household moves, a Non-Binding Estimate gives an approximate price based on estimated weight ($0.22–$0.98/lb plus transport fees), and your final invoice rises or falls with actual certified truck scale weight—capped at 110% payable upon delivery (with the balance billed 30 days later). A Binding Estimate locks the total in advance as long as your inventory count, access conditions, and add-on services match the written survey."
+    },
+    {
+      "q": "Should my materials ledger budget for 32-ECT or 48-ECT boxes, 85-lb blankets, and 5-mil mattress bags?",
+      "a": "For standard apartment glassware, pantry items, and folded clothes packed by yourself or stacked 3–4 cartons high in a 15-ft DIY truck, 32-ECT single-wall boxes ($65–$235 total for studio through 2BR kits) deliver ample edge-crush strength at lower cost, whereas heavy book collections, records, or double-stacked interstate pallets benefit from stiffer 44–48-ECT or double-wall cartons. Similarly, reserve heavier 85-lb/doz quilted pads for heirloom wood furniture inside pro trucks (versus 65-lb/doz pads for budget DIY wrapping), and always spend a few dollars extra for heavy 5-mil to 6-mil gusseted mattress bags rather than thin 2-mil covers that tear on concrete stairwell corners."
+    },
+    {
+      "q": "How much cash bridge should I set aside beyond the moving company invoice?",
+      "a": "Keep two separate lines in your master ledger: a refundable housing cash bridge ($1,400–$4,500+ covering new move-in rent, security deposit, and overlap days before your old deposit returns in 14–30 days) and a non-recoverable 10%–15% moving contingency ($120–$300 local; $350–$800 interstate) for overtime traffic, missing cartons, or last-minute move-out deep cleaning ($160–$560)."
+    }
+  ],
+  "amazonProductIds": [
+    "72-x-80-camo-and-blue-quilted-all-purpose-furniture-moving-blank",
+    "door-jamb-and-banister-padded-neoprene-protector-sleeves-3-piece",
+    "uboxes-economy-studio-and-1-bedroom-apartment-moving-box-kit-20-"
+  ],
+  "related": [
+    "/apartment-moving-cost-guides/",
+    "/apartment-moving-cost-guides/cost-of-2-movers-for-2-hours/",
+    "/apartment-moving-cost-guides/cost-of-2-movers-for-3-hours/",
+    "/apartment-moving-cost-guides/cost-of-2-movers-for-4-hours/",
+    "/moving-blankets-and-mattress-bags/best-armchair-recliner-and-loveseat-plastic-moving-covers/"
+  ]
+}

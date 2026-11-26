@@ -1,0 +1,269 @@
+{
+  "slug": "100-mile-intrastate-same-day-move-1-bedroom-budget",
+  "pillar": "local-vs-long-distance-apartment-moves",
+  "path": "/local-vs-long-distance-apartment-moves/100-mile-intrastate-same-day-move-1-bedroom-budget/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "single bedroom budget 100 mile intrastate same day move e8",
+  "title": "1-Bedroom Solo Renter Budget on a 100-Mile Same-Day Intrastate Apartment Move [Tier #8]",
+  "seoTitle": "1BR 100-Mile Same-Day Intrastate Move Budget: Movers vs. 15-Ft Truck",
+  "metaDescription": "1-bedroom 100-mile same-day intrastate move budget: $1,179–$2,002 full-service movers vs. $279–$404 for a 15-ft truck. Compare costs in our calculator.",
+  "excerpt": "Moving a 600–850 sq ft 1-bedroom apartment 100 miles within the same state comes down to an $875–$1,598 gap between full-service crews and a one-way 15-ft rental truck. Audit every line item side by side—from intrastate weight tariffs and fuel burn to hybrid loading helpers.",
+  "quickAnswer": "For a standard 1-bedroom apartment (420 cu ft, 3,200 lbs) moving 100 miles on a same-day intrastate schedule, full-service movers cost $1,179–$2,002 on the ground floor when you pack your own boxes (or $1,374–$2,362 with mover-supplied packing). Renting a 2-day one-way 15-ft DIY truck cuts core spending to $279–$404—covering $60–$80 truck base, $88–$128 mileage, $36 fuel ($3.55/gal at 10 mpg), and a $95–$160 packing kit—or $449–$694 with 2-hour origin loading helpers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic late-morning curb view outside a contemporary American 1-bedroom brick apartment building showing a 15-foot rental box truck parked legally in a loading bay with a solo renter wheeling stacked 32-ECT cardboard boxes and zippered moving bags beside a queen mattress wrapped in clear 5-mil polyethylene toward the open ramp, natural daylight, zero text, zero logos, zero watermarks",
+    "alt": "Solo renter staging stacked moving boxes, zippered moving bags, and a wrapped queen mattress behind a 15-foot rental truck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "1-Bedroom 100-Mile Same-Day Line Items: Full-Service vs. 15-Ft Truck vs. Hybrid"
+    },
+    {
+      "type": "p",
+      "text": "A typical US 1-bedroom apartment covers 600 to 850 sq ft and holds about 420 cu ft (3,200 lbs) across a queen mattress and box spring, three-seat sofa, dresser, dining table, 35 boxes, and 2 wardrobe cartons. At 100 miles intrastate, solo renters sit right at a pricing crossroads: too far for a short 1-hour local travel fee, yet close enough that a dedicated truck completes load, two hours of highway driving, and unload before dinner."
+    },
+    {
+      "type": "p",
+      "text": "On a full-service invoice, regional carriers typically apply either an intrastate weight tariff ($0.22–$0.36/lb on 3,200 lbs plus a $380–$690 regional transport fee) or an expanded same-day hourly clock totaling 8.0 to 10.0 billed hours including round-trip driving. Meanwhile, DIY renters step into a 12–15 ft box truck (~764 cu ft capacity) instead of a tight 10-ft cargo van (~400 cu ft) so a rigid queen box spring and upright dresser fit cleanly without leaving items behind 100 miles from home."
+    },
+    {
+      "type": "table",
+      "caption": "Itemized 100-Mile Same-Day 1-Bedroom Budget (Ground Floor, Self-Packed vs. Mover-Packed)",
+      "headers": [
+        "Budget Line Item",
+        "2-Day One-Way 15-Ft DIY",
+        "1-Day Round-Trip 15-Ft Trap",
+        "Hybrid: 15-Ft + 2-Hr Origin Helpers",
+        "Full-Service Movers (3,200 lbs)"
+      ],
+      "rows": [
+        [
+          "Crew Labor / Origin Helpers",
+          "$0 (solo + friend load)",
+          "$0 (solo + friend load)",
+          "$170 – $290 (2 labor-only helpers, 2 hrs)",
+          "$704 – $1,152 (@ $0.22–$0.36/lb)"
+        ],
+        [
+          "Truck Base Rate",
+          "$60 – $80 (2 days @ $30–$40/day)",
+          "$30 – $40 (1 day local rate)",
+          "$60 – $80 (2 days @ $30–$40/day)",
+          "Included in carrier dispatch"
+        ],
+        [
+          "Mileage / Regional Transport Fee",
+          "$88 – $128 (100 mi @ $0.88–$1.28/mi)",
+          "$218 – $298 (200 mi @ $1.09–$1.49/mi)",
+          "$88 – $128 (100 mi @ $0.88–$1.28/mi)",
+          "$380 – $690 regional transport fee"
+        ],
+        [
+          "Fuel Burn (10 MPG @ $3.55/gal)",
+          "$36 (10 gallons one-way)",
+          "$71 (20 gallons round-trip)",
+          "$36 (10 gallons one-way)",
+          "Included in regional transport"
+        ],
+        [
+          "1BR Packing Kit (12S/15M/8L/2W/5T/12B/1M)",
+          "$95 – $160 (DIY sourced)",
+          "$95 – $160 (DIY sourced)",
+          "$95 – $160 (DIY sourced)",
+          "$95 – $160 (DIY) / $290 – $520 (mover)"
+        ],
+        [
+          "Core Subtotal (Before Waivers)",
+          "$279 – $404",
+          "$414 – $569",
+          "$449 – $694",
+          "$1,179 – $2,002 (DIY) / $1,374 – $2,362 (mover)"
+        ],
+        [
+          "Optional Waivers & 2nd-End Help",
+          "+$28 – $70 (2-day CDW/Safemove)",
+          "+$15 – $35 (1-day CDW/Safemove)",
+          "+$170 – $290 destination helpers + CDW",
+          "Released Value $0.60/lb included free"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Hourly Same-Day Dispatch Compares to Weight Tariffs at 100 Miles"
+    },
+    {
+      "type": "p",
+      "text": "Depending on your state utility commission—such as Texas TxDMV, California BHGS, Illinois ICC, or Florida intrastate carriers—a 100-mile same-day 1-bedroom quote can arrive formatted two ways. Under a weight-and-distance tariff, 3,200 lbs billed at $0.22–$0.36/lb equals $704–$1,152, plus a $380–$690 regional transport fee and $95–$160 in self-bought cartons for a $1,179–$2,002 total."
+    },
+    {
+      "type": "p",
+      "text": "Under an hourly same-day dispatch model, a 2-mover crew charges $130–$175/hr across 4.0 to 6.0 active loading and unloading hours plus roughly 3.5 to 4.0 highway driving hours (loaded trip plus empty return to the origin yard), totaling $975–$1,750 in crew labor before fuel surcharges or transport fees. In California, Double Drive Time (DDT) doubles actual point-to-point drive time on moves inside 100 constructive miles—meaning a 105-minute highway transit converts into 210 billed minutes (3.5 hours) right inside the crew clock."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why a 2-Day One-Way 15-Ft Truck Saves $135–$165 Over a Local Round-Trip Return",
+      "text": "Solo renters often assume returning a local rental truck the same night saves money over a 2-day one-way contract. On a 100-mile corridor, however, local round-trip mileage ($1.09–$1.49/mi across 200 miles = $218–$298) plus 20 gallons of fuel ($71) totals $414–$569—costing $135 to $165 MORE than a 2-day one-way rental ($279–$404) while eliminating two extra hours of late-night return driving."
+    },
+    {
+      "type": "h2",
+      "text": "Walk-Up Stairs, Elevators & Furniture Density Modifiers on a 100-Mile 1BR"
+    },
+    {
+      "type": "p",
+      "text": "Base 100-mile figures assume ground-floor or loading-dock paths and standard furniture (1.0x load). Once you add second- through fifth-floor walk-up stairs, unreserved passenger elevators, or solid-wood dressers (1.22x heavy load), full-service bills rise quickly while a minimalist 1-bedroom setup (0.85x load, ~357 cu ft / 2,720 lbs) sheds meaningful linehaul weight."
+    },
+    {
+      "type": "table",
+      "caption": "Access & Load Modifiers Applied to a 100-Mile Same-Day 1-Bedroom Move",
+      "headers": [
+        "Access / Load Condition",
+        "Mover Time & Accessorial Add-On",
+        "Adjusted Mover Total (DIY-Packed)",
+        "DIY 15-Ft Truck Adjustment"
+      ],
+      "rows": [
+        [
+          "Reserved Freight Elevator",
+          "+0.5 – 1.0 hr | +$45 – $95 flat",
+          "$1,289 – $2,272",
+          "COI waived for DIY; pad elevator cab if required"
+        ],
+        [
+          "Shared Passenger Elevator",
+          "+1.0 – 1.75 hrs | +$85 – $175 flat",
+          "$1,394 – $2,483",
+          "Slow cycle times; add $170–$290 2-hr origin helpers"
+        ],
+        [
+          "2nd-Floor Walk-Up (1 Flight)",
+          "+0.5 – 1.0 hr | +$55 – $95 flat",
+          "$1,299 – $2,272",
+          "Doable solo with forearm straps & hand truck"
+        ],
+        [
+          "3rd-Floor Walk-Up (2 Flights)",
+          "+1.0 – 1.75 hrs | +$110 – $190 flat",
+          "$1,419 – $2,498",
+          "Hybrid 2-hr helpers ($170–$290) save back strain"
+        ],
+        [
+          "4th–5th Floor Walk-Up (3–4 Flights)",
+          "+1.75 – 3.0 hrs | +$185 – $340 flat",
+          "$1,592 – $2,867",
+          "Hire helpers at both ends ($340–$580) or full-service"
+        ],
+        [
+          "Long Carry (>75 ft to Curb)",
+          "+$65 – $135 flat accessorial",
+          "$1,244 – $2,137",
+          "Use 4-wheel platform cart to batch 6 boxes per trip"
+        ],
+        [
+          "Minimalist 1BR (0.85x, ~2,720 lbs)",
+          "-15% weight/time (~$106–$173 saved)",
+          "$1,073 – $1,829",
+          "May downsize to 10-ft cargo van ($219–$321) if foam bed"
+        ],
+        [
+          "Heavy Solid-Wood (1.22x, ~3,904 lbs)",
+          "+22% weight/time (+$155–$253)",
+          "$1,334 – $2,255",
+          "15-ft box truck (~764 cu ft) still handles single trip"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Solo Renter Plan for a 100-Mile Same-Day 1-Bedroom Move"
+    },
+    {
+      "type": "p",
+      "text": "Running a solo 1-bedroom relocation across 100 miles means avoiding missed truck pickups, uncertified helper turn-aways, and empty-stomach highway delays. Follow these five checkpoints during move week:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify origin and destination COI rules before booking hybrid helpers",
+          "text": "Elevator buildings requiring a $1M/$2M Certificate of Insurance routinely block uninsured labor-only helpers from the freight elevator—meaning high-rise renters must either carry boxes down themselves or hire licensed full-service movers."
+        },
+        {
+          "name": "Pack all 35 cartons and 2 wardrobes yourself to save $455–$885",
+          "text": "Sourcing your own 1BR kit runs $95–$160 versus $290–$520 for mover-supplied materials, and finishing every box before 8:00 AM eliminates 2.0 to 3.0 hours of paid crew packing labor ($260–$525)."
+        },
+        {
+          "name": "Purge heavy flat-pack furniture worth less than $150",
+          "text": "On a weight-billed 100-mile tariff ($0.22–$0.36/lb), leaving behind a 300-lb particleboard bookshelf and worn futon shaves $66 to $108 off carrier freight while freeing 15-ft truck floor space."
+        },
+        {
+          "name": "Split soft closet textiles into car-trunk moving bags",
+          "text": "Loading folded clothes, linens, and pillows into heavy-duty zippered moving bags placed in your personal car cuts cardboard spending and prevents awkward wardrobe tipping inside the truck."
+        },
+        {
+          "name": "Refill the 15-ft truck with 10 gallons before key drop-off",
+          "text": "Stopping at a standard highway station ($3.55/gal) adds ~$36 to your ledger versus $60–$85 in rental-depot refueling surcharges, and keeps your 100-mile return receipt clean."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "High-Efficiency Kits, Closet Bags & 5-Mil Queen Mattress Protection"
+    },
+    {
+      "type": "p",
+      "text": "Equipping a 1-bedroom solo move with partitioned glassware inserts, high-volume trunk bags, and puncture-resistant bedding sleeves protects fragile items and apartment security deposits across 100 miles of interstate vibration:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Fragile Kitchen & Full-Unit Coverage: The Cheap Cheap 2-Bedroom Deluxe Apartment Moving Kit with Dish & Glass Pack (42 Boxes) supplies 42 corrugated cartons built to 32 ECT standards with dedicated stemware and plate dividers—ideal when a well-stocked 1-bedroom kitchen or home office needs extra partitioned boxes beyond a bare 35-box kit.",
+        "Elevator & Car-Trunk Closet Runs: TICONN Extra-Large Heavy-Duty Moving Bags with Reinforced Wrap Handles (8-Pack) offer eight 95-liter zippered bags stitched with 65-lb wrap webbing and clear label pockets to move hanging clothes, towels, and bedding in a sedan trunk or rolling cart.",
+        "Clean 100-Mile Bed Transport: The 5-Mil Extra-Thick Clear Polyethylene Queen Mattress & Box Spring Bags (2-Pack) by Cosy Family wraps both a Queen or Full-XL mattress and box spring inside 5.0-mil virgin polyethylene sleeves that block grease, road moisture, and splinters on truck walls."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact 1-bedroom 100-mile same-day move—factoring in stair flights, elevator fees, and hybrid helpers—using our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 1-bedroom apartment fit inside a 10-ft cargo van for a 100-mile move?",
+      "a": "Only if you own a minimalist layout (0.85x load, under ~357 cu ft) with a compressible foam mattress and no bulky sectional. Standard 1-bedroom apartments average 420 cu ft (3,200 lbs), which overflows a 10-ft van once a rigid queen box spring and sofa are loaded—making a 12–15 ft box truck (~764 cu ft) essential because you cannot make a second 200-mile round trip easily."
+    },
+    {
+      "q": "Is a 100-mile move billed by the hour or by weight within the same state?",
+      "a": "Both billing models appear at 100 miles depending on state tariffs and carrier policy. Weight-based intrastate carriers bill $0.22–$0.36/lb ($704–$1,152 for 3,200 lbs) plus a $380–$690 regional fee, while hourly carriers charge 4.0–6.0 work hours plus 3.5–4.0 driving hours at $130–$175/hr. Always demand a written not-to-exceed or binding estimate showing which method governs your invoice."
+    },
+    {
+      "q": "Why does a 2-day one-way rental cost less than a 1-day local rental at 100 miles?",
+      "a": "One-way regional rentals charge $0.88–$1.28/mi on 100 point-to-point miles ($88–$128) and burn 10 gallons of fuel ($36). Local in-town contracts charge $1.09–$1.49/mi across the full 200-mile round trip ($218–$298) plus 20 gallons of fuel ($71)—costing $135–$165 more and adding two exhausting return driving hours."
+    },
+    {
+      "q": "Do hybrid loading helpers work at both ends of a 100-mile solo move?",
+      "a": "Yes. You can book two local helpers at origin ($170–$290 for 2 hours) to load your 15-ft truck down walk-up stairs, drive the 100 miles yourself, and either unload lightweight boxes solo or hire a second 2-hour crew ($170–$290) at the destination—totaling $619–$984 before waivers and still saving $400–$1,000+ under full-service movers."
+    },
+    {
+      "q": "Does California Double Drive Time (DDT) still apply on a 100-mile intrastate move?",
+      "a": "In California, BHGS rules apply Double Drive Time to hourly moves under 100 constructive miles, doubling actual driving minutes between apartments instead of billing a flat 1.0-hour depot fee. Once a California intrastate move exceeds 100 constructive miles, carriers transition to state distance/weight tariff schedules—so confirm mileage measurement in writing before booking."
+    }
+  ],
+  "amazonProductIds": [
+    "cheap-cheap-2-bedroom-deluxe-apartment-moving-kit-with-dish-and-",
+    "ticonn-extra-large-heavy-duty-moving-bags-with-reinforced-wrap-h",
+    "5-mil-extra-thick-clear-polyethylene-queen-mattress-and-box-spri"
+  ],
+  "related": [
+    "/local-vs-long-distance-apartment-moves/",
+    "/local-vs-long-distance-apartment-moves/100-mile-intrastate-same-day-move-2-bedroom-and-3-bedroom-cost/",
+    "/local-vs-long-distance-apartment-moves/100-mile-intrastate-same-day-move-transit-time-and-delivery-window/",
+    "/local-vs-long-distance-apartment-moves/100-mile-intrastate-same-day-move-packing-and-truck-securement/",
+    "/packing-tape-bubble-wrap-and-paper/bomei-pack-12-roll-bulk-moving-tape-with-dispenser-review/"
+  ]
+}

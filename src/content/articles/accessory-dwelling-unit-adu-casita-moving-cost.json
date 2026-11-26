@@ -1,0 +1,227 @@
+{
+  "slug": "accessory-dwelling-unit-adu-casita-moving-cost",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/accessory-dwelling-unit-adu-casita-moving-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "accessory dwelling unit adu casita backyard adu & casita apartment quote#19",
+  "title": "Backyard ADU & Casita Apartment Moving Cost: Full-Service vs. DIY Truck",
+  "seoTitle": "Backyard ADU & Casita Moving Cost: Pro Movers vs. DIY Truck",
+  "metaDescription": "Backyard ADU & casita moving cost runs $640–$1,530 with local movers or $100–$223 via DIY rental truck. Compare rates in our moving cost calculator.",
+  "excerpt": "Compare full-service mover labor rates against DIY truck rentals for a backyard accessory dwelling unit (ADU) or casita. Account for long-carry side-yard surcharges, narrow garden gates, and local vs. long-distance freight math.",
+  "quickAnswer": "Moving a local backyard ADU or casita (<15 miles) costs $640–$1,080 with full-service movers for a studio-sized cottage (250 cu ft / 2,000 lbs) or $820–$1,530 for a 1-bedroom casita (420 cu ft / 3,200 lbs) when you pack your own boxes, plus $65–$135 if the backyard path exceeds a 75-ft long carry. Renting a DIY 10-ft to 15-ft truck with your own packing kit drops total out-of-pocket costs to $100–$223, or $270–$513 if you hire 2-hour loading help.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic sunny backyard of an American Craftsman house showing a detached white stucco ADU casita cottage with open French doors, movers in navy work shirts wheeling padded boxes along a narrow flagstone side-yard path toward a parked box truck at the street curb, golden morning sunlight, wide-angle editorial photography, zero text or logos",
+    "alt": "Detached backyard ADU casita cottage with moving boxes staged along a narrow stone side-yard walkway leading toward the street curb"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Makes Backyard ADU & Casita Moving Quotes Different"
+    },
+    {
+      "type": "p",
+      "text": "At first glance, a backyard accessory dwelling unit (ADU) or casita looks like the easiest ground-floor move on a dispatcher's schedule: zero elevator reservations, zero building Certificates of Insurance (COIs), and no multi-story walk-up staircases. Yet ADU quotes regularly surprise renters because the front door sits 80 to 160 feet behind the primary house—reached only through a 34-inch wooden side gate, pea-gravel walkway, or sloped lawn."
+    },
+    {
+      "type": "p",
+      "text": "Because moving trucks cannot pull across residential lawns or past narrow carport pillars, every sofa, mattress, and box requires hand-carrying or single-file two-wheel dolly runs down the side yard. That distance frequently triggers a long-carry fee (`$65–$135` once the path exceeds 75 feet) and adds 30 to 60 minutes of extra crew cycle time on hourly local jobs."
+    },
+    {
+      "type": "h2",
+      "text": "Full-Service Movers vs. DIY Rental Truck Cost Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "US backyard ADUs almost always mirror either a studio footprint (`350–550 sq ft`, `250 cu ft` / `2,000 lbs`) or a 1-bedroom cottage footprint (`600–850 sq ft`, `420 cu ft` / `3,200 lbs`). The table below benchmarks local in-town pricing (`<15 mi`, 12-mile baseline) using national `2-mover` rates (including the mandatory `1.0` travel hour) alongside DIY rental trucks fueled at `$3.55/gal` (`10 mpg`)."
+    },
+    {
+      "type": "table",
+      "caption": "Local (<15 mi) Backyard ADU & Casita Moving Cost Breakdown (USD)",
+      "headers": [
+        "Cost Component",
+        "Studio Casita (250 cu ft / 2,000 lbs)",
+        "1BR ADU (420 cu ft / 3,200 lbs)",
+        "DIY Rental Truck (10–15 ft)"
+      ],
+      "rows": [
+        [
+          "Crew Labor (incl. 1.0-hr travel fee)",
+          "$500–$825 (4.0–5.0 hrs @ $125–$165/hr)",
+          "$650–$1,225 (5.0–7.0 hrs @ $130–$175/hr)",
+          "$0 self-load ($170–$290 w/ 2-hr helpers)"
+        ],
+        [
+          "Truck / Local Transport (<15 mi)",
+          "$75–$145 carrier truck fee",
+          "$75–$145 carrier truck fee",
+          "$36–$62 (10–15 ft base + 12 mi + fuel)"
+        ],
+        [
+          "Packing Boxes & Supplies",
+          "$65–$110 DIY kit ($180–$320 mover-packed)",
+          "$95–$160 DIY kit ($290–$520 mover-packed)",
+          "$65–$110 (Studio) / $95–$160 (1BR)"
+        ],
+        [
+          "Typical Side-Yard Long Carry (>75 ft)",
+          "+$65–$135 (if gate path >75 ft)",
+          "+$65–$135 (if gate path >75 ft)",
+          "$0 cash fee (adds 45–90 min sweat equity)"
+        ],
+        [
+          "Total Local Move (DIY Packed / Ground)",
+          "$640–$1,080 ($705–$1,215 w/ long carry)",
+          "$820–$1,530 ($885–$1,665 w/ long carry)",
+          "$100–$223 self-load ($270–$513 w/ helpers)"
+        ],
+        [
+          "Total Local Move (Full Pro Packing)",
+          "$755–$1,290 base ($820–$1,425 w/ long carry)",
+          "$1,015–$1,890 base ($1,080–$2,025 w/ long carry)",
+          "N/A — DIY assumes self-packing"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Distance Shifts Regional and Cross-Country ADU Quotes"
+    },
+    {
+      "type": "p",
+      "text": "Once a backyard ADU relocation crosses the 50-mile local radius, professional pricing transitions from pure hourly time to weight-plus-distance linehaul tariffs (`$0.22–$0.36/lb` intrastate regional at 160 miles; `$0.42–$0.64/lb` interstate at 600 miles; `$0.68–$0.98/lb` cross-country at 1,800 miles), plus carrier transport and fuel charges. Because ADU loads stay light (`2,000–3,200 lbs`), verify whether a van line imposes a `1,000-lb` or `2,000-lb` minimum shipment floor before signing a binding estimate."
+    },
+    {
+      "type": "table",
+      "caption": "Long-Distance Backyard ADU Pricing: Full-Service Weight Rate vs. One-Way DIY Truck",
+      "headers": [
+        "Distance Tier",
+        "Pro Mover Linehaul + Transport (2,000–3,200 lbs)",
+        "One-Way DIY Truck (10–15 ft Base + Mileage + Fuel)",
+        "Smart Cost Choice"
+      ],
+      "rows": [
+        [
+          "Extended Metro (35 mi / 1 day)",
+          "$725–$1,690 (hourly crew + $140–$260 transport)",
+          "$125–$260 incl. DIY packing kit",
+          "DIY 1-day rental saves $600–$1,430"
+        ],
+        [
+          "Intrastate Regional (160 mi / 2 days)",
+          "$1,050–$2,320 ($0.22–$0.36/lb + $380–$690 fee)",
+          "$250–$460 (2-day truck + $0.78–$1.28/mi + $57 fuel)",
+          "Hybrid: DIY truck + 2-hr local load helpers"
+        ],
+        [
+          "Interstate Regional (600 mi / 3 days)",
+          "$1,850–$3,950 ($0.42–$0.64/lb + $780–$1,350 fee)",
+          "$760–$1,240 (3-day truck + mileage + $213 fuel)",
+          "DIY saves $1,090–$2,710; pro wins on convenience"
+        ],
+        [
+          "Cross-Country (1,800 mi / 5 days)",
+          "$3,150–$6,350 ($0.68–$0.98/lb + $1,450–$2,480 fee)",
+          "$2,240–$3,390 (5-day truck + mileage + $639 fuel)",
+          "Sell bulky furniture if replacing costs < $2,000"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hidden ADU Add-Ons: Side Gates, Compact Laundry, and California DDT"
+    },
+    {
+      "type": "p",
+      "text": "Backyard casitas commonly include renter-owned compact stacked laundry pairs, portable AC units, bistro patio sets, or wall-mounted TVs. Disconnecting and moving heavy appliances or Peloton-class gear adds `$75–$160`, while disassembling a queen/king storage bed or L-shaped sectional adds `$60–$130`."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check California Double Drive Time (DDT) & Binding Estimate Rules",
+      "text": "Because ADUs are concentrated heavily in California metros (Los Angeles, San Diego, San Jose, Sacramento), intrastate moves over 100 miles or under specific CPUC/BHGS rules may include Double Drive Time—charging twice the drive minutes between your old casita and new apartment on top of loading/unloading hours. For interstate ADU moves, always demand an FMCSA Binding or Binding Not-to-Exceed written estimate rather than a non-binding quote."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Boxes, Totes & Blankets for Garden-Path Moves"
+    },
+    {
+      "type": "p",
+      "text": "Dragging boxes across damp sprinkler grass, mulch beds, and narrow aluminum side gates puts specific wear on cartons and furniture legs. Stocking the right moisture barrier and pad density prevents damage before the truck door even closes:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Protect laptops, tax files, camera gear, and cables from wet lawn dew or sudden sprinkles during backyard staging with Fellowes Bankers Box ProStore Plastic Moving & Storage Tote Boxes (6-Pack), built as 36-liter impact-resistant stackable polypropylene bins with moisture-proof snap-lock lids.",
+        "Consolidate light, bulky casita bedding, pillows, patio cushions, and winter coats into Uboxes Large Bedding & Comforter Moving Boxes 20\"x20\"x15\" (12-Bundle), giving you twelve 3.5 cu ft 32-ECT cartons easy enough for one helper to carry smoothly down a narrow garden gate.",
+        "Shield dressers, table edges, and headboards from wrought-iron fence scratches using Sure-Max 6 Heavy-Duty Pro Moving Blankets 80\" x 72\" (85 lb/dz Navy Blue/Black), supplying six thick 85-lb/dozen quilted pads sized for a full 1-bedroom ADU load."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut $200–$450 Off Your Backyard ADU Moving Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stage Boxes in the Front Driveway or Carport Before Crew Arrival",
+          "text": "Walking your own 23–35 boxes out through the side gate the evening before (or into the main house garage) eliminates the `$65–$135` long-carry fee and shaves 45–60 minutes off crew billing."
+        },
+        {
+          "name": "Measure Your Narrowest Gate & Hedge Clearance in Inches",
+          "text": "Remove gate latches or prop open hinged side panels to gain an extra 2–3 inches so a 32-inch sofa clears without twisting up over a fence."
+        },
+        {
+          "name": "Use a 10-ft Truck + 2-Hour Loading Helpers for Hybrid Savings",
+          "text": "Renting a 10-ft or 15-ft truck (`$20–$40` base) and booking two local laborers for 2 hours (`$170–$290`) handles heavy furniture while saving `$300–$700` versus a full-service carrier."
+        },
+        {
+          "name": "Avoid Peak End-of-Month Weekend Dates",
+          "text": "Moving mid-month between Tuesday and Thursday avoids 15%–25% summer/weekend hourly surcharges and ensures easy street curb parking in front of the main home."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your casita size, backyard walk distance, and destination distance in the Apartment Moving Cost Calculator, or run side-by-side numbers in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do movers charge a stair fee or a long-carry fee for a ground-floor backyard ADU?",
+      "a": "You avoid walk-up stair fees (`$55–$340`) on a single-story backyard casita, but if the walk from the front street curb through the side gate exceeds 75 feet, expect a `$65–$135` long-carry surcharge plus 30–60 minutes of extra hourly labor."
+    },
+    {
+      "q": "Can a moving truck back down a residential driveway to reach a backyard casita?",
+      "a": "Most licensed moving companies forbid drivers from pulling box trucks onto narrow residential driveways due to low tree limbs, overhanging eaves, and cracked concrete liability. Curb parking out front is standard unless your alley or wide paved driveway has 12+ feet of height and width clearance."
+    },
+    {
+      "q": "Will a 2-mover crew cover both a studio casita and a 1-bedroom ADU?",
+      "a": "Yes—both studio (`250 cu ft`) and 1-bedroom (`420 cu ft`) ADU moves standardly assign a `2-mover` crew (`$125–$175/hr`). Only very long 150-ft backyard carries or heavy stacked laundry appliances justify adding a 3rd carrier (`$175–$235/hr`)."
+    },
+    {
+      "q": "How does the mandatory 1-hour travel fee apply to a short 5-mile ADU move?",
+      "a": "Even if your new apartment sits 3 miles away, local US movers bill a standard `1.0` hour travel fee (depot-to-origin plus destination-to-depot) on top of on-site hours—meaning a 3-hour ADU load/unload still bills as `4.0` total crew hours."
+    },
+    {
+      "q": "Are moisture-proof plastic totes worth it compared to cardboard boxes for ADUs?",
+      "a": "Cardboard 32-ECT boxes remain far cheaper for clothes, books, and kitchenware (`$65–$160` kit), while one 6-pack of 36-liter snap-lock polypropylene totes protects high-value electronics, laptops, and paper records from damp morning grass or concrete patio staging."
+    }
+  ],
+  "amazonProductIds": [
+    "uboxes-large-bedding-and-comforter-moving-boxes-20x20x15-12-bund",
+    "fellowes-bankers-box-prostore-plastic-moving-and-storage-tote-bo",
+    "sure-max-6-heavy-duty-pro-moving-blankets-80-x-72-85-lb-dz-navy-"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/accessory-dwelling-unit-adu-casita-truck-size-and-cubic-feet/",
+    "/moving-cost-by-apartment-size/accessory-dwelling-unit-adu-casita-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/college-dorm-room-suite-moving-cost/",
+    "/moving-dollies-straps-and-sliders/vevor-2-in-1-shoulder-and-forearm-moving-straps-review/"
+  ]
+}

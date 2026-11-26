@@ -1,0 +1,232 @@
+{
+  "slug": "walk-up-to-walk-up-double-stairs-moving-cost",
+  "pillar": "walk-up-stairs-and-elevator-moving-costs",
+  "path": "/walk-up-stairs-and-elevator-moving-costs/walk-up-to-walk-up-double-stairs-moving-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "vertical haul charge walk up to walk up double stairs a6",
+  "title": "Walk-Up to Walk-Up (Stairs at Both Ends) Moving Cost: Per-Flight & Hourly Surcharges",
+  "seoTitle": "Walk-Up to Walk-Up Moving Cost: Double-Stairs Surcharges",
+  "metaDescription": "Walk-up to walk-up (stairs at both ends) adds $235–$2,090 in stair fees and extra labor hours. Compare per-flight tariffs vs DIY costs in our calculator.",
+  "excerpt": "Moving from one walk-up apartment into another doubles both physical crew fatigue and vertical haul surcharges across origin and destination stairwells. Learn how US movers stack flat per-flight fees ($50–$90 per flight) against hourly labor billing, and see exact dollar benchmarks from 2nd-to-2nd up through 5th-to-5th floor moves.",
+  "quickAnswer": "Walk-up to walk-up moves (stairs at both ends) trigger access surcharges independently at origin and destination, adding $240–$540 on a 2nd-to-2nd floor 1-bedroom move, $480–$993 on a 3rd-to-3rd floor 1-bedroom move, and $825–$1,730 on a 4th/5th-to-4th/5th floor 1-bedroom move (total local moves under 15 miles reach $1,060–$3,120 with base labor, 1-hour travel, transport, and DIY supplies). On a 2-bedroom (680 cu ft, 5,400 lbs, 3 movers at $175–$235/hr), double-end stair penalties span $285 to $2,090 on top of base labor. Renters who pivot to a $30–$55/day DIY rental truck eliminate carrier flight surcharges entirely, paying roughly $142–$339 pure DIY or $482–$919 when adding 2-hour loading/unloading helpers ($170–$290 per end).",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic vertical architectural view inside a classic urban brownstone stairwell looking from the second-floor landing toward an open apartment door as two residential movers carry a heavy upholstered sofa enclosed in a 600D canvas protector bag upward, late morning daylight from an upper hall window, 35mm documentary photography, zero text, zero logos, zero watermarks",
+    "alt": "Residential movers carrying a protected sofa up a narrow brownstone walk-up staircase during an apartment move"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How US Moving Companies Calculate Double-Ended Stair Surcharges"
+    },
+    {
+      "type": "p",
+      "text": "When renters budget for an apartment move, most calculators default to one stair address—assuming you either leave a walk-up for an elevator building or arrive at a ground-floor unit. Moving walk-up to walk-up breaks that assumption because both ends demand slow manual carries without rolling 4-wheel dollies. Under standard US carrier pricing, every walk-up tier applies separately to loading and unloading: a 2nd-floor walk-up (1 flight of 12–16 steps) adds 0.5 to 1.0 crew hour and $55 to $95 flat; a 3rd-floor walk-up (2 flights) adds 1.0 to 1.75 hours and $110 to $190 flat; and a 4th- or 5th-floor walk-up (3–4 flights) adds 1.75 to 3.0 hours and $185 to $340 flat."
+    },
+    {
+      "type": "p",
+      "text": "Put stairs on both ends of a move, and the billing effect compounds nonlinearly. Descending stairs with a 420-cubic-foot 1-bedroom inventory burns extra brake-control time on every turn, while carrying that identical 3,200 lbs back UP three or four flights at the destination happens when your crew is already 60% fatigued. That is why movers either charge a flat $50 to $90 per flight per end on binding/tariff estimates, or run an hourly clock that stretches 2.0 to 6.0 extra billable hours beyond ground-floor benchmarks—alongside the standard 1.0-hour depot travel fee and $75 to $145 local transport fee."
+    },
+    {
+      "type": "table",
+      "caption": "Walk-Up to Walk-Up (Double Stairs) Local Move (<15 Miles) Full-Service Cost Breakdown",
+      "headers": [
+        "Double Walk-Up Pairing",
+        "Apartment Size & Crew Rate",
+        "Base Labor + 1-Hr Travel",
+        "Double-Stair Hours + Flat Fees",
+        "Transport + DIY Materials Kit",
+        "All-In Full-Service Estimate"
+      ],
+      "rows": [
+        [
+          "2nd Floor to 2nd Floor (1 Flight Each End)",
+          "Studio (250 cu ft) — 2 Movers ($125–$165/hr)",
+          "$500 – $825 (4.0–5.0 hrs)",
+          "+1.0–2.0 hrs + $110–$190 ($235–$520)",
+          "$75–$145 + $65–$110 DIY Mat",
+          "$875 – $1,600"
+        ],
+        [
+          "2nd Floor to 2nd Floor (1 Flight Each End)",
+          "1-Bedroom (420 cu ft) — 2 Movers ($130–$175/hr)",
+          "$650 – $1,225 (5.0–7.0 hrs)",
+          "+1.0–2.0 hrs + $110–$190 ($240–$540)",
+          "$75–$145 + $95–$160 DIY Mat",
+          "$1,060 – $2,070"
+        ],
+        [
+          "3rd Floor to 3rd Floor (2 Flights Each End)",
+          "1-Bedroom (420 cu ft) — 2 Movers ($130–$175/hr)",
+          "$650 – $1,225 (5.0–7.0 hrs)",
+          "+2.0–3.5 hrs + $220–$380 ($480–$993)",
+          "$75–$145 + $95–$160 DIY Mat",
+          "$1,300 – $2,523"
+        ],
+        [
+          "3rd Floor to 3rd Floor (2 Flights Each End)",
+          "2-Bedroom (680 cu ft) — 3 Movers ($175–$235/hr)",
+          "$1,050 – $1,998 (6.0–8.5 hrs)",
+          "+2.0–3.5 hrs + $220–$380 ($570–$1,203)",
+          "$75–$145 + $145–$235 DIY Mat",
+          "$1,840 – $3,581"
+        ],
+        [
+          "4th/5th Floor to 4th/5th Floor (3–4 Flights Each End)",
+          "1-Bedroom (420 cu ft) — 2 Movers ($130–$175/hr)",
+          "$650 – $1,225 (5.0–7.0 hrs)",
+          "+3.5–6.0 hrs + $370–$680 ($825–$1,730)",
+          "$75–$145 + $95–$160 DIY Mat",
+          "$1,645 – $3,120"
+        ],
+        [
+          "4th/5th Floor to 4th/5th Floor (3–4 Flights Each End)",
+          "2-Bedroom (680 cu ft) — 3 Movers ($175–$235/hr)",
+          "$1,050 – $1,998 (6.0–8.5 hrs)",
+          "+3.5–6.0 hrs + $370–$680 ($983–$2,090)",
+          "$75–$145 + $145–$235 DIY Mat",
+          "$2,253 – $4,468"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Flat Per-Flight Stair Fees vs. Pure Hourly Billing: Which Tariff Costs Less?"
+    },
+    {
+      "type": "p",
+      "text": "Not every moving company itemizes stairs identically, and comparing two estimates requires reading how access fees interact with the hourly clock. Carriers typically follow one of four billing models on double-walk-up relocations:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Flat Per-Flight Tariff Plus Hourly Time: Common among established urban movers—one set of $50–$90 per-flight surcharges applies at origin (excluding the first exterior stoop in some markets, though steep brownstone stoops of 12+ steps frequently count as Flight 1) and a matching per-flight surcharge applies at destination, alongside actual elapsed hours.",
+        "Pure Hourly 'No Stair Fee' Quotes: Appealing upfront, yet a 2-mover crew climbing 4 flights each end still takes 3.5 to 6.0 extra hours. At $130–$175/hr, pure hourly fatigue costs $455 to $1,050 in added labor—sometimes matching or exceeding a faster 3-mover crew with flat stair fees.",
+        "First-Flight Waived / Upper-Flight Tiered Rates: Some state-regulated tariffs waive the 2nd floor entirely and begin billing $65–$95 per flight starting at the 3rd floor, rewarding renters moving between 2nd-floor units.",
+        "Interstate Weight-Based Stair Carry Riders: On long-distance moves over 250 miles (such as 600 miles at $0.42–$0.64/lb plus $780–$1,350 transport), van lines bill flat stair carry riders per 100 lbs (cwt) or flat $150–$350 per tier per end when stairs exceed one flight."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "FMCSA Binding Estimates & Undisclosed Destination Stairs",
+      "text": "Under federal FMCSA regulations for interstate moves—and similar state PUC rules for intrastate relocations—a Binding Estimate only locks your price if both building layouts match your survey. If your Bill of Lading lists 'ground floor' at destination and the driver arrives at a 4th-floor walk-up, the carrier is legally permitted to issue an Addendum/Revised Order for Service adding stair carry fees plus a $65–$135 long-carry surcharge before unloading."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Multipliers That Push Double Walk-Ups Over Budget"
+    },
+    {
+      "type": "p",
+      "text": "Two identical 3rd-floor to 3rd-floor moves can diverge by $400 to $900 based on three secondary multipliers: long-carry distance, exterior stoop geometry, and regional driving laws. Most carriers include only 75 feet from the truck ramp to the exterior threshold. Because older walk-up neighborhoods lack loading bays, double-parked trucks or distant metered spots routinely stretch carry paths past 100 to 150 feet—adding $65 to $135 per end ($130 to $270 combined) on top of stair fees."
+    },
+    {
+      "type": "p",
+      "text": "In California, state CPUC/BHGS Double Drive Time (DDT) regulations double the transit drive time between your old and new apartments on the hourly invoice. On a 35-mile extended metro move ($140–$260 local transport fee or doubled drive hours), spending 3.5 extra hours on walk-up stairs stacks directly on top of doubled driving time, rapidly pushing a 1-bedroom past a 9-hour workday. Adding heavy items—like solid-oak dressers (which raise volume multipliers to 1.22x under heavy furniture load profiles), large sectionals ($60–$130 disassembly/carry add-on), or stacked washer/dryer units ($75–$160 appliance fee)—amplifies double-stair carry minutes even further."
+    },
+    {
+      "type": "h2",
+      "text": "Choosing Mattress & Upholstery Protection for Two Narrow Stairwells"
+    },
+    {
+      "type": "p",
+      "text": "On a double walk-up, mattresses and upholstered pieces suffer double friction—scraping past stairwell paint coming down and scraping plaster corners going up. Cheap thin plastic bags shred on the first descent, leaving your queen or king mattress exposed to dirty steps and sidewalk curb water before the second stairwell climb. Investing in thick 5-mil polyethylene, 6-mil vacuum compression bags (for foam mattresses carried via SUV or tight turns), or reusable 600D Oxford canvas bags with stitched handles preserves cleanliness and gives carriers solid grip points."
+    },
+    {
+      "type": "table",
+      "caption": "Mattress & Bulk Carrier Specifications for Walk-Up to Walk-Up Moves",
+      "headers": [
+        "Mattress Cover / Carrier",
+        "Size Fit & Thickness Grade",
+        "Closure & Carry Feature",
+        "Best Double-Stair Use Case"
+      ],
+      "rows": [
+        [
+          "Cosy Family 5-Mil Clear Polyethylene King Mattress Moving Bags",
+          "104\"x82\"x16\" (King / Cal-King); 5.0-mil heavy poly (2-Pack)",
+          "Extra-long sealing flap for double-taping shut",
+          "Full enclosure for king mattresses and box springs descending and ascending exposed stairs"
+        ],
+        [
+          "Bacophy 6-Mil Ultra-Thick Mattress Vacuum Compression Bag",
+          "Queen / King memory foam; 6.0-mil PA+PE valve barrier",
+          "Airtight zip + valve + 4 cinch straps",
+          "Shrinks thick foam mattresses up to 75% to fit tight 28-inch tenement turns or SUV trunks"
+        ],
+        [
+          "Zober 600D Oxford Canvas Zippered Mattress Moving Bag",
+          "Queen up to 14\" deep; 600D breathable Oxford fabric",
+          "Full-length zipper + stitched nylon side handles",
+          "Gives two movers safe grip points around blind switchback landings without tearing"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Negotiate and Audit Double Walk-Up Quotes Before Signing"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Count Every Interior and Exterior Flight Honestly",
+          "text": "Include elevated brownstone front stoops (7+ steps) and subterranean garden entry steps when requesting quotes so your carrier cannot tack on surprise landing fees at the curb."
+        },
+        {
+          "name": "Ask Specifically Whether Flat Stair Fees Replace or Stack on Hourly Time",
+          "text": "Request a written estimate clarifying if the $50–$90 per-flight surcharge is a flat labor fee on top of hourly rates or an all-in stair allowance."
+        },
+        {
+          "name": "Send Photos or Video of Both Stairwells During Your Survey",
+          "text": "Showing narrow landings, low soffits, and tight turns lets dispatch assign a 3-mover relay team upfront for 2-bedrooms rather than stalling with 2 exhausted movers."
+        },
+        {
+          "name": "Reserve Curbside Metered Spots or Loading Zones at Both Apartments",
+          "text": "Keep truck-to-door carry distance under 75 feet at both ends to prevent double $65–$135 long-carry charges from stacking onto your double-stair bill."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to calculate your exact floor-to-floor move cost? Select both your origin and destination walk-up floor heights inside the Apartment Moving Cost Calculator or compare full-service quotes against a rental truck + 2-hour helpers in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do movers charge stair fees twice on a walk-up to walk-up move?",
+      "a": "Yes. Walk-up access penalties are calculated independently for origin loading and destination unloading. For example, moving a 1-bedroom between two 3rd-floor walk-ups (2 flights each end) adds 2.0 to 3.5 total extra crew hours and $220 to $380 in combined flat stair surcharges ($480–$993 total access cost at $130–$175/hr)."
+    },
+    {
+      "q": "Does an exterior front stoop count as a flight of stairs?",
+      "a": "Most moving tariffs define a flight as 12 to 16 vertical risers (or any unbroken set of 7+ steps requiring hand carrying rather than ramp rolling). An elevated brownstone stoop plus one interior story routinely bills as a 2nd-floor or 3rd-floor carry equivalent, adding $55 to $190 per end."
+    },
+    {
+      "q": "How much does a DIY truck save compared to movers on a double walk-up?",
+      "a": "For a local 1-bedroom move under 15 miles, pure DIY truck rental ($30–$40/day + mileage + fuel + $95–$160 supplies) runs roughly $142–$246 versus $1,300–$2,523 for a full-service 3rd-to-3rd floor crew. Adding 2-hour loading/unloading stair helpers ($170–$290 per end) keeps total costs around $482–$826 while protecting your back."
+    },
+    {
+      "q": "What happens if my new apartment turns out to have more stairs than listed on my Binding Estimate?",
+      "a": "Under FMCSA interstate moving rules, carriers must honor a Binding Estimate only for the services and access conditions originally disclosed. Unreported destination stairs legally permit the crew to present a Revised Written Estimate adding per-flight stair fees and any resulting long-carry surcharge before unloading."
+    },
+    {
+      "q": "Which mattress protection works best when moving between two narrow walk-ups?",
+      "a": "Standard 1.5-mil bags rip on sharp brick corners. Use 5-mil polyethylene covers for rigid innerspring kings, 600D Oxford zippered bags with sewn side handles for queen mattresses needing vertical control on switchback turns, or 6-mil vacuum compression bags with straps for memory foam."
+    }
+  ],
+  "amazonProductIds": [
+    "5-mil-extra-thick-clear-polyethylene-king-and-cal-king-mattress-",
+    "6-mil-ultra-thick-mattress-vacuum-compression-bag-with-straps-fo",
+    "heavy-duty-600d-oxford-canvas-zippered-mattress-moving-bag-with-"
+  ],
+  "related": [
+    "/walk-up-stairs-and-elevator-moving-costs/",
+    "/walk-up-stairs-and-elevator-moving-costs/walk-up-to-walk-up-double-stairs-1-bedroom-time-and-cost/",
+    "/walk-up-stairs-and-elevator-moving-costs/walk-up-to-walk-up-double-stairs-2-bedroom-crew-size-guide/",
+    "/walk-up-stairs-and-elevator-moving-costs/walk-up-to-walk-up-double-stairs-diy-vs-hiring-movers/",
+    "/moving-boxes-and-wardrobe-kits/uboxes-wardrobe-boxes-vs-bankers-box-wardrobe-review/"
+  ]
+}

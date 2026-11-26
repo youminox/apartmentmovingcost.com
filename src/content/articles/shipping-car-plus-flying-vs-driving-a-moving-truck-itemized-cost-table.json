@@ -1,0 +1,244 @@
+{
+  "slug": "shipping-car-plus-flying-vs-driving-a-moving-truck-itemized-cost-table",
+  "pillar": "movers-vs-diy-truck-rental-costs",
+  "path": "/movers-vs-diy-truck-rental-costs/shipping-car-plus-flying-vs-driving-a-moving-truck-itemized-cost-table/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "labor transport material ledger shipping car plus flying vs driving a moving truck t25",
+  "title": "Labor, Truck & Material Ledger: Auto Transport Plus Flight Vs Driving Truck [Case #25]",
+  "seoTitle": "Auto Transport + Flight vs. Driving Truck Ledger [Case #25]",
+  "metaDescription": "Spreadsheet ledger for auto transport plus flight vs. driving a truck: labor, 10 MPG fuel ($213–$639), mileage, hotels & boxes. Run our calculator.",
+  "excerpt": "Audit every single line item before committing to auto shipping and airfare or driving a one-way box truck with a car trailer. This Case #25 ledger breaks down exact interstate weight tariffs, 10 MPG vs. 8 MPG towing fuel burn, mileage charges, hotel stays, and moving bag/tape kits.",
+  "quickAnswer": "In our Case #25 itemized audit of a 1-bedroom apartment (420 cu ft / 3,200 lbs) relocating 600 interstate miles vs. 1,800 cross-country miles, core 15-ft DIY truck expenses start at $926–$1,261 (600 mi) and $2,468–$3,303 (1,800 mi) before car towing, insurance, and hotels—reaching $1,404–$2,139 (600 mi) and $3,473–$4,978 (1,800 mi) all-in. Booking full-service movers ($2,219–$3,558 at 600 mi; $3,721–$5,776 at 1,800 mi self-packed) plus open-carrier car shipping and a flight totals $3,049–$4,868 (600 mi) and $4,991–$7,746 (1,800 mi).",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic overhead angled view on a bright wooden apartment dining table showing a printed spreadsheet cost comparison ledger beside packed heavy-duty zippered moving bags, two rolls of clear acrylic packing tape with a handheld dispenser gun, and a smartphone, crisp morning window light, zero legible brand names or text strings",
+    "alt": "Itemized moving budget worksheet beside heavy-duty zippered moving bags and acrylic packing tape rolls on an apartment table"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Auto Transport + Airfare Ledgers Need Line-by-Line Reconciliation"
+    },
+    {
+      "type": "p",
+      "text": "Spreadsheet errors happen when renters compare a moving truck's daily rental banner ($30–$40/day) directly against an all-inclusive full-service moving quote ($2,219–$5,776). On any multi-state relocation, driving yourself bundles together six distinct cash expenses that full-service carriers fold into a single tariff—plus vehicle towing fees, extra trailer fuel drag, collision waivers, and overnight motels. Meanwhile, full-service movers exclude the $650–$1,550 cost of shipping your vehicle and $180–$420 for airfare."
+    },
+    {
+      "type": "p",
+      "text": "The Case #25 master ledger below isolates every dollar across **Labor**, **Transportation & Vehicle Logistics**, and **Packing Materials** for a standard 1-Bedroom Apartment (600–850 sq ft, 420 cu ft, 3,200 lbs) across two distance brackets: 600 Interstate Miles (3 rental days) and 1,800 Cross-Country Miles (5 rental days)."
+    },
+    {
+      "type": "h2",
+      "text": "Case #25 Master Ledger: 1-Bedroom (600 Mi vs. 1,800 Mi)"
+    },
+    {
+      "type": "table",
+      "caption": "Case #25 Itemized Cost Audit: 1-Bedroom (420 cu ft / 3,200 lbs) — Auto Ship + Flight vs. Driving One-Way Truck",
+      "headers": [
+        "Ledger Line Item",
+        "600 Mi: Full-Service + Ship Car + Fly",
+        "600 Mi: Drive 15-Ft Truck + Car Tow",
+        "1,800 Mi: Full-Service + Ship Car + Fly",
+        "1,800 Mi: Drive 15-Ft Truck + Car Tow"
+      ],
+      "rows": [
+        [
+          "Interstate Linehaul Weight Labor",
+          "$1,344–$2,048 (3,200 lbs @ $0.42–$0.64/lb)",
+          "$0 ($170–$290 w/ 2-hr origin helpers)",
+          "$2,176–$3,136 (3,200 lbs @ $0.68–$0.98/lb)",
+          "$0 ($170–$290 w/ 2-hr origin helpers)"
+        ],
+        [
+          "Truck Base Rate / Carrier Transport",
+          "$780–$1,350 interstate carrier fee",
+          "$90–$120 (3 days @ $30–$40/day)",
+          "$1,450–$2,480 interstate carrier fee",
+          "$150–$200 (5 days @ $30–$40/day)"
+        ],
+        [
+          "One-Way Truck Mileage Fee",
+          "$0 (included in linehaul)",
+          "$528–$768 (600 mi @ $0.88–$1.28/mi)",
+          "$0 (included in linehaul)",
+          "$1,584–$2,304 (1,800 mi @ $0.88–$1.28/mi)"
+        ],
+        [
+          "Unleaded Gasoline (@ $3.55/gal)",
+          "$0 (fuel rolled into carrier quote)",
+          "$213 truck @ 10 MPG (+$53 tow drag = $266)",
+          "$0 (fuel rolled into carrier quote)",
+          "$639 truck @ 10 MPG (+$160 tow drag = $799)"
+        ],
+        [
+          "Auto Carrier / Tow Trailer Rental",
+          "$650–$950 open-carrier car shipping",
+          "$220–$380 one-way car carrier trailer",
+          "$1,050–$1,550 open-carrier car shipping",
+          "$320–$520 one-way car carrier trailer"
+        ],
+        [
+          "Flight + Bag vs. CDW & Hotels",
+          "$180–$360 flight + 1 checked bag",
+          "$45–$105 CDW + $160–$340 hotels/meals",
+          "$220–$420 flight + 1 checked bag",
+          "$75–$175 CDW + $450–$820 hotels/meals"
+        ],
+        [
+          "Packing Kit (12S, 15M, 8L, 2W, 5 Tape, 12 Pads, 1 Bag)",
+          "$95–$160 DIY / $290–$520 mover-packed",
+          "$95–$160 self-sourced DIY box kit",
+          "$95–$160 DIY / $290–$520 mover-packed",
+          "$95–$160 self-sourced DIY box kit"
+        ],
+        [
+          "All-In Audited Total",
+          "$3,049–$4,868 (Mover-Packed: $3,244–$5,228)",
+          "$1,404–$2,139 (w/ Origin Helpers: $1,574–$2,429)",
+          "$4,991–$7,746 (Mover-Packed: $5,186–$8,106)",
+          "$3,473–$4,978 (w/ Origin Helpers: $3,643–$5,268)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Isolating Pure Household Truck Costs vs. Road & Car Expenses",
+      "text": "Notice the line-item gap between a bare moving truck and a full car-plus-travel budget: on a 1,800-mile 1-bedroom move, the truck base ($150–$200), mileage ($1,584–$2,304), solo 10 MPG fuel ($639), and box kit ($95–$160) total $2,468–$3,303. Adding the car trailer ($320–$520), 2-MPG towing fuel penalty (+$160), 5-day CDW ($75–$175), and 3–4 motel nights ($450–$820) tacks on another $1,005 to $1,675—pushing the true DIY total to $3,473–$4,978."
+    },
+    {
+      "type": "h2",
+      "text": "Adjusting the Ledger for Studio (250 cu ft) & 2-Bedroom (680 cu ft) Units"
+    },
+    {
+      "type": "p",
+      "text": "Apartment square footage alters mileage tiers, daily truck rates, and weight tariffs linearly. Scaling down to a Studio apartment (350–550 sq ft, 250 cu ft, 2,000 lbs) drops full-service weight labor to $840–$1,280 at 600 miles ($0.42–$0.64/lb) and $1,360–$1,960 at 1,800 miles ($0.68–$0.98/lb). Combined with carrier transport ($780–$1,350 or $1,450–$2,480), a studio DIY box kit ($65–$110), auto transport, and a flight, full-service + fly runs $2,515–$4,050 (600 mi) or $4,145–$6,520 (1,800 mi). Driving a 10-ft truck (note: most rental agencies prohibit towing a full car carrier behind a 10-ft truck—you must step up to a 15-ft truck or drive the car separately in convoy) cuts 600-mile core truck expenses to $806–$1,103 ($60–$90 base + $468–$690 mileage at $0.78–$1.15/mi + $213 fuel + $65–$110 kit)."
+    },
+    {
+      "type": "p",
+      "text": "Scaling up to a 2-Bedroom apartment (900–1,250 sq ft, 680 cu ft, 5,400 lbs) moves you into a 15–20 ft rental truck at $40–$55/day and $0.98–$1.42/mi one-way, plus $145–$235 for a 55-box DIY kit ($460–$820 mover-packed). At 600 miles, core truck + fuel + boxes total $1,066–$1,465 (rising to $1,544–$2,343 with a car trailer, +$53 tow fuel, CDW, and hotels) versus $4,023–$6,351 for full-service movers + car shipping + flying. At 1,800 miles, a 2-bedroom core DIY truck runs $2,748–$3,705 ($3,753–$5,380 all-in with car towing, CDW, and motels) compared with $6,537–$9,977 for movers + auto shipping + one passenger ticket."
+    },
+    {
+      "type": "h2",
+      "text": "Material Ledger: Heavy-Duty Moving Bags vs. Bulk Acrylic Tape Specs"
+    },
+    {
+      "type": "p",
+      "text": "Whether you hand cartons to an interstate moving van line or stack them inside a 15-ft rental truck, carton collapse and seam splits destroy packing efficiency. Choosing high-capacity zippered bags for soft closets (eliminating bulky wardrobe boxes on tight car-trunk overflows) and matching tape mil thickness to your corrugated box wall prevents busted seams during long-distance vibration."
+    },
+    {
+      "type": "table",
+      "caption": "Packing Bag & Acrylic/Extreme-Grip Tape Specs for Long-Distance Apartment Moves",
+      "headers": [
+        "Supply Product",
+        "Measured Dimensions & Grade",
+        "Pack Quantity",
+        "Ledger Cost Role"
+      ],
+      "rows": [
+        [
+          "TICONN Extra-Large Heavy-Duty Moving Bags",
+          "95 L capacity | 65 lb reinforced wrap webbing",
+          "8-Pack Bags",
+          "Replaces pricey wardrobe boxes for hanging coats, bedding & car-trunk overflow"
+        ],
+        [
+          "Scotch Box Lock Extreme Grip Packing Tape",
+          "1.88 in x 54.6 yd | 3.1 mil extreme-grip adhesive",
+          "6 Rolls",
+          "Bonds instantly to rough 100% recycled kraft and double-wall boxes without lifting"
+        ],
+        [
+          "BOMEI PACK Commercial Clear Acrylic Tape",
+          "1.88 in x 65 yd | 2.7 mil acrylic (780 total yds)",
+          "12 Rolls + Dispenser",
+          "High-volume H-tape sealing for 2BR–3BR long-distance moves where seams endure vibration"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why Check-In Bag Math Favors Zippered Moving Bags on Flights",
+      "text": "When choosing the Auto Transport + Flight path, airlines treat standard 26\"–28\" moving boxes within 62 linear inches (length + width + height) and under 50 lbs identically to checked suitcases ($35–$45 first bag). Packing high-value camera gear, work monitors, or dense winter coats inside zippered 95-L heavy-duty moving bags or hard cases keeps valuables off the moving van entirely."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Ledger Audit Before Paying Any Deposit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Lock In Exact Curb-to-Curb Driving Distance Including Depot Detours",
+          "text": "Many one-way truck quotes cap included miles tightly; verify your exact route plus 30–50 buffer miles for highway construction detours or fuel stops."
+        },
+        {
+          "name": "Verify Tow Vehicle & Truck Class Restrictions",
+          "text": "Confirm with the truck rental branch that your reserved 15-ft or 20-ft truck is tow-hitch rated—many smaller 10-ft trucks and cargo vans prohibit towing trailers."
+        },
+        {
+          "name": "Add $0.40/Lb–$0.64/Lb vs. $0.68–$0.98/Lb Sensitivity Checks",
+          "text": "Weigh or audit dense bookshelves and solid-wood dressers; a 500-lb weight underestimate adds $210–$490 on a non-binding interstate mover invoice."
+        },
+        {
+          "name": "Budget 1.0–1.5 Days of Destination Rideshares When Shipping Your Car",
+          "text": "Open-carrier auto transporters run 3-to-8-day delivery windows; budget $90–$220 in airport transfers and local Uber trips if your car arrives after your flight."
+        },
+        {
+          "name": "Stage 3.1-Mil Tape & 32-ECT/48-ECT Cartons Early",
+          "text": "Buying a complete DIY supply kit ($95–$160 for 1BR) ahead of schedule saves $195–$360 compared with mover-packed carton markups ($290–$520)."
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Always check whether your credit card or auto insurer excludes >10,000-lb GVWR moving trucks and towed trailers before declining the $14–$35/day counter CDW.",
+        "Ask interstate carriers for a Binding Not-to-Exceed FMCSA estimate rather than a Non-Binding estimate so lower actual weight saves money without uncapped upside risk.",
+        "If driving in a 2-car convoy instead of towing, add fuel for the car (25–30 MPG @ $3.55/gal = $71–$85 at 600 mi; $213–$256 at 1,800 mi) and subtract the $220–$520 trailer fee."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Customize your exact cubic feet, miles, fuel price, and stair access in the Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does towing a car behind a 15-ft moving truck raise fuel expenses so much?",
+      "a": "A solo 15-ft box truck averages roughly 10 MPG unloaded/moderately loaded ($213 for 600 mi or $639 for 1,800 mi at $3.55/gallon). Pulling an extra 4,500–5,500 lbs of car plus steel trailer drops fuel economy to ~8 MPG, adding 15 gallons ($53) over 600 miles and 45 gallons ($160) over 1,800 miles."
+    },
+    {
+      "q": "Are local moving travel fees (1.0 hr or California DDT) billed on 600-mile interstate moves?",
+      "a": "No—hourly crew rates ($125–$315/hr), 1.0-hour travel fees, and California Double Drive Time (DDT) apply strictly to local hourly moves. Interstate shipments are priced by shipment weight ($0.42–$0.98/lb) plus a distance transport tariff ($380–$2,480) and flat stair/long-carry access surcharges."
+    },
+    {
+      "q": "Can I save money on materials by using 95-L zippered moving bags instead of cardboard boxes?",
+      "a": "Yes, for soft goods. Heavy-duty 95-L moving bags with 65-lb wrap handles eliminate $15–$25 wardrobe boxes and fit cleanly into a car trunk or odd corners inside a truck, though fragile dishes and stackable items still require rigid 32-ECT or 48-ECT corrugated cartons."
+    },
+    {
+      "q": "What is the difference between open-carrier and enclosed auto shipping on this ledger?",
+      "a": "Open-carrier multi-car haulers account for the $650–$950 (600 mi) and $1,050–$1,550 (1,800 mi) benchmarks in our table. Enclosed hard-side trailers protect luxury or vintage cars from road grit and hail but typically increase auto transport fees by 30% to 45% ($880–$2,250)."
+    },
+    {
+      "q": "Should I add 2-hour DIY loading helpers to a 15-ft rental truck budget?",
+      "a": "If either apartment involves 2nd-to-4th-floor walk-up stairs or heavy solid-wood furniture, paying $170–$290 for 2-hour loading pros keeps your truck loading safe and fast—raising a 600-mile 1BR DIY + tow total to $1,574–$2,429, still $1,475–$2,439 below movers + car shipping + airfare."
+    }
+  ],
+  "amazonProductIds": [
+    "ticonn-extra-large-heavy-duty-moving-bags-with-reinforced-wrap-h",
+    "scotch-box-lock-extreme-grip-moving-and-shipping-tape-6-roll-pac",
+    "bomei-pack-commercial-27-mil-clear-acrylic-moving-tape-65-yd-12-"
+  ],
+  "related": [
+    "/movers-vs-diy-truck-rental-costs/",
+    "/movers-vs-diy-truck-rental-costs/shipping-car-plus-flying-vs-driving-a-moving-truck-hidden-fees-and-time/",
+    "/movers-vs-diy-truck-rental-costs/freight-trailer-linear-foot-pricing-upack-for-apartments/",
+    "/movers-vs-diy-truck-rental-costs/freight-trailer-linear-foot-pricing-upack-for-apartments-itemized-cost-table/",
+    "/moving-dollies-straps-and-sliders/best-furniture-lifter-lever-bars-and-corner-roller-jacks/"
+  ]
+}

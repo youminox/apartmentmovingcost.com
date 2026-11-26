@@ -1,0 +1,188 @@
+{
+  "slug": "100-mile-intrastate-same-day-move-transit-time-and-delivery-window",
+  "pillar": "local-vs-long-distance-apartment-moves",
+  "path": "/local-vs-long-distance-apartment-moves/100-mile-intrastate-same-day-move-transit-time-and-delivery-window/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "transit schedule window 100 mile intrastate same day move g8",
+  "title": "How Long Does a 100-Mile Same-Day Intrastate Apartment Move Take? (Crew & Truck Hours)",
+  "seoTitle": "100-Mile Same-Day Intrastate Move Timeline: Crew & Truck Hours",
+  "metaDescription": "100-mile same-day intrastate moves take 7.5–13.5 hrs ($1,179–$3,828 movers vs. $279–$664 DIY). Audit dedicated truck vs. van-line windows in our calculator.",
+  "excerpt": "A 100-mile intrastate apartment move sits right at the maximum reach of a dedicated same-day straight truck—requiring 7.5 to 13.5 total crew hours depending on bedroom count and elevator cutoffs. Learn how dedicated dispatch differs from consolidated van lines and how to prevent costly overnight holdovers.",
+  "quickAnswer": "A 100-mile same-day intrastate move takes 5.5–7.5 total hours for a Studio ($885–$1,520 movers vs. $219–$321 DIY), 7.5–10.0 hours for a 1-Bedroom ($1,179–$2,002 vs. $279–$404 DIY), 9.0–11.5 hours for a 2-Bedroom ($1,713–$2,869 vs. $359–$523 DIY), and 10.5–13.5 hours for a 3-Bedroom ($2,301–$3,828 vs. $451–$664 DIY) on a dedicated straight truck. Consolidated van lines take 2 to 7 days because they group multiple apartments, while missed lease key releases or elevator curfews can trigger $150–$350/night truck holdovers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic early-morning wide shot outside a mid-rise American apartment building loading bay showing a white straight moving truck with its ramp lowered as two crew members wearing nitrile work gloves roll stacked cardboard boxes on a convertible folding hand truck toward the freight elevator door, crisp golden dawn light, zero text, zero logos, zero watermarks",
+    "alt": "Two movers in work gloves wheeling boxes on a convertible dolly down a straight truck ramp at early morning dispatch"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dedicated Straight Truck vs. Consolidated Van Line at 100 Miles"
+    },
+    {
+      "type": "p",
+      "text": "At 100 miles within the same state, choosing between a dedicated same-day straight truck and a consolidated van line determines whether you sleep in your own bed tonight or wait on a folding chair for four days. Reputable regional movers dispatch a dedicated 15-ft to 26-ft box truck exclusively for your apartment—loading in the morning, driving roughly 1.75 to 2.25 hours on the highway, and unloading the same afternoon without ever transferring furniture at a warehouse."
+    },
+    {
+      "type": "p",
+      "text": "Consolidated van lines and online moving brokers, by contrast, frequently treat a 100-mile haul as a feeder leg onto a 53-foot semi-trailer carrying three to four separate households. While that shared model occasionally discounts linehaul rates by 10% to 15%, it imposes a 2- to 7-day delivery window, forces repeated pallet handling inside cross-dock warehouses, and leaves you paying $120–$200/night for hotels while your mattress sits in transit."
+    },
+    {
+      "type": "h2",
+      "text": "Hour-by-Hour Timeline & Budget Benchmark Across Studio to 3-Bedroom Moves"
+    },
+    {
+      "type": "p",
+      "text": "A loaded 20-ft or 26-ft moving truck rarely averages 70 mph even on open interstates; commercial speed governors, uphill highway grades, toll plazas, and city surface approaches bring real 100-mile point-to-point driving time to 1 hour 45 minutes to 2 hours 15 minutes each way (~3.5–4.0 total round-trip driving hours for carrier crews returning to their home depot). Add active loading/unloading hours from our benchmark matrix to map your entire move day."
+    },
+    {
+      "type": "table",
+      "caption": "100-Mile Same-Day Intrastate Move Timeline & Cost Matrix (Ground Floor, Self-Packed)",
+      "headers": [
+        "Apartment Size (Cu Ft / Lbs)",
+        "Dedicated Truck & Crew",
+        "Load + 100-Mi Drive + Unload Window",
+        "Movers Total ($0.22–$0.36/lb + $380–$690 + Kit)",
+        "2-Day One-Way DIY Total (incl. $36 Fuel + Kit)"
+      ],
+      "rows": [
+        [
+          "Studio (250 cu ft / 2,000 lbs)",
+          "10-ft Truck / 2 Movers",
+          "3.0–4.0 work + ~2.0 drive + 1.5 return = 5.5–7.5 hrs",
+          "$885 – $1,520 (Mover-packed: $1,000–$1,730)",
+          "$219 – $321 ($40–$60 base + $78–$115 mi)"
+        ],
+        [
+          "1-Bedroom (420 cu ft / 3,200 lbs)",
+          "15-ft Truck / 2 Movers",
+          "4.0–6.0 work + ~2.0 drive + 1.5–2.0 return = 7.5–10.0 hrs",
+          "$1,179 – $2,002 (Mover-packed: $1,374–$2,362)",
+          "$279 – $404 ($60–$80 base + $88–$128 mi)"
+        ],
+        [
+          "2-Bedroom (680 cu ft / 5,400 lbs)",
+          "20-ft Truck / 3 Movers",
+          "5.0–7.5 work + ~2.0 drive + 2.0 return = 9.0–11.5 hrs",
+          "$1,713 – $2,869 (Mover-packed: $2,028–$3,454)",
+          "$359 – $523 ($80–$110 base + $98–$142 mi)"
+        ],
+        [
+          "3-Bedroom (980 cu ft / 7,800 lbs)",
+          "26-ft Truck / 4 Movers",
+          "6.5–9.5 work + ~2.0 drive + 2.0 return = 10.5–13.5 hrs",
+          "$2,301 – $3,828 (Mover-packed: $2,776–$4,678)",
+          "$451 – $664 ($100–$140 base + $110–$158 mi)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DOT Hours-of-Service Limits & Why 3-Bedroom Moves Need 8:00 AM Dispatch"
+    },
+    {
+      "type": "p",
+      "text": "On a 100-mile same-day 3-bedroom relocation, the clock is tight enough to collide with federal or state Department of Transportation (DOT) Hours-of-Service rules. Drivers operating commercial straight trucks cannot exceed a 14-hour consecutive on-duty shift (including loading, highway transit, unloading, and the empty 100-mile drive back to base) or 11 hours of driving."
+    },
+    {
+      "type": "p",
+      "text": "If your 4-mover crew starts loading at 8:00 AM, clears origin at 12:30 PM, arrives at your new apartment by 2:30 PM, and finishes unloading by 6:00 PM, the driver still has a 2-hour empty drive home—clocking out around 8:00 PM at 12.0 total duty hours. Start at 11:00 AM instead, or hit 3rd-floor walk-up stairs (+1.0–1.75 hours), and the crew hits the 14-hour DOT ceiling—forcing a mandatory next-day unload."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Lease Key Gaps and Elevator Curfews Trigger $150–$350/Night Truck Holdovers",
+      "text": "Even when highway traffic flows smoothly across 100 miles, apartment logistics frequently stall same-day delivery. High-rise freight elevators typically lock down at 4:30 PM or 5:00 PM sharp, and landlords often refuse new lease keys until 1:00 PM or 3:00 PM. If a 2:00 PM arrival waits 90 minutes for keys, unloading misses the elevator window—leaving you paying $150–$350/night for overnight truck holdover plus $120–$200 for a hotel room."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Same-Day Schedule Protocol for Smooth 100-Mile Lease Coordination"
+    },
+    {
+      "type": "p",
+      "text": "Protect your delivery window—whether driving a 2-day one-way DIY truck or scheduling a full-service straight truck—with these five timing buffers:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Lock the 8:00 AM first-slot dispatch window",
+          "text": "Never accept an afternoon '12:00 PM–3:00 PM' arrival window on a 100-mile move; second-slot crews routinely inherit delays from the morning customer and run out of daylight."
+        },
+        {
+          "name": "Request early key pickup or 1-day lease overlap at the destination",
+          "text": "Paying one prorated extra day of rent ($50–$95) to pick up keys 24 hours early costs far less than a $150–$350 overnight truck holdover and $120–$200 hotel bill."
+        },
+        {
+          "name": "Reserve staggered freight elevator windows matching 2.25-hour transit",
+          "text": "For a 1- or 2-bedroom move starting at 8:00 AM, book origin elevator access from 8:00 AM to 11:30 AM and destination freight access from 1:00 PM to 5:00 PM."
+        },
+        {
+          "name": "Finish bed disassembly and box sealing before crew arrival",
+          "text": "Unbolting frames with a cordless driver the night before shaves 30 to 45 minutes off morning load time—vital cushion against Friday highway congestion."
+        },
+        {
+          "name": "Keep a 2-day one-way buffer on DIY truck contracts",
+          "text": "Booking a 2-day one-way rental ($60–$140 base across 15–26 ft trucks) lets you load comfortably, drive 100 miles safely in daylight, and return keys the next morning with zero late-return fees."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Time-Saving Disassembly Tools, Work Gloves & Convertible Dollies"
+    },
+    {
+      "type": "p",
+      "text": "Cutting 45 to 90 minutes out of loading and unloading cycles protects your elevator reservation and eliminates overtime risk. These three gear specs speed up every corridor turn:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "All-Day Hand Grip Without Blisters: MaxiFlex Ultimate 34-874 Micro-Foam Nitrile Grip Moving Work Gloves (6-Pair Pack) feature breathable 360-degree knit shells and EN388 Abrasion Level 4 micro-foam nitrile palms so helpers maintain traction on slick cardboard cartons across 8- to 12-hour shifts.",
+        "Rapid Bed & Desk Teardown: The DEWALT 8V MAX Gyroscopic Cordless Screwdriver & Hex Bit Set uses 0–430 RPM motion-activated gyro control with 2 Li-Ion batteries and Allen/Hex bits to zip apart IKEA frames, platform beds, and dining legs in minutes rather than spinning manual L-keys.",
+        "High-Speed Corridor Runs: The Cosco Shifter 300-Lb Multi-Position Folding Hand Truck & 4-Wheel Flatbed Cart weighs just 15.5 lb folded yet converts in 5 seconds between a 2-wheel upright dolly and a 300-lb 4-wheel platform cart—clearing elevator stacks twice as fast as hand-carrying."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Check exact crew hours, walk-up stair delays, and same-day vs. 2-day DIY truck costs for your 100-mile zip codes inside our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 3-bedroom apartment reliably finish loading and unloading in one day at 100 miles?",
+      "a": "Yes—provided your carrier sends a 4-mover crew at 8:00 AM, every carton is packed beforehand, and neither apartment sits on a 4th-floor walk-up. Standard 3-bedroom ground-floor timelines take 6.5 to 9.5 work hours plus ~2.0 hours of loaded driving, finishing unloading around 5:00 PM to 7:00 PM before the driver's 14-hour DOT limit."
+    },
+    {
+      "q": "What is the difference between a binding same-day delivery date and a delivery spread?",
+      "a": "A dedicated straight truck lists a guaranteed same-day delivery date on the Bill of Lading because only your household goods occupy the truck. A consolidated van line lists a delivery window or 'spread' (typically 2 to 7 days at 100–250 miles) giving the carrier legal flexibility to combine and unload other customers' shipments along the corridor."
+    },
+    {
+      "q": "How do California Double Drive Time rules work on a 100-mile same-day move?",
+      "a": "Under California BHGS regulations, moves inside 100 constructive miles can be billed hourly using Double Drive Time (DDT), which doubles actual point-to-point transit minutes between apartments instead of billing a flat depot fee. Beyond 100 constructive miles, California intrastate carriers shift to state distance/weight tariffs—so confirm which threshold applies to your route."
+    },
+    {
+      "q": "Should DIY renters book a 1-day or 2-day rental for a 100-mile same-day move?",
+      "a": "Even if you finish unloading on day one, book a 2-day one-way rental ($60–$140 base depending on 15–26 ft truck size). One-way contracts price point-to-point mileage ($0.88–$1.58/mi) cleanly and give you until the next morning to sweep the box, refuel 10 gallons ($36), and drop off keys without risking after-hours key-drop disputes."
+    },
+    {
+      "q": "What happens if my apartment building charges for going past a 4:00 PM elevator window?",
+      "a": "Condo boards and high-rise managers frequently charge $75–$200 overtime security penalties or revoke freight elevator access entirely at curfew. If unloading halts mid-truck, full-service movers must return to a secure yard and bill $150–$350/night for truck storage plus redelivery labor the next morning."
+    }
+  ],
+  "amazonProductIds": [
+    "maxiflex-ultimate-34-874-micro-foam-nitrile-grip-moving-work-glo",
+    "dewalt-8v-max-gyroscopic-cordless-screwdriver-and-hex-bit-set-fo",
+    "cosco-shifter-300-lb-multi-position-folding-hand-truck-and-4-whe"
+  ],
+  "related": [
+    "/local-vs-long-distance-apartment-moves/",
+    "/local-vs-long-distance-apartment-moves/100-mile-intrastate-same-day-move-packing-and-truck-securement/",
+    "/local-vs-long-distance-apartment-moves/150-mile-state-regional-move-cost-guide/",
+    "/local-vs-long-distance-apartment-moves/150-mile-state-regional-move-1-bedroom-budget/",
+    "/packing-tape-bubble-wrap-and-paper/duck-ez-start-quiet-tape-vs-scotch-commercial-tape/"
+  ]
+}

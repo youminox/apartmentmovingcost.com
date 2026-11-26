@@ -1,0 +1,202 @@
+{
+  "slug": "stop-en-route-extra-pickup-or-dropoff-fee",
+  "pillar": "apartment-moving-cost-guides",
+  "path": "/apartment-moving-cost-guides/stop-en-route-extra-pickup-or-dropoff-fee/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "second stop storage unit pickup",
+  "title": "Extra Stop En Route Fees: What Movers Charge for a Second Stop at a Storage Unit or Friend's",
+  "seoTitle": "Second Stop Storage Unit Pickup & Extra Drop-Off Moving Fees",
+  "metaDescription": "Adding a second stop for a storage unit pickup costs $75–$265 locally or $125–$450 interstate. Compare extra-stop fees vs. a DIY truck in our calculator.",
+  "excerpt": "Stopping at a self-storage unit or a roommate's place mid-move adds both extra drive time and additional loading labor to an apartment moving bill. See exact local hourly math, interstate extra-stop tariffs, and when renting a small DIY box truck for the second stop saves $150 or more.",
+  "quickAnswer": "On a local US apartment move, adding a second stop for a storage unit pickup or friend's drop-off typically adds $75 to $265—reflecting 0.5 to 1.5 extra crew hours ($125–$235/hr) plus an occasional $35 to $85 detour or mileage bump if the stop extends beyond 15 miles. On interstate moves, van lines charge a flat Stop-Off En Route tariff fee of $125 to $350 (on-corridor) or $350 to $650+ (off-corridor), whereas renting a 10-ft DIY box truck for a small storage run costs just $55 to $95 total.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic daytime scene outside a clean US self-storage facility roll-up unit where two movers in uniform carry a blanket-wrapped wooden dresser with giant rubber moving bands onto the lift ramp of a white moving truck parked in the drive aisle, warm afternoon sunlight, wide horizontal shot, zero readable text or logos or watermarks",
+    "alt": "Movers loading a blanket-wrapped dresser from a roll-up storage unit into a moving truck during a second-stop pickup"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Local vs. Interstate Movers Price a Second Stop En Route"
+    },
+    {
+      "type": "p",
+      "text": "Moving companies classify multi-address apartment moves differently depending on whether your relocation stays within one metro area or crosses state lines. On local hourly moves (under 15 to 50 miles), reputable movers rarely invent an arbitrary $200 'second stop penalty' if the storage facility or friend's apartment sits directly along the route. Instead, the hourly clock keeps ticking at $125 to $175/hr for a 2-person studio/1-bedroom crew or $175 to $235/hr for a 3-person 2-bedroom crew while the driver navigates to the stop, checks in at the keypad gate, and loads or unloads the extra items."
+    },
+    {
+      "type": "p",
+      "text": "Even when the stop itself holds only 15 boxes and a bed frame, real-world gate delays, parking maneuvers, and hallway walks almost always consume 30 to 90 minutes ($75–$265 in added labor). If the extra leg pushes your total route from local (<15 miles, $75–$145 transport fee) into extended metro territory (15–50 miles, $140–$260 transport fee)—or crosses California's Double Drive Time (DDT) rule where drive minutes between every origin and destination pair are doubled—your transport subtotal rises another $45 to $115."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Second Stop Storage Unit Pickup & Extra Drop-Off Cost Breakdown",
+      "headers": [
+        "Extra-Stop Apartment Move Scenario",
+        "Added Labor Time & Crew Rate",
+        "Added Transport / Stop-Off Tariff Fee",
+        "Materials & Total Extra Cost Impact"
+      ],
+      "rows": [
+        [
+          "Drive-Up Storage Unit (On-Route, Ground Level, 15 Boxes + Sofa)",
+          "0.5–0.75 hr (2 movers @ $130–$175/hr): $65–$131",
+          "$0–$45 local detour / fuel bump",
+          "+$10–$35 blankets/bands; $75–$185 total extra"
+        ],
+        [
+          "Climate-Controlled Storage (2nd–4th Floor Elevator + >75 ft Hallway)",
+          "1.0–1.5 hrs (2–3 movers @ $130–$235/hr): $130–$353",
+          "$65–$135 long-carry / elevator staging risk",
+          "+$15–$50 pads/tape; $195–$488 total extra"
+        ],
+        [
+          "Split Roommate 2-Bedroom Drop-Off (Second Apartment w/ Stairs)",
+          "1.0–1.75 hrs (3 movers @ $175–$235/hr): $175–$411",
+          "$55–$110 extra stair/stop dispatch + metro mileage",
+          "+$25–$65 pads; $255–$550 total extra"
+        ],
+        [
+          "Interstate Van Line (On-Corridor Stop Within 25 Mi of Highway)",
+          "Included in weight/stop tariff (or +0.5 hr shuttle)",
+          "$125–$350 flat Stop-Off En Route fee",
+          "+$20–$60 padding; $145–$410 total extra"
+        ],
+        [
+          "Interstate Off-Route Detour (>25 Mi Off Corridor or NYC/Downtown)",
+          "Potential $350–$650 shuttle truck transfer",
+          "$350–$650 flat + $2.50–$5.00 per detour mile",
+          "+$30–$75 supplies; $450–$950+ total extra"
+        ],
+        [
+          "DIY 10-ft Box Truck Run for Storage Only (12–20 Mi Round Trip)",
+          "$0 (or $170–$290 for 2-hr DIY loading help)",
+          "$20–$30 daily base + $0.99–$1.39/mi + $3.55/gal fuel",
+          "$55–$95 solo DIY ($65–$110 w/ studio box kit)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Surcharges at Storage Units and Second Apartments"
+    },
+    {
+      "type": "p",
+      "text": "The biggest budget surprises on a second stop storage unit pickup rarely come from the base driving minutes—they come from building access bottlenecks at the second location. Unlike a residential driveway or apartment loading dock, urban multi-story storage facilities often restrict elevator access during move-in rush hours, require an access code that slows every trip, and force crews to push 4-wheel dollies 100 to 250 feet down fluorescent corridors."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Long Carry Fees (>75 ft from Truck to Unit): If a 20-ft or 26-ft box truck cannot pull directly up to a roll-up door and movers must walk more than 75 feet through a storage lobby, expect a $65 to $135 long-carry fee or an extra 30 to 45 minutes on the hourly clock.",
+        "Shared Elevator Bottlenecks: Waiting for a single shared freight or passenger elevator at a multi-story storage warehouse adds 1.0 to 1.75 hours ($85–$175 flat or hourly equivalent), matching apartment shared-elevator delays.",
+        "Second-Address COI Requirements: If your second stop is a friend's high-rise apartment or a managed condo building rather than a drive-up storage unit, property management will demand a separate Certificate of Insurance (COI) naming that second building as an additional insured—or bar the crew at the curb.",
+        "Gate & Concierge Cutoff Windows: Many self-storage offices lock vehicle gates strictly at 6:00 PM or 9:00 PM, and apartment freight elevators often close at 4:30 PM or 5:00 PM. If a slow morning load delays your second stop past 5:00 PM, movers may have to hold goods overnight ($150–$350 truck storage fee)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "California Double Drive Time (DDT) Multiplies Detours on Multi-Stop Moves",
+      "text": "If you are moving inside California, BHGS consumer tariff rules require movers to double the actual driving time between origin and destination (the Double Drive Time rule). On a two-stop move—say, 20 minutes from Apartment A to the storage unit plus 25 minutes from the storage unit to Apartment B—45 actual minutes of driving legally bills as 90 minutes of drive time ($195–$352 on a 2- to 3-person crew) plus load/unload hours. Always ask your California estimator how DDT applies to an added storage stop."
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Math: Pay the Movers vs. Do a Separate DIY Storage Run"
+    },
+    {
+      "type": "p",
+      "text": "Before automatically adding a storage stop to your full-service moving invoice, compare the added crew cost against a standalone 1-day DIY truck rental. Suppose your 2-bedroom move already uses 3 movers at $205/hr (base 6.0–8.5 hours = $1,125–$2,142) and your storage unit sits 18 miles in the opposite direction from your new apartment. Driving out of the way, checking in, waiting for a shared storage elevator, and loading 20 boxes plus a dresser easily burns 1.5 to 2.0 crew hours ($307–$410) plus a $75 metro mileage bump—totaling $382 to $485."
+    },
+    {
+      "type": "p",
+      "text": "Running that same storage pickup yourself on Sunday morning in a 10-ft rental box truck or cargo van costs $20 to $30 daily base, roughly $24 to $35 in local mileage (25 miles at $0.99–$1.39/mi), and $9 in diesel ($3.55/gallon at 10 mpg)—just $53 to $74 before optional supplies. Even if your main move goes to full-service movers, separating a far-away storage pickup saves $250 to $400 whenever the unit holds lighter boxes or compact items you can wheel on a hand truck."
+    },
+    {
+      "type": "h2",
+      "text": "Padding & Fastening Gear That Cuts Storage Stop Load Time in Half"
+    },
+    {
+      "type": "p",
+      "text": "Items pulled straight out of a self-storage unit are frequently unpadded or wrapped in dusty drop cloths, forcing your moving crew to stand at the truck ramp wrapping dressers and headboards one by one while the hourly meter ticks at $2.20 to $3.90 per minute. Pre-wrapping storage furniture before move morning lets movers roll pieces straight onto the ramp and stack them tightly:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sure-Max 6 Heavy-Duty Pro Moving Blankets 80\" x 72\" (85 lb/dz Navy Blue/Black): Thick 85-lb/dozen quilted cotton-poly pads sized cleanly for wrapping a storage sofa, chest of drawers, headboard, and dining table prior to loading.",
+        "Economy Non-Woven Textile Moving & Storage Pads 72\" x 80\" (12-Pack, 35 lb/dz): Breathable lightweight textile storage blankets meant specifically to stay wrapped around furniture inside PODS containers or long-term mini-storage lockers.",
+        "Large Giant Rubber Moving Bands for Securing Furniture Blankets (12-Pack Assorted): Heavy ribbed natural rubber bands stretching 26\", 30\", and 42\" to lock moving blankets firmly around dressers and cabinets in seconds—saving tape and keeping sticky residue off wood."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Game Plan for a Zero-Overtime Second Stop"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Decide Load Order With Dispatch Before Move Day",
+          "text": "If the second stop is a storage PICKUP and your apartment has limited street parking, ask the dispatcher whether loading the storage unit first (into the truck nose) or second (at the tail) optimizes parking and apartment elevator windows."
+        },
+        {
+          "name": "Stage Everything Inside the Storage Unit Front Third",
+          "text": "Two days before move day, clear the aisle of your storage locker, place heavy boxes toward the front gate, and pre-wrap wood furniture in 85-lb/dz quilted pads fastened with oversized rubber bands."
+        },
+        {
+          "name": "Label Split-Drop Items by Destination Color",
+          "text": "For a roommate drop-off at two different apartments, tag every box and furniture piece with bright blue tape for Stop 1 and orange tape for Stop 2 so the foreman loads Stop 1 items last onto the truck tail for instant unloading."
+        },
+        {
+          "name": "Send Elevator Permits & COI Forms for BOTH Addresses",
+          "text": "Email the COI template and loading dock heights for both the primary apartment and any second apartment building 5 business days ahead so neither stop stalls the hourly crew."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Pull Your Storage Items Into a Ground-Level Cart Before the Truck Arrives",
+      "text": "If your storage unit is on the 3rd floor of an indoor facility and your movers are running hourly ($130–$235/hr), arrive 30 minutes early and load flat platform carts from the facility lobby while the crew drives from your apartment. Cutting out two elevator cycles saves 25 to 35 minutes ($55–$135)."
+    },
+    {
+      "type": "cta",
+      "text": "Wondering how much a second storage pickup or roommate drop-off changes your moving budget? Enter your apartment size, mileage tier, and access type in our Apartment Moving Cost Calculator or compare against a standalone rental in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should movers pick up from my storage unit before or after loading my apartment?",
+      "a": "On a two-pickup move (Apartment + Storage -> New Apartment), it is usually best to load the LARGER location first so heavy dressers, sofas, and stackable boxes fill the truck nose securely—unless your storage unit holds dense heavy boxes that make a great base wall in the front of the box truck. Ask your foreman before move day based on item cubic feet."
+    },
+    {
+      "q": "How do roommates fairly split the cost of a two-stop apartment move?",
+      "a": "Take the shared base cost of loading Origin Apartment A plus base truck transport ($75–$145 local) and divide it by room/cubic-foot share (often 50/50 for a 2-bedroom). Then assign 100% of the added extra-stop drive time, stair surcharge ($55–$190), and unloading hours at Destination Stop 2 to the roommate whose belongings are delivered there."
+    },
+    {
+      "q": "Can movers add an extra stop on moving day if I forgot to mention it on the quote?",
+      "a": "On a local hourly move, most crews will accommodate a nearby unscheduled stop as long as they have schedule slack before their afternoon job, billing regular hourly rates ($125–$295/hr) plus mileage. On a binding interstate move, however, unscheduled stops require a written Revised Estimate / Addendum before loading and can trigger $350 to $650+ in off-route tariff penalties."
+    },
+    {
+      "q": "What if my storage facility closes before the movers finish loading my apartment?",
+      "a": "Never book an afternoon apartment move that relies on reaching a self-storage gate closing at 6:00 PM. If the gate locks before the crew arrives, you still owe hourly drive time ($125–$235/hr), must pay overnight storage/re-delivery fees ($150–$350), or end up renting a $55–$95 DIY truck the next morning anyway."
+    },
+    {
+      "q": "Do moving companies charge a flat fee or hourly rate for picking up one sofa from a friend's apartment?",
+      "a": "Local movers almost always charge regular hourly crew labor ($125–$235/hr for the detour drive plus load/unload time, usually totaling $75–$225) unless the pickup requires a dedicated shuttle or falls outside a flat-rate metro zone. Interstate carriers bill a fixed extra-stop tariff fee of $125 to $350 on-route."
+    }
+  ],
+  "amazonProductIds": [
+    "sure-max-6-heavy-duty-pro-moving-blankets-80-x-72-85-lb-dz-navy-",
+    "economy-non-woven-textile-moving-and-storage-pads-72-x-80-12-pac",
+    "large-giant-rubber-moving-bands-for-securing-furniture-blankets-"
+  ],
+  "related": [
+    "/apartment-moving-cost-guides/",
+    "/apartment-moving-cost-guides/hoisting-sofa-through-balcony-or-window-cost/",
+    "/apartment-moving-cost-guides/disassembly-and-reassembly-labor-time-in-quotes/",
+    "/apartment-moving-cost-guides/tv-unmounting-and-wall-bracket-removal-fees/",
+    "/packing-tape-bubble-wrap-and-paper/hot-melt-vs-acrylic-packing-tape-for-storage-and-moving/"
+  ]
+}

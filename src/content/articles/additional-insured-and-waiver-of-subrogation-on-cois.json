@@ -1,0 +1,202 @@
+{
+  "slug": "additional-insured-and-waiver-of-subrogation-on-cois",
+  "pillar": "moving-quotes-insurance-and-hidden-fees",
+  "path": "/moving-quotes-insurance-and-hidden-fees/additional-insured-and-waiver-of-subrogation-on-cois/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "additional insured endorsement wording",
+  "title": "Getting Exact Landlord Additional-Insured Wording & Waiver of Subrogation onto Your Mover COI",
+  "seoTitle": "Additional Insured Endorsement Wording on Your Apartment Mover COI",
+  "metaDescription": "Get exact additional insured endorsement wording and waiver of subrogation on your mover COI without $45–$175 delays. Compare mover vs. DIY costs.",
+  "excerpt": "Decode the exact ACORD 25 Certificate of Insurance language high-rise landlords demand—including Additional Insured entities, Primary & Non-Contributory status, and Waiver of Subrogation riders. Learn how COI fees and freight elevator windows impact your moving budget.",
+  "quickAnswer": "To unlock your apartment building's loading dock and freight elevator without move-day rejection, your mover's ACORD 25 Certificate of Insurance (COI) must match your landlord's exact additional insured endorsement wording—listing the property owner LLC, management company, and street address verbatim, along with $1M–$2M Commercial General Liability and a Waiver of Subrogation where required. Reputable movers issue standard COIs for $0–$50 and specialized Waiver of Subrogation endorsements for $50–$125, keeping a typical local 1-bedroom move within $770–$1,465 (including $45–$95 freight-elevator access fees) versus $150–$295 for a DIY rental truck move—which many luxury high-rises prohibit unless you supply equivalent liability coverage.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic editorial scene in the marble-floored service lobby of an upscale American high-rise apartment building, a building concierge reviewing a printed insurance certificate on a counter while movers wheel padded furniture dollies past padded freight elevator doors in the background, bright architectural lobby lighting, 35mm documentary camera angle, zero legible text, zero logos, no watermarks",
+    "alt": "Apartment concierge checking moving insurance paperwork near padded freight elevator doors in a modern US residential lobby"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Certificate Holder Status Is Not Enough for Apartment Landlords"
+    },
+    {
+      "type": "p",
+      "text": "Every week across New York, Chicago, Boston, Seattle, Miami, and San Francisco, moving crews get turned away at the loading dock at 8:30 AM because the renter submitted a COI listing the building management company only in the bottom-left 'Certificate Holder' box. Legally, being named a Certificate Holder grants the landlord zero coverage rights—it simply states who receives a copy of the form. If a 4-wheel dolly slams into a lobby glass door or a crew member injures their back on a wet loading ramp, the property owner wants direct protection under the moving company's policy."
+    },
+    {
+      "type": "p",
+      "text": "That is why institutional landlords, co-op boards, and condo HOAs enforce strict additional insured endorsement wording inside the 'Description of Operations' box—and increasingly demand actual ISO endorsement pages attached to the ACORD 25 PDF. Without those endorsements, building management will lock out the freight elevator, costing you 1 to 2 hours of idle crew billing ($130–$295/hr depending on apartment size) or forcing a $250–$500 reschedule penalty."
+    },
+    {
+      "type": "h2",
+      "text": "Decoding the 3 Clauses Landlords Demand on a Moving COI"
+    },
+    {
+      "type": "p",
+      "text": "Property managers copy-paste risk-transfer language directly from their commercial master leases and lenders. Understanding the three core phrases prevents back-and-forth delays between your mover's insurance broker and your leasing office:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Additional Insured (ISO CG 20 10 / CG 20 26 or Blanket Endorsement): Extends the mover's Commercial General Liability (CGL) policy—typically $1,000,000 per occurrence and $2,000,000 aggregate—directly to the landlord entity, property management firm, and sometimes the mortgage lender for claims arising out of the mover's operations on-site.",
+        "Primary and Non-Contributory (ISO CG 20 01): Guarantees that if a lobby chandelier shatters or a hallway sprinkler head bursts during your move, the mover's insurer pays first up to its full policy limit without forcing the building's master property policy to share the payout.",
+        "Waiver of Subrogation (ISO CG 24 04 for CGL / WC 00 03 13 for Workers' Comp): Blocks the mover's insurance carrier from suing the building owner after paying a claim. For example, if a mover slips on a slightly uneven loading dock plate and collects Workers' Compensation, the Waiver of Subrogation prevents the Workers' Comp carrier from chasing your landlord for reimbursement."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "FMCSA Cargo Liability vs. Building General Liability",
+      "text": "Do not confuse your federal FMCSA cargo valuation ($0.60/lb Released Value or Full Value Protection) with a building COI. FMCSA rules (49 CFR Part 375) govern loss or damage to your household goods inside the truck, whereas a building COI proves the mover carries Commercial General Liability ($1M–$2M), Commercial Auto Liability ($1M), Umbrella/Excess Liability ($1M–$5M in luxury Class-A towers), and statutory Workers' Compensation for injuries and common-area property damage."
+    },
+    {
+      "type": "h2",
+      "text": "What COI Endorsements & Elevator Rules Actually Cost by Apartment Size"
+    },
+    {
+      "type": "p",
+      "text": "Most established urban movers carry a 'Blanket Additional Insured' endorsement on their annual CGL policy, meaning their insurance broker can type your landlord's exact entity names into the ACORD 25 description box for $0–$50. However, a specific Waiver of Subrogation on Workers' Compensation or a $5,000,000 Umbrella limit often requires a per-job broker rider costing $50–$150. Below is how COI compliance fees interact with standard US apartment moving costs (local move under 15 miles, reserved freight elevator)."
+    },
+    {
+      "type": "table",
+      "caption": "High-Rise Apartment Move Costs Including COI Fees & Freight Elevator Access",
+      "headers": [
+        "Apartment Size",
+        "Base Crew Labor + 1-Hr Travel",
+        "Freight Elevator Access (+0.5–1.0 hr & Surcharge)",
+        "Typical COI & Waiver of Subrogation Fee",
+        "DIY Rental Truck Alternative (1 Day, 12 mi + Supplies)"
+      ],
+      "rows": [
+        [
+          "Studio (250 cu ft / 2,000 lbs)",
+          "$500–$825 (2 movers, 3–4 hrs + 1 hr travel)",
+          "$108–$260 (extra time + $45–$95 fee)",
+          "$0–$50 standard AI / $50–$125 w/ Waiver",
+          "$101–$161 (10-ft truck + fuel + DIY kit)*"
+        ],
+        [
+          "1-Bedroom (420 cu ft / 3,200 lbs)",
+          "$650–$1,225 (2 movers, 4–6 hrs + 1 hr travel)",
+          "$110–$270 (extra time + $45–$95 fee)",
+          "$0–$50 standard AI / $50–$125 w/ Waiver",
+          "$142–$222 (12–15 ft truck + fuel + DIY kit)*"
+        ],
+        [
+          "2-Bedroom (680 cu ft / 5,400 lbs)",
+          "$1,050–$1,998 (3 movers, 5–7.5 hrs + 1 hr travel)",
+          "$133–$330 (extra time + $45–$95 fee)",
+          "$0–$50 standard AI / $50–$125 w/ Waiver",
+          "$204–$313 (15–20 ft truck + fuel + DIY kit)*"
+        ],
+        [
+          "3-Bedroom (980 cu ft / 7,800 lbs)",
+          "$1,650–$3,098 (4 movers, 6.5–9.5 hrs + 1 hr travel)",
+          "$155–$390 (extra time + $45–$95 fee)",
+          "$0–$75 standard AI / $75–$150 w/ Waiver",
+          "$275–$425 (20–26 ft truck + fuel + DIY kit)*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Note on DIY moves in COI-restricted buildings: Many Class-A elevator buildings forbid outside commercial moving helpers without a COI, though some allow self-moves if you sign a personal Tenant Indemnification Agreement and place a $250–$500 refundable elevator security deposit. If your building bans DIY box trucks at the loading dock entirely, hiring a licensed local mover with pre-approved COI templates is mandatory—otherwise you risk losing both your elevator slot and your move-in day."
+    },
+    {
+      "type": "h2",
+      "text": "Sample Exact Wording Your Mover's Insurance Broker Needs"
+    },
+    {
+      "type": "p",
+      "text": "Never paraphrase your landlord's COI sheet over the phone. Forward the leasing office's exact 'Sample COI PDF' directly to your moving coordinator so the insurance agency copies every comma, LLC suffix, and suite number verbatim. A compliant Description of Operations block typically reads:"
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Standard Compliant ACORD 25 Description Wording",
+      "text": "'[Exact Owner Legal Name, e.g., 450 Park Towers Owner LLC], [Exact Management Company Name, e.g., Harbor Residential Management Inc.], and their respective affiliates, officers, and agents are included as Additional Insureds with respect to General Liability on a Primary and Non-Contributory basis per attached blanket endorsement CG 20 10 / CG 20 01, for moving operations performed at [Full Building Street Address, Unit #, City, State, ZIP] on [Move Date]. Waiver of Subrogation applies in favor of the Additional Insureds on General Liability and Workers' Compensation policies.'"
+    },
+    {
+      "type": "h2",
+      "text": "Keeping Common Areas Scuff-Free Inside Strict COI Buildings"
+    },
+    {
+      "type": "p",
+      "text": "Even with a spotless Additional Insured and Waiver of Subrogation COI on file, triggering a building damage claim still puts your tenant security deposit or $500 refundable elevator deposit at risk. Mattresses are notorious for dragging black rubber marks along freshly painted hallway walls or shedding dust onto elevator tracks when carried unwrapped."
+    },
+    {
+      "type": "p",
+      "text": "Before your crew enters the elevator corridor, seal every mattress completely. For king and California king beds, 5-Mil Extra-Thick Clear Polyethylene King & Cal-King Mattress Moving Bags (104\" x 82\" x 16\" oversized 2-pack) give generous tail flaps to double-tape shut against rain and loading-dock grime. In tight brownstone stairwells or narrow service corridors where plastic bags snag on doorframe latches, a Heavy-Duty 600D Oxford Canvas Zippered Mattress Moving Bag with Handles (Queen up to 14\" deep, stitched nylon handles) gives carriers controlled grip without scraping drywall. If you are moving a memory foam mattress yourself in a personal SUV to stay inside a strict condo's self-move policy, a 6-Mil Ultra-Thick Mattress Vacuum Compression Bag with 4 cinch straps (PA+PE valve construction) compresses the mattress by up to 75% so you glide through a passenger elevator in a single trip."
+    },
+    {
+      "type": "h2",
+      "text": "Timeline: When to Request and Confirm Your COI Before Move Day"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "14–21 Days Out: Pull Both Origin and Destination COI Rules",
+          "text": "Request the exact sample COI PDFs from BOTH your move-out building and your move-in building. Forgetting the origin building's COI is the single most common reason crews get blocked from loading."
+        },
+        {
+          "name": "10–14 Days Out: Confirm Policy Limits & Rider Fees With Movers",
+          "text": "Send both PDFs to your mover BEFORE paying a deposit. Confirm in writing whether they carry the required $2M–$5M aggregate/umbrella limits and whether Waiver of Subrogation adds $0, $50, or $125."
+        },
+        {
+          "name": "7 Business Days Out: Obtain Draft ACORD 25 + Endorsement Pages",
+          "text": "Insurance agencies often take 24–72 business hours to issue custom Waiver of Subrogation certificates and do not process riders on weekends. Request the PDF at least a full week early."
+        },
+        {
+          "name": "5 Business Days Out: Get Written 'COI Approved' Email From Management",
+          "text": "Forward the COI to both property managers and obtain explicit written email approval locking in your reserved freight elevator time block (typically 3–4 hours)."
+        },
+        {
+          "name": "24 Hours Out: Print Two Hard Copies for the Crew Foreman",
+          "text": "Even if management emailed approval, weekend concierges and dock guards frequently ask for paper copies before unlocking the service entrance."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Factoring COI fees, freight elevator windows, and potential long-carry surcharges into your apartment relocation budget? Estimate your exact total with our Apartment Moving Cost Calculator or weigh full-service compliance against a self-move in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should a moving company charge to add Additional Insured and Waiver of Subrogation to a COI?",
+      "a": "Most licensed full-service apartment movers carry a blanket Additional Insured endorsement and issue standard COIs for $0 to $50. If your building requires a specialized Waiver of Subrogation endorsement (especially on Workers' Compensation) or a higher $5M Umbrella certificate, expect a legitimate broker pass-through fee of $50 to $150 per building. Any mover demanding $250+ for a standard COI is padding the invoice."
+    },
+    {
+      "q": "Can a building reject my mover's COI if it only lists the landlord in the Certificate Holder box?",
+      "a": "Yes—and most managed high-rises and condo boards will reject it immediately. Listing a landlord as 'Certificate Holder' provides notice of insurance only and confers zero legal insured status. The landlord's exact legal entity name and management company must appear in the Description of Operations box as Additional Insureds, accompanied by the policy's blanket or scheduled endorsement where requested."
+    },
+    {
+      "q": "What happens to my moving bill if a rejected COI delays freight elevator access?",
+      "a": "Once the moving crew arrives at your scheduled arrival window, the hourly clock starts—typically $130–$175/hr for a 2-person 1-bedroom crew, $175–$235/hr for a 3-person 2-bedroom crew, or $220–$295/hr for a 4-person 3-bedroom crew. Waiting 90 minutes while an insurance broker fixes a misspelled LLC name adds $195–$440 in dead labor time, and missing a 4-hour freight elevator slot often triggers a $150–$500 reschedule fee."
+    },
+    {
+      "q": "Do I need two separate COIs when moving between two apartment buildings?",
+      "a": "Yes. Each building has a different ownership LLC, management firm, and street address, so your mover's insurance broker must issue two separate ACORD 25 certificates—one for your move-out address and one for your move-in address. If your move spans two days (such as an intrastate 160-mile relocation), verify that both certificates remain valid across the entire policy effective window."
+    },
+    {
+      "q": "Can I get a COI if I hire labor-only helpers for a DIY U-Haul or Penske rental truck move?",
+      "a": "Usually not easily. Marketplace labor-only helpers ($170–$290 for 2 hours) rarely carry $2M Commercial General Liability, Commercial Auto, and statutory Workers' Compensation with Waiver of Subrogation riders—and rental truck companies never issue building Additional Insured COIs for personal rentals. Before booking a DIY truck for a high-rise apartment, ask your leasing office whether they accept a personal Tenant Self-Move Waiver instead of a commercial COI."
+    }
+  ],
+  "amazonProductIds": [
+    "5-mil-extra-thick-clear-polyethylene-king-and-cal-king-mattress-",
+    "6-mil-ultra-thick-mattress-vacuum-compression-bag-with-straps-fo",
+    "heavy-duty-600d-oxford-canvas-zippered-mattress-moving-bag-with-"
+  ],
+  "related": [
+    "/moving-quotes-insurance-and-hidden-fees/",
+    "/moving-quotes-insurance-and-hidden-fees/additional-insured-and-waiver-of-subrogation-on-cois-red-flags-to-avoid/",
+    "/moving-quotes-insurance-and-hidden-fees/additional-insured-and-waiver-of-subrogation-on-cois-verification-checklist/",
+    "/moving-quotes-insurance-and-hidden-fees/workers-compensation-coverage-for-apartment-movers/",
+    "/moving-dollies-straps-and-sliders/milwaukee-800-lb-2-in-1-vs-harper-700-lb-nylon-truck/"
+  ]
+}

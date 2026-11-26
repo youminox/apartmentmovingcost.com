@@ -1,0 +1,247 @@
+{
+  "slug": "uhaul-10-ft-truck-true-cost-per-mile-and-fuel-itemized-cost-table",
+  "pillar": "movers-vs-diy-truck-rental-costs",
+  "path": "/movers-vs-diy-truck-rental-costs/uhaul-10-ft-truck-true-cost-per-mile-and-fuel-itemized-cost-table/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "spreadsheet line item audit uhaul 10 ft truck true cost per mile and fuel t10",
+  "title": "Side-by-Side Dollar Breakdown: 10Ft Box Truck Per Mile Gas Cost [Case #10]",
+  "seoTitle": "10Ft Box Truck Cost Ledger: Per-Mile, Fuel & Supplies [Case #10]",
+  "metaDescription": "Case #10 spreadsheet audit of a 10-ft box truck: $0.99–$1.39/mi local, $0.78–$1.15/mi one-way, $3.55/gal gas at 10 MPG & boxes. Calculate your total.",
+  "excerpt": "Every line item on a 10-ft rental truck invoice mapped cleanly into one spreadsheet. This Case #10 audit tracks daily base rates, local vs. one-way mileage fees, $3.55/gal unleaded gas burn at 10 MPG, optional damage waivers, and Amazon box kits across four US apartment distances.",
+  "quickAnswer": "In our Case #10 spreadsheet audit of a 10-ft box truck move (250 cu ft studio / minimalist 1BR), vehicle base + mileage + $3.55/gal gas at 10 MPG costs $53–$72 on a 12-mile local round trip (24 mi RT), $114–$152 on a 35-mile metro move (70 mi RT), $222–$301 on a 160-mile one-way move (2 days), and $741–$993 on a 600-mile interstate haul (3 days). Adding a $65–$110 studio DIY box kit puts all-in totals at $118–$1,103—saving $522 to $1,637 over full-service studio movers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic overhead three-quarter view inside a sunny American apartment staging hallway showing a compact folding multi-truck cart, a steel push platform cart loaded with sealed corrugated wardrobe and dish cartons, and an open clear roll of stretch film resting beside a clean hardwood foyer, soft natural window lighting, zero text, zero logos, zero watermarks",
+    "alt": "Folding hand truck and steel platform cart loaded with corrugated moving and wardrobe boxes in a sunlit apartment hallway"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dissecting Every Line Item on a 10-Ft Box Truck Receipt"
+    },
+    {
+      "type": "p",
+      "text": "When apartment renters price out a 10-ft box truck online, checkout quotes highlight a single daily rate or bundled mileage allowance while burying gasoline costs, environmental recovery charges, optional damage waivers, and packing boxes on separate receipts. Comparing that raw vehicle quote directly against a full-service mover's quote creates blind spots in your moving budget."
+    },
+    {
+      "type": "p",
+      "text": "Case #10 compiles a unified spreadsheet ledger across four realistic US apartment distance bands—12-mile local (24 mi round trip), 35-mile metro (70 mi round trip), 160-mile regional one-way (2 days), and 600-mile interstate one-way (3 days)—benchmarked against full-service studio movers (250 cu ft / 2,000 lbs) so every dollar is visible upfront."
+    },
+    {
+      "type": "h2",
+      "text": "Case #10 Master Spreadsheet: 10-Ft Truck Costs Across 4 Distance Bands"
+    },
+    {
+      "type": "table",
+      "caption": "Case #10 Line-Item Cost Audit: 10-Ft Box Truck vs. Full-Service Studio Movers (250 Cu Ft / 2,000 Lbs)",
+      "headers": [
+        "Ledger Line Item",
+        "12-Mi Local (24 Mi RT, 1 Day)",
+        "35-Mi Metro (70 Mi RT, 1 Day)",
+        "160-Mi One-Way (2 Days)",
+        "600-Mi One-Way (3 Days)"
+      ],
+      "rows": [
+        [
+          "10-Ft Daily Truck Base ($20–$30/day)",
+          "$20–$30",
+          "$20–$30",
+          "$40–$60 (2 days)",
+          "$60–$90 (3 days)"
+        ],
+        [
+          "Per-Mile Truck Fee ($0.99–$1.39 Local | $0.78–$1.15 One-Way)",
+          "$24–$33 (24 mi)",
+          "$69–$97 (70 mi)",
+          "$125–$184 (160 mi)",
+          "$468–$690 (600 mi)"
+        ],
+        [
+          "Unleaded Fuel (10 MPG @ $3.55/gal = $0.355/mi)",
+          "~$9 (2.4 gal)",
+          "~$25 (7.0 gal)",
+          "$57 (16.0 gal)",
+          "$213 (60.0 gal)"
+        ],
+        [
+          "Vehicle + Fuel Subtotal (DIY Transport)",
+          "$53–$72",
+          "$114–$152",
+          "$222–$301",
+          "$741–$993"
+        ],
+        [
+          "Studio Packing Kit (24 Boxes, 3 Tape, 6 Pads, 1 Bag)",
+          "$65–$110 DIY ($180–$320 Mover)",
+          "$65–$110 DIY ($180–$320 Mover)",
+          "$65–$110 DIY ($180–$320 Mover)",
+          "$65–$110 DIY ($180–$320 Mover)"
+        ],
+        [
+          "All-In Pure DIY 10-Ft Truck Total",
+          "$118–$182",
+          "$179–$262",
+          "$287–$411",
+          "$806–$1,103"
+        ],
+        [
+          "Hybrid Add-On (2-Hr Origin Loading Helpers)",
+          "$288–$472 (+$170–$290)",
+          "$349–$552 (+$170–$290)",
+          "$457–$701 (+$170–$290)",
+          "$1,146–$1,683 (+$340–$580 Both Ends)"
+        ],
+        [
+          "Full-Service 2 Movers (Self-Packed Benchmark)",
+          "$640–$1,080",
+          "$705–$1,195",
+          "$885–$1,520",
+          "$1,685–$2,740"
+        ],
+        [
+          "Optional Counter CDW ($14–$30/day) + Taxes/Env.",
+          "+$18–$40",
+          "+$20–$42",
+          "+$35–$75 (2 days)",
+          "+$55–$110 (3 days)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Fuel Sensitivity Check: 8.5 MPG City Hills vs. 12 MPG Flat Highway",
+      "text": "Our 10 MPG benchmark prices fuel at $0.355/mile ($3.55/gal). On a 600-mile interstate haul, flat-highway cruising at 12 MPG trims your fuel line from $213 down to $178 (-$35), while steep mountain grades or stop-and-go AC idling at 8.5 MPG raises fuel to $251 (+$38)—showing why mileage fees ($468–$690) outweigh gas price swings 3-to-1."
+    },
+    {
+      "type": "h2",
+      "text": "Marginal Cost Audit: 10-Ft Box Truck vs. 15-Ft Box Truck"
+    },
+    {
+      "type": "p",
+      "text": "Because a 10-ft truck tops out at ~402 cu ft without a pull-out loading ramp, renters hovering around a minimalist 1-bedroom (357–420 cu ft) often debate paying slightly more for a 15-ft box truck ($30–$40/day base, $1.09–$1.49/mi local, $0.88–$1.28/mi one-way). Running the marginal delta exposes a dramatic distance divide."
+    },
+    {
+      "type": "p",
+      "text": "On a 12-mile local move (24 mi RT), upgrading from a 10-ft truck ($53–$72 vehicle+gas) to a 15-ft truck ($65–$85 vehicle+gas) costs only **$12 to $13 more** while doubling usable volume (~764 cu ft) and adding a walk-up ramp! By contrast, on a 600-mile one-way interstate haul (3 days), stepping up to a 15-ft truck adds $30 in base rates plus $60–$78 in mileage fees ($90–$108 extra), making the 10-ft truck genuinely worthwhile for disciplined studio packers."
+    },
+    {
+      "type": "h2",
+      "text": "Carts & Box Kits That Fit the 10-Ft Box Truck Workflow"
+    },
+    {
+      "type": "p",
+      "text": "Without an integrated truck ramp, loading cartons cleanly onto a 28-inch rear deck depends on fast ground rolling from apartment elevator to truck bumper—and keeping box sizes uniform so cartons lock tight in vertical rows with zero wasted voids. Below are three verified rolling and carton specs suited to single-trip 10-ft truck planning and combined multi-room moves."
+    },
+    {
+      "type": "table",
+      "caption": "Rolling Cart & Box Kit Specifications for Ramp-Free 10-Ft Truck Loading",
+      "headers": [
+        "Equipment / Supply Kit",
+        "Physical Dimensions & Load Specs",
+        "Case #10 Ledger Use Case"
+      ],
+      "rows": [
+        [
+          "WELLMAX Foldable 330-Lb Steel Push Platform Cart",
+          "330 lb capacity | 29\" x 19\" textured non-slip steel deck | 360-degree swivel casters",
+          "Wheels 4–6 stacked dish and book cartons straight from freight elevator to the 10-ft truck rear bumper in one pass"
+        ],
+        [
+          "Stanley FT585 2-in-1 Folding Multi-Truck",
+          "154 lb (2-wheel upright) / 300 lb (4-wheel platform) | Flat-fold frame | Quiet TPR wheels",
+          "Folds completely flat behind the cab bench seat without stealing precious 10-ft cargo floor footage"
+        ],
+        [
+          "Uboxes 2–3 Bedroom Deluxe Moving Box & Wardrobe Kit",
+          "54 assorted cartons (32–44 ECT mix) + hanging wardrobe boxes + dish pack + tape gun + bubble roll",
+          "Best suited when two studio partners merge into a larger apartment or need uniform 32–44 ECT wall strength and wardrobe boxes in one master shipment"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Match Box Kit Scale to Your True Cubic Feet (24 Cartons vs. 54 Cartons)",
+      "text": "A standalone 350–550 sq ft studio needs roughly 24 total boxes (8 small, 10 medium, 5 large, 1 wardrobe = $65–$110 DIY kit). Only buy a 54-box master kit like the Uboxes 2–3 Bedroom bundle if two households are merging loads, you own heavy collector libraries, or you split surplus cartons with a neighbor—otherwise excess empty boxes crowd a 10-ft truck."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Per-Mile & Fuel Audit Before Clicking Reserve"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Map Your True Depot-to-Depot Local Mileage",
+          "text": "Measure Depot → Origin → Destination → Depot rather than apartment-to-apartment only; multiply total miles by $0.99–$1.39/mi plus $0.355/mi fuel."
+        },
+        {
+          "name": "Compare 10-Ft vs. 15-Ft Local Cost Delta on 1-Bedroom Moves",
+          "text": "Whenever your load exceeds 330 cu ft locally, upgrade to a 15-ft truck for ~$12–$13 extra instead of risking a second 24-mile round trip ($24–$33 + $9 gas)."
+        },
+        {
+          "name": "Decide Upfront Between $14–$30/Day CDW and Out-of-Pocket Deductible",
+          "text": "Call your auto insurer and credit card benefits line before pickup; if commercial box trucks are excluded, budget +$14–$30/day for collision coverage."
+        },
+        {
+          "name": "Time Your 32-ECT Box Order 7 Days Ahead to Skip Moving-Store Markup",
+          "text": "Buying boxes, 3.0-mil tape, and blankets online at $65–$110 avoids last-minute retail counter bundles and keeps mover packing fees ($180–$320) off your sheet."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three Subtle 10-Ft Ledger Details Most Renters Overlook"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "State Sales Tax & Environmental Recovery Fees: Expect roughly 6% to 11% local tax plus $1–$5/day environmental fees layered onto base rates, mileage, and optional CDW—adding ~$5–$15 locally or ~$50–$95 on 600-mile interstate invoices.",
+        "Toll Transponder Surcharges on Interstate Trips: Crossing East Coast or Midwest turnpikes in a rental truck without your own compatible E-ZPass/I-PASS triggers mail-by-plate toll billing plus $5–$15 administrative convenience fees per toll day.",
+        "Walk-Up Stair Carry Savings vs. 2-Hour Helpers: Even adding $170–$290 for 2-hour origin helpers on a 3rd-floor walk-up keeps a 12-mile 10-ft move at $288–$472 versus $875–$1,559 for full-service studio movers paying +1.0–1.75 hrs and +$110–$190 flat stair fees."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Verify your exact per-mile rate, gas burn, and truck size threshold inside our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much are mileage and gas combined per mile on a 10-ft box truck?",
+      "a": "On a local round-trip rental ($0.99–$1.39/mi) plus 10 MPG fuel at $3.55/gal ($0.355/mi), each odometer mile costs roughly $1.35 to $1.75 combined. On a one-way regional or interstate contract ($0.78–$1.15/mi plus $0.355/mi gas), each mile costs about $1.14 to $1.51 combined."
+    },
+    {
+      "q": "Is a 10-ft truck cheaper than movers if my studio move is only 3 miles across town?",
+      "a": "Dramatically cheaper. Even on a 3-mile move (6 miles RT plus ~6 miles depot loop = 12 total miles), a 10-ft truck runs roughly $102–$160 all-in including boxes, whereas full-service movers still enforce a 3-to-4-hour labor minimum plus a 1.0-hour travel fee and transport ($640–$1,080)."
+    },
+    {
+      "q": "Why does 32-ECT vs. 44-ECT box wall strength matter in a 10-ft box truck without a ramp?",
+      "a": "In a 10-ft truck, cartons are lifted manually onto a 28-inch deck and stacked 5 to 6 feet high without shelf dividers. Standard 32-ECT cartons support up to ~65 lbs safely for general clothes and linens, while double-wall or 44-ECT cartons keep heavy stacked dish and book loads from collapsing mid-drive."
+    },
+    {
+      "q": "How many gallons does a 10-ft box truck fuel tank hold, and how much is one fill-up?",
+      "a": "Most 10-ft box trucks use a van-chassis tank holding approximately 31 to 35 gallons of regular 87-octane unleaded gasoline. At $3.55/gallon, a full tank from empty costs roughly $110–$124 and covers ~310–350 highway miles at 10 MPG."
+    },
+    {
+      "q": "When should I buy a 54-box kit like Uboxes instead of a 24-box studio kit?",
+      "a": "Reserve a 54-box multi-room kit only if you are consolidating two apartments into one 2-bedroom move, packing extensive book or kitchen collections, or need hanging wardrobe boxes plus dish dividers in one unified order. A single minimalist studio only needs ~24 boxes."
+    }
+  ],
+  "amazonProductIds": [
+    "foldable-330-lb-steel-push-platform-cart-with-360-degree-swivel-",
+    "stanley-ft585-2-in-1-folding-multi-truck-300-lb-hand-truck-and-p",
+    "uboxes-2-3-bedroom-deluxe-moving-box-and-wardrobe-kit-54-boxes-t"
+  ],
+  "related": [
+    "/movers-vs-diy-truck-rental-costs/",
+    "/movers-vs-diy-truck-rental-costs/uhaul-10-ft-truck-true-cost-per-mile-and-fuel-hidden-fees-and-time/",
+    "/movers-vs-diy-truck-rental-costs/15-ft-moving-truck-true-daily-mileage-and-fuel-cost/",
+    "/movers-vs-diy-truck-rental-costs/15-ft-moving-truck-true-daily-mileage-and-fuel-cost-itemized-cost-table/",
+    "/moving-blankets-and-mattress-bags/goodwrappers-brake-handle-20-inch-stretch-film-review/"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "extra-long-carry-200-plus-feet-courtyard-moving-cost",
+  "pillar": "walk-up-stairs-and-elevator-moving-costs",
+  "path": "/walk-up-stairs-and-elevator-moving-costs/extra-long-carry-200-plus-feet-courtyard-moving-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "per flight fee extra long carry 200 plus feet courtyard a19",
+  "title": "200+ Foot Interior Courtyard Long Carry Moving Cost: Per-Tier Fees vs. Hourly Labor",
+  "seoTitle": "200+ Foot Courtyard Long Carry Moving Cost: Fees vs. Hourly Labor",
+  "metaDescription": "200+ foot courtyard long carries add $65–$270 in flat fees plus $94–$529 in hourly walking labor. Compare mover vs. DIY truck costs in our calculator.",
+  "excerpt": "An interior courtyard carry exceeding 200 feet adds $159 to $934 to a local US apartment move through combined flat long-carry tiers and extra hourly walking time. Learn how carriers compare per-75-foot carry increments and stair-equivalent fees against hourly billing.",
+  "quickAnswer": "A 200+ foot interior courtyard carry between the moving truck and your apartment door adds $65–$135 for a standard single long-carry surcharge—or $130–$270 when billed in tiered 75-foot increments—plus 0.75 to 2.5 extra crew hours ($94–$738 depending on crew size). On a local move under 15 miles with DIY-packed boxes, expect full-service totals of $799–$1,486 for a studio, $1,015–$2,036 for a 1-bedroom, and $1,554–$3,106 for a 2-bedroom, versus $142–$313 for a pure DIY rental truck.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic editorial wide shot of two US apartment movers in navy work shirts wheeling stacked cardboard moving boxes on a 4-wheel flatbed dolly along a long brick-paved interior garden courtyard walkway at least 200 feet long toward a parked moving truck visible past an iron archway in bright late-morning sunlight, eye-level perspective, zero text or logos",
+    "alt": "Two movers pushing stacked boxes on a flatbed dolly down a long brick interior apartment courtyard toward a street-parked moving truck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a 200+ Foot Courtyard Costs More Than Standard Curb-to-Door Access"
+    },
+    {
+      "type": "p",
+      "text": "Standard apartment moving quotes assume the crew can park the box truck within 50 to 75 feet of your building entrance or elevator vestibule. In garden-style courtyard complexes, podium mid-rises, and gated bungalow courts common across Los Angeles, Dallas, Chicago, and Atlanta, fire-lane rules and pedestrian landscaping lock trucks out at the street curb—stretching the one-way push from tailgate to front door past 200 feet."
+    },
+    {
+      "type": "p",
+      "text": "That 400-plus-foot round trip changes crew productivity even on a ground-floor unit. Every single furniture carry and dolly pass takes an extra 1.5 to 2.5 minutes compared to a 40-foot curb park. Across 35 to 75 round trips on move day, your crew spends an extra 45 minutes to 2.5 hours simply walking back and forth across pavers, courtyard gates, and narrow breezeways—and most carriers also tack on a flat long-carry surcharge."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "How Tariff Distance Tiers Mirror Stair-Flight Math",
+      "text": "Under standard US moving tariffs, the first 75 feet from tailgate to threshold is included at $0. Beyond 75 feet, local movers either assess one flat long-carry fee of $65–$135 or split the extra walk into 50- to 75-foot increments priced at $50–$90 per tier—closely matching the $55–$95 flat surcharge charged per flight of walk-up stairs. At 200+ feet, you cross into Tier 2 or Tier 3 billing."
+    },
+    {
+      "type": "h2",
+      "text": "Full Cost Breakdown: 200+ Foot Courtyard Move vs. Standard Curb Access"
+    },
+    {
+      "type": "p",
+      "text": "The table below models local in-town moves under 15 miles (12-mile average) where you pack your own boxes. Baseline hours include each crew's standard 1.0-hour depot travel charge, transportation reflects the $75–$145 local carrier truck fee, and packing materials cover a DIY box kit (upgrading to full mover packing adds $115 to $850+ depending on bedroom count)."
+    },
+    {
+      "type": "table",
+      "caption": "200+ Foot Interior Courtyard Local Move Cost Breakdown (<15 Miles, DIY-Packed Boxes)",
+      "headers": [
+        "Apartment Size & Volume",
+        "Crew & Hourly Rate",
+        "Ground Curb Baseline",
+        "Courtyard Extra Hours & Flat Fee",
+        "Labor + Truck + Materials + Fee",
+        "200+ Ft Courtyard Total Range"
+      ],
+      "rows": [
+        [
+          "Studio (250 cu ft / 2,000 lbs)",
+          "2 Movers ($125–$165/hr)",
+          "4.0–5.0 hrs | $640–$1,080",
+          "+0.75–1.25 hrs ($94–$206) + $65–$200",
+          "$594–$1,031 Labor + $65–$200 Fee + $75–$145 Truck + $65–$110 Kit",
+          "$799 – $1,486 (+$159–$406)"
+        ],
+        [
+          "1-Bedroom (420 cu ft / 3,200 lbs)",
+          "2 Movers ($130–$175/hr)",
+          "5.0–7.0 hrs | $820–$1,530",
+          "+1.0–1.75 hrs ($130–$306) + $65–$200",
+          "$780–$1,531 Labor + $65–$200 Fee + $75–$145 Truck + $95–$160 Kit",
+          "$1,015 – $2,036 (+$195–$506)"
+        ],
+        [
+          "2-Bedroom (680 cu ft / 5,400 lbs)",
+          "3 Movers ($175–$235/hr)",
+          "6.0–8.5 hrs | $1,270–$2,378",
+          "+1.25–2.25 hrs ($219–$529) + $65–$200",
+          "$1,269–$2,526 Labor + $65–$200 Fee + $75–$145 Truck + $145–$235 Kit",
+          "$1,554 – $3,106 (+$284–$728)"
+        ],
+        [
+          "3-Bedroom (980 cu ft / 7,800 lbs)",
+          "4 Movers ($220–$295/hr)",
+          "7.5–10.5 hrs | $1,930–$3,573",
+          "+1.5–2.5 hrs ($330–$738) + $65–$270",
+          "$1,980–$3,835 Labor + $65–$270 Fee + $75–$145 Truck + $205–$330 Kit",
+          "$2,325 – $4,580 (+$395–$1,007)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "When your move crosses into the 15-to-50-mile extended metro bracket (35 miles average), carrier transportation fees climb from $75–$145 to $140–$260. If movers also pack every carton for you, materials and packing labor shift from $65–$110 to $180–$320 on a studio, $95–$160 to $290–$520 on a 1-bedroom, $145–$235 to $460–$820 on a 2-bedroom, and $205–$330 to $680–$1,180 on a 3-bedroom."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Flat Per-Tier Surcharges vs. Hourly Clock Billing"
+    },
+    {
+      "type": "p",
+      "text": "Renters often assume a single $65–$135 long-carry line item on an estimate covers the entire courtyard penalty. In reality, flat surcharges and hourly billing operate independently on local moves, while interstate carriers convert long carries into fixed weight-tier tariff add-ons."
+    },
+    {
+      "type": "table",
+      "caption": "Four Ways US Carriers Price a 200+ Foot Interior Courtyard on a 1-Bedroom Move",
+      "headers": [
+        "Carrier Tariff Model",
+        "Flat Long-Carry Charge",
+        "Hourly Walking Clock Impact",
+        "Combined 1BR Courtyard Penalty",
+        "Key Contract Question to Ask"
+      ],
+      "rows": [
+        [
+          "Local Hourly-Only (No Flat Fee)",
+          "$0 upfront line item",
+          "+1.0–1.75 hrs @ $130–$175/hr",
+          "$130 – $306",
+          "Does the crew carry 4-wheel dollies across courtyard pavers?"
+        ],
+        [
+          "Hourly + Single Long-Carry Tier",
+          "$65–$135 flat (>75 ft)",
+          "+1.0–1.75 hrs @ $130–$175/hr",
+          "$195 – $441",
+          "Is the flat fee one-time or billed at both origin and destination?"
+        ],
+        [
+          "Hourly + Multi-Tier ($50–$90 / 75 ft)",
+          "$130–$270 (2–3 extra tiers)",
+          "+1.0–1.75 hrs @ $130–$175/hr",
+          "$260 – $576",
+          "Where exactly does the estimator measure from—tailgate or gate?"
+        ],
+        [
+          "Interstate FMCSA Weight-Based Tariff",
+          "$130–$270+ (75-ft increments)",
+          "Included in binding total",
+          "$130 – $270+ per address",
+          "Does a 250+ ft walk trigger a smaller shuttle truck surcharge?"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Courtyard Bottlenecks That Turn Long Carries Into Multi-Fee Bills"
+    },
+    {
+      "type": "p",
+      "text": "A 200-foot courtyard rarely stays completely flat and unobstructed from street curb to apartment door. Four site conditions commonly stack onto long-carry bills:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Exterior breezeway stairs ($55–$95 per flight): Second-floor courtyard units pair a 200-foot ground walk with a 12-to-16-step exterior staircase, adding another 0.5 to 1.0 hours and a separate stair-flight fee.",
+        "Cobblestone, gravel, or stepped pavers: Non-continuous courtyard walkways stall 4-wheel dollies, forcing crews to swap to 2-wheel hand trucks or hand-carry straps and pushing extra time toward the upper 1.75–2.5 hour range.",
+        "Key-fob pedestrian gates and pool latches: Self-closing spring gates force one mover to prop or hold hardware on every pass unless management unlocks service access.",
+        "King bed frames and sectional disassembly ($60–$130): Carrying intact oversized frames 200+ feet around courtyard fountain planters risks wall scrapes; crews charge extra wrench time to break rails down first."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Measure From Tailgate Ramp to Unit Door—Not Building Gate",
+      "text": "Property managers sometimes tell renters their unit is 'only 100 feet inside the gate,' overlooking a 60-foot street setback and 45 feet of hallway inside the rear wing. Measure the exact wheel path with a $10 tape or phone pacing app before requesting an FMCSA binding estimate so an unlisted tier cannot surprise you on move day."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Gear for Protecting Items Across 200+ Foot Courtyards"
+    },
+    {
+      "type": "p",
+      "text": "Long outdoor-to-indoor walks expose upholstered furniture and mattresses to damp courtyard sprinklers, dusty stucco archways, and abrasive brick corners. Whether you hire a crew or rent a 12–15 ft truck ($30–$40 daily base plus $1.09–$1.49/mi locally), three protective specs keep damage claims off your ledger:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Seal Twin and Full mattresses in 4-mil polyethylene covers",
+          "text": "Slip each studio or guest mattress into 4-Mil Heavy-Duty Clear Twin & Full Mattress Moving & Storage Bags (2-pack, 4.0 mil clear poly) so damp courtyard pavers and gate latches never snag or stain ticking during upright carries."
+        },
+        {
+          "name": "Shield upholstered couches before leaving the living room",
+          "text": "Pull a Heavy-Duty Clear 4-Mil Sofa & Couch Moving Protection Bag (fits up to 96-inch couches, 4.0 mil virgin poly) over fabric or velvet cushions so dusty shrub edges and truck floor grit stay completely off upholstery."
+        },
+        {
+          "name": "Equip two carriers with 800-lb forearm lifting webbing",
+          "text": "Strap bulky dressers and appliances using Forearm Forklift 2-Person Furniture Lifting & Moving Straps (9 ft 4 in adjustable webbing, 800 lb rated), shifting up to 66% of carry load from wrists and lower backs onto leg muscles across long courtyard stretches."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want exact numbers for your courtyard distance, bedroom count, and stair flights? Enter your move details in the Apartment Moving Cost Calculator or compare DIY truck savings in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what distance do US movers start charging a long-carry fee?",
+      "a": "Most local and interstate moving tariffs include the first 75 feet from the rear of the moving truck to the residence entrance at no flat fee. Once the walking path reaches 76 feet or longer—and especially past 200 feet—carriers add $65–$135 for the first tier or bill $50–$90 per additional 50-to-75-foot segment."
+    },
+    {
+      "q": "Can a 200+ foot courtyard trigger a shuttle truck fee instead of a long-carry fee?",
+      "a": "Yes. If the truck cannot enter a complex drive and the walk from the legal street curb exceeds 250–300 feet (or involves sharp grades), interstate van lines often convert a multi-tier long carry into a shuttle service transfer using a smaller cargo van, which typically costs more than a $65–$135 long-carry fee."
+    },
+    {
+      "q": "Does California Double Drive Time (DDT) change how courtyard carry hours are billed?",
+      "a": "Under California intrastate moving rules, licensed carriers double the driving time between origin and destination instead of charging a standard 1-hour depot travel fee on regulated moves, while every minute spent walking a 200+ foot courtyard on-site is still billed continuously at the hourly crew rate."
+    },
+    {
+      "q": "Will my courtyard apartment require a Certificate of Insurance (COI) for movers?",
+      "a": "Larger multi-building courtyard properties managed by national REITs often require a Certificate of Insurance listing the property owner as additional insured ($1M general liability and workers' compensation) even for 1st- or 2nd-floor units, because dollies pass through shared lobby doors and landscaped walkways."
+    },
+    {
+      "q": "How do FMCSA binding estimates handle an undisclosed 200-foot courtyard?",
+      "a": "If you receive a binding estimate for an interstate move without disclosing that the truck must park 200+ feet away, the carrier can issue a revised written addendum or bill tariff accessorial fees ($65–$270+ in long-carry tiers) before unloading. Always document exact tailgate-to-door footage in your pre-move survey."
+    }
+  ],
+  "amazonProductIds": [
+    "4-mil-heavy-duty-clear-twin-and-full-mattress-moving-and-storage",
+    "heavy-duty-clear-4-mil-sofa-and-couch-moving-protection-bag-fits",
+    "forearm-forklift-2-person-furniture-lifting-and-moving-straps-80"
+  ],
+  "related": [
+    "/walk-up-stairs-and-elevator-moving-costs/",
+    "/walk-up-stairs-and-elevator-moving-costs/extra-long-carry-200-plus-feet-courtyard-1-bedroom-time-and-cost/",
+    "/walk-up-stairs-and-elevator-moving-costs/extra-long-carry-200-plus-feet-courtyard-2-bedroom-crew-size-guide/",
+    "/walk-up-stairs-and-elevator-moving-costs/extra-long-carry-200-plus-feet-courtyard-diy-vs-hiring-movers/",
+    "/packing-tape-bubble-wrap-and-paper/wowfit-100-pack-foam-pouches-vs-packing-paper-speed/"
+  ]
+}

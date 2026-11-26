@@ -1,0 +1,253 @@
+{
+  "slug": "1-bedroom-local-movers-vs-15-ft-rental-truck-cost-itemized-cost-table",
+  "pillar": "movers-vs-diy-truck-rental-costs",
+  "path": "/movers-vs-diy-truck-rental-costs/1-bedroom-local-movers-vs-15-ft-rental-truck-cost-itemized-cost-table/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "dollar worksheet comparison 1 bedroom local movers vs 15 ft rental truck cost t3",
+  "title": "Itemized Cost Comparison Table: 1BR Local Movers vs. 15-Ft Truck [Case #3]",
+  "seoTitle": "Itemized Worksheet: 1BR Local Movers vs. 15-Ft Rental Truck Cost",
+  "metaDescription": "Line-by-line worksheet comparing 1BR local movers vs. a 15-ft rental truck across crew hours, mileage, $3.55/gal fuel, insurance, and 32-ECT boxes.",
+  "excerpt": "See every dollar on a spreadsheet-level worksheet comparing a 2-person moving crew against a DIY 15-ft rental truck for a 1-bedroom apartment move. This case study itemizes hourly labor, depot travel time, odometer mileage, $3.55/gal fuel burn, damage waivers, and exact box-and-tape kits.",
+  "quickAnswer": "In Case #3 (a 740 sq ft, 420 cu ft / 3,200 lb 1-bedroom move), an itemized ledger puts a DIY 15-ft rental truck at $180–$290 for a 12-mile local move (24 odometer miles) or $251–$379 for a 35-mile metro move (70 odometer miles), factoring $30–$40 daily base, $1.09–$1.49/mi, $3.55/gal fuel at 10 mpg, waivers, and a $95–$160 DIY box kit. Full-service 2-mover crews itemize to $820–$1,530 (ground floor, self-packed) or $1,015–$1,890 with mover-supplied packing kits—rising to $930–$1,800 with a reserved freight elevator.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic overhead flat-lay photograph on a light natural oak apartment dining table displaying folded 32-ECT corrugated moving cartons beside clear BOPP packing tape rolls, a handheld tape dispenser, a blank paper moving worksheet grid without readable words, and a silver tape measure in crisp morning window light, zero text or logos or watermarks",
+    "alt": "Flat-lay moving boxes, packing tape rolls, and measuring tape arranged on an apartment dining table"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Case #3 Baseline Specs: What Goes Into a 1-Bedroom Cost Worksheet"
+    },
+    {
+      "type": "p",
+      "text": "Spreadsheet comparisons fail when writers mix a minimalist studio load into a 1-bedroom quote or omit depot return mileage. To keep every line item verifiable, Case #3 models a textbook US 1-bedroom apartment: 600 to 850 square feet, 420 cubic feet of volume, and 3,200 lbs of standard furniture (queen bed frame and mattress, three-seat sofa, dresser, dining set for four, TV console, desk, and 37 packed boxes including 2 wardrobes)."
+    },
+    {
+      "type": "p",
+      "text": "Full-service carriers quote 2 movers at $130–$175/hr for 4.0 to 6.0 active hours plus a mandatory 1.0-hour travel fee (5.0–7.0 billed hours on ground-floor access). DIY renters select a 15-ft box truck ($30–$40 daily base, $1.09–$1.49/mi local mileage, 10 mpg fuel burn at $3.55/gallon). Both distance tiers below account for round-trip depot pickup and return miles."
+    },
+    {
+      "type": "h2",
+      "text": "Master Line-Item Worksheet: 1BR Local Movers vs. 15-Ft Rental Truck"
+    },
+    {
+      "type": "p",
+      "text": "Every row in the ledger below isolates one budget line so you can swap your exact access condition or mileage without guessing where the money goes:"
+    },
+    {
+      "type": "table",
+      "caption": "Case #3 Itemized Ledger: 1-Bedroom Apartment (420 cu ft / 3,200 lbs) — 12-Mile Local vs. 35-Mile Metro",
+      "headers": [
+        "Worksheet Line Item",
+        "Pure DIY 15-Ft Truck (12 mi / 24 odo mi)",
+        "Hybrid DIY + 2-Hr Helpers (12 mi)",
+        "Full-Service 2 Movers (12 mi, Self-Packed)",
+        "Full-Service 2 Movers (35 mi Metro, Mover Kit)"
+      ],
+      "rows": [
+        [
+          "Crew Active Hours (Base 4.0–6.0 hrs)",
+          "$0 (self + 1 helper friend)",
+          "$170 – $290 (2-hr labor block)",
+          "$520 – $1,050 (4.0–6.0 hrs @ $130–$175)",
+          "$520 – $1,050 (4.0–6.0 hrs @ $130–$175)"
+        ],
+        [
+          "Mandatory 1.0-Hr Depot Travel Fee",
+          "$0 (picked up yourself)",
+          "$0 (helpers meet at origin)",
+          "$130 – $175 (1.0 hr flat travel)",
+          "$130 – $175 (1.0 hr flat travel)"
+        ],
+        [
+          "Truck Daily Base Rate",
+          "$30 – $40 (1-day local rental)",
+          "$30 – $40 (1-day local rental)",
+          "Included in crew hourly rate",
+          "Included in crew hourly rate"
+        ],
+        [
+          "Odometer Mileage ($1.09–$1.49/mi)",
+          "$26 – $36 (24 mi round-trip)",
+          "$26 – $36 (24 mi round-trip)",
+          "Replaced by flat transport fee",
+          "Replaced by metro transport fee"
+        ],
+        [
+          "Fuel / Mover Transport Fee",
+          "$9 (2.4 gal @ $3.55/gal, 10 mpg)",
+          "$9 (2.4 gal @ $3.55/gal, 10 mpg)",
+          "$75 – $145 (under 15 mi tier)",
+          "$140 – $260 (15–50 mi metro tier)"
+        ],
+        [
+          "Damage Waiver, Taxes & Env Fees",
+          "$20 – $45 (truck CDW + fees)",
+          "$20 – $45 (truck CDW + fees)",
+          "Released Value ($0.60/lb) = $0",
+          "Released Value ($0.60/lb) = $0"
+        ],
+        [
+          "35 Boxes, 2 Wardrobes, Tape, 12 Pads, Bag",
+          "$95 – $160 (Amazon DIY kit)",
+          "$95 – $160 (Amazon DIY kit)",
+          "$95 – $160 (DIY-sourced kit)",
+          "$290 – $520 (mover-supplied kit)"
+        ],
+        [
+          "Ground-Floor Total Cost",
+          "$180 – $290",
+          "$350 – $580",
+          "$820 – $1,530",
+          "$1,080 – $2,005"
+        ],
+        [
+          "Freight Elevator Add-On (+0.5–1 hr, +$45–$95)",
+          "$0 extra (add 45 min self time)",
+          "Check if 3rd hr (+$85–$145) needed",
+          "+$110 – $270 -> $930 – $1,800",
+          "+$110 – $270 -> $1,190 – $2,275"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "How a 35-Mile Metro Move Changes the DIY Math",
+      "text": "Expanding Case #3 from 12 miles (24 odometer miles) to a 35-mile extended metro trip (70 odometer miles) raises DIY mileage from $26–$36 to $76–$104 and pushes $3.55/gal fuel from $9 to $25—bringing Pure DIY up to $251–$379. Meanwhile, full-service movers shift their transport fee from $75–$145 to $140–$260 (+$65 to +$115), leaving DIY still $634 to $1,266 cheaper."
+    },
+    {
+      "type": "h2",
+      "text": "Breaking Down the Packing Materials Kit Line by Line"
+    },
+    {
+      "type": "p",
+      "text": "Packing supplies represent the single easiest line item to miscalculate—or overpay for at the last minute. A 1-bedroom apartment requires 12 small boxes (1.5 cu ft for books and canned goods), 15 medium boxes (3.0 cu ft for kitchenware and linens), 8 large boxes (4.5 cu ft for pillows and lamp shades), 2 wardrobe boxes with hanging bars, 5 rolls of packaging tape, 12 moving blankets, and 1 mattress bag."
+    },
+    {
+      "type": "p",
+      "text": "Sourcing this complete kit proactively runs $95–$160 on the DIY channel versus $290–$520 if you have the moving company supply cartons, tape, and wrap on move morning. Matching box strength and tape adhesive grade to the right rooms prevents bottom blowouts inside a bouncing 15-ft box truck."
+    },
+    {
+      "type": "table",
+      "caption": "1-Bedroom Box & Tape Specification Reference for Case #3",
+      "headers": [
+        "Supply Component",
+        "Physical Grade & Dimensions",
+        "Recommended Role in 1BR Worksheet"
+      ],
+      "rows": [
+        [
+          "Pratt 100% Recycled Studio Box Pack (18-Count)",
+          "32 ECT recycled corrugated | Assorted S/M/L",
+          "Ideal core bundle for light-to-medium closets; supplement with extra small book boxes to hit 35 cartons"
+        ],
+        [
+          "Scotch Heavy Duty Shipping & Moving Tape (6-Roll)",
+          "1.88 in x 54.6 yd | 3.0-mil hot-melt adhesive",
+          "High-shear single-strip hold engineered to lock up to 80-lb double-wall kitchen and book cartons"
+        ],
+        [
+          "Duck Max Strength Heavy-Duty Clear Tape (6-Pack)",
+          "1.88 in x 54.6 yd | 3.1-mil thick BOPP film",
+          "Tear-resistant film meeting commercial parcel strength specs for stacked tiers inside long or bumpy truck rides"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Insurance & Valuation Line Items: Truck Coverage vs. Cargo Coverage"
+    },
+    {
+      "type": "p",
+      "text": "On an itemized worksheet, insurance lines never represent apples-to-apples coverage. Rental truck counters sell optional collision damage waivers and liability top-ups ($15–$35/day) that strictly cover damage to the 15-ft box truck and other motorists; even with full counter protection, personal credit cards almost universally exclude commercial cargo trucks above 10,000 lbs GVWR, and counter policies exclude overhead roof strikes against low apartment awnings."
+    },
+    {
+      "type": "p",
+      "text": "Full-service movers include basic Released Value Protection at $0.60 per pound per article at zero added cost under federal and state rules—meaning a damaged 120-lb oak dresser yields only $72 unless you purchase optional Full Value Protection (FVP), which typically adds $85–$180 with a $250–$500 deductible on a 3,200-lb 1-bedroom inventory."
+    },
+    {
+      "type": "h2",
+      "text": "Five Steps to Audit Your Own 1-Bedroom Moving Spreadsheet"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify exact round-trip odometer mileage before locking the truck rate",
+          "text": "Map the rental yard to your old apartment, to your new apartment, and back to the return drop-off yard, multiplying total odometer miles by $1.09–$1.49/mi plus $0.355/mi for $3.55/gal fuel."
+        },
+        {
+          "name": "Add access modifiers to the mover quote upfront",
+          "text": "If either building has a reserved freight elevator (+0.5–1.0 hr + $45–$95) or a 2nd-floor walk-up (+0.5–1.0 hr + $55–$95), write those figures into the mover column so a lowball ground-floor estimate does not surprise you on billing day."
+        },
+        {
+          "name": "Decide who supplies the 35 boxes and 5 rolls of tape",
+          "text": "Always keep box buying separate from mover hourly labor by ordering 32-ECT cartons and 3.0-mil or 3.1-mil tape ahead of time ($95–$160 vs. $290–$520 mover kit)."
+        },
+        {
+          "name": "Price a hybrid 2-hour helper row alongside pure DIY",
+          "text": "Insert a middle column adding $170–$290 for 2 labor-only helpers if you have solid-wood bedroom furniture or stairs, keeping total spend under $580 on a 12-mile local move."
+        },
+        {
+          "name": "Factor in optional crew tipping on the full-service column",
+          "text": "Customary US mover tips run $20–$40 per mover on a half-day 1-bedroom job ($40–$80 total for 2 movers), whereas DIY friends usually expect $40–$80 in lunch and beverages."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Choosing Between DIY, Hybrid, and Full-Service From the Numbers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pick Pure DIY ($180–$290 local / $251–$379 metro) when both apartments have ground-floor or elevator access, two capable adults can lift a queen mattress and sofa, and saving $630+ matters most.",
+        "Pick Hybrid Helpers ($350–$580 local) when stairs, heavy dressers, or tight truck stacking threaten injury, while you pack and carry all 35 cartons yourself.",
+        "Pick Full-Service 2 Movers ($820–$1,800 local) when building management demands a $1M/$2M COI, elevator booking slots allow zero schedule slippage, or you want professional disassembly and cargo valuation."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want these exact Case #3 formulas customized to your square footage, stair flights, and local mileage? Open our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator to export your own line-item estimate."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the worksheet calculate 24 odometer miles for a 12-mile local move?",
+      "a": "Unlike full-service movers who charge a flat depot fee, DIY rental trucks charge per odometer mile from the moment you leave the rental counter until you return the truck—so driving 6 miles to pick up the truck, 12 miles to the new apartment, and 6 miles back to the return lot easily equals 24 billable miles."
+    },
+    {
+      "q": "Should I use 32-ECT or 48-ECT double-wall moving boxes for a 1-bedroom move?",
+      "a": "Standard 32-ECT (Edge Crush Test) corrugated boxes handle up to ~65 lbs safely for clothing, bedding, and general household goods when stacked 3 to 4 high inside a 15-ft truck. Reserve heavier 44-ECT or 48-ECT double-wall cartons for dense dish packs, heavy books, or fragile kitchenware."
+    },
+    {
+      "q": "Can one roll of tape seal all 35 boxes in a 1-bedroom worksheet?",
+      "a": "No. Applying proper H-taping (center seam plus both side edges on top and bottom flaps) consumes roughly 7 to 9 yards per box, meaning 35–37 cartons require 4 to 5 full 54.6-yard rolls—exactly why 6-roll packs of 3.0-mil hot-melt or 3.1-mil BOPP tape leave just enough margin for mattress bags and furniture pads."
+    },
+    {
+      "q": "What is the difference between a binding and non-binding moving estimate on a local worksheet?",
+      "a": "For interstate moves regulated by FMCSA, a binding estimate locks your total price for the listed inventory, whereas a non-binding estimate adjusts after actual weighing. Most local intrastate apartment moves are billed strictly by actual hours worked plus travel time and accessorials, making pre-packing and accurate stair disclosure critical."
+    },
+    {
+      "q": "Do full-service movers include moving blankets for free on local 1-bedroom moves?",
+      "a": "Yes, reputable full-service movers bring 85-lb quilted furniture pads on the truck for free during transit (though pads are removed upon unloading at your new apartment). On a DIY 15-ft truck, blankets cost extra to rent per dozen or must be purchased outright inside your packing budget."
+    }
+  ],
+  "amazonProductIds": [
+    "pratt-100-recycled-corrugated-studio-apartment-moving-box-pack-1",
+    "scotch-heavy-duty-shipping-and-moving-packaging-tape-188-x-546-y",
+    "duck-max-strength-heavy-duty-clear-packing-tape-188-x-546-yd-6-p"
+  ],
+  "related": [
+    "/movers-vs-diy-truck-rental-costs/",
+    "/movers-vs-diy-truck-rental-costs/1-bedroom-local-movers-vs-15-ft-rental-truck-cost-hidden-fees-and-time/",
+    "/movers-vs-diy-truck-rental-costs/2-bedroom-local-movers-vs-20-ft-rental-truck-cost/",
+    "/movers-vs-diy-truck-rental-costs/2-bedroom-local-movers-vs-20-ft-rental-truck-cost-itemized-cost-table/",
+    "/moving-blankets-and-mattress-bags/best-12-pack-moving-blankets-for-2-and-3-bedroom-moves/"
+  ]
+}

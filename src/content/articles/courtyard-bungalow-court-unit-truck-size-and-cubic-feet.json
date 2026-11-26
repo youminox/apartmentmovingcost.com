@@ -1,0 +1,219 @@
+{
+  "slug": "courtyard-bungalow-court-unit-truck-size-and-cubic-feet",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/courtyard-bungalow-court-unit-truck-size-and-cubic-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cubic footage volume courtyard bungalow court unit u17",
+  "title": "Courtyard Bungalow Apartment Truck Size, Weight & Cubic-Foot Calculator",
+  "seoTitle": "Courtyard Bungalow Apartment Truck Size, Weight & Cubic Feet",
+  "metaDescription": "Courtyard bungalow apartment volume averages 420–680 cu ft (3,200–5,400 lbs) for a 15–20 ft truck ($198–$394 DIY) or 2–3 movers ($820–$2,378). Size yours.",
+  "excerpt": "Estimating cargo space for a courtyard bungalow apartment requires factoring in vintage solid-wood furniture, built-in dining nooks, and outdoor patio pieces alongside interior square footage. Calculate exact cubic feet, shipment weight in pounds, crew headcount, and rental truck length before booking.",
+  "quickAnswer": "A standard 1-bedroom courtyard bungalow apartment (600–850 sq ft) averages 420 cu ft and 3,200 lbs—requiring 2 movers and a 12–15 ft box truck ($30–$40/day local base)—while a 2-bedroom courtyard unit (900–1,250 sq ft) expands to 680 cu ft and 5,400 lbs, stepping up to 3 movers and a 15–20 ft truck ($40–$55/day base). Heavy 1.22x Craftsman furnishings and porch gear boost a 1-bedroom to 512 cu ft (3,904 lbs) and a 2-bedroom to 830 cu ft (6,588 lbs), making a full 15-ft or 20-ft truck essential.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic three-quarter angle of a 15-foot white residential rental moving box truck parked along a residential tree-lined US curb outside a historic courtyard bungalow apartment entrance, rear roll-up door open showing neatly tiered corrugated cartons and wrapped wooden chairs on a 4-wheel hardwood furniture dolly at the ramp, bright late-morning sunlight, 35mm photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "15-foot box truck parked curbside in front of a courtyard bungalow apartment entrance with open ramp and loaded wooden furniture"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Courtyard Bungalow Cubic Footage Outgrows Similar-Sized High-Rises"
+    },
+    {
+      "type": "p",
+      "text": "On paper, a 750-square-foot 1-bedroom courtyard bungalow looks identical in size to a modern 750-square-foot podium apartment. In moving volume math, however, courtyard bungalows pack noticeably denser loads. Older cottage floor plans feature private front porches with bistro tables and planters, detached storage alcoves, deep freestanding wardrobes, and heavy solid-wood dining furniture rather than built-in apartment closets and slim barstools."
+    },
+    {
+      "type": "p",
+      "text": "Because DIY renters pack roughly 15% to 20% less tightly than commercial truck loaders—leaving empty gaps above dining chairs, potted plants, and odd-shaped porch benches—a 420-cubic-foot 1-bedroom bungalow routinely fills 500 to 525 cubic feet inside a rental cargo box. Choosing a truck length strictly by raw furniture cubic feet without a 20% stacking buffer is the number-one reason renters run out of floor space with three dressers still sitting in the courtyard."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 15%–20% DIY Stacking Void Rule for Bungalow Loads",
+      "text": "A standard 10-ft rental box truck lists roughly 402 cu ft of gross interior space—which shrinks to ~325–345 usable cu ft once boxes, beds, and patio chairs are stacked by non-professionals. That makes a 10-ft truck safe only for a minimalist 250 cu ft studio cottage, whereas virtually every 1-bedroom bungalow (420 cu ft) needs a 12–15 ft truck (~630–764 gross cu ft) and every 2-bedroom bungalow (680 cu ft) needs a 15–20 ft truck (~764–1,016 gross cu ft)."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Cubic Feet, Weight in Pounds, Crew Headcount & Truck Matrix"
+    },
+    {
+      "type": "p",
+      "text": "Use the benchmark table below to map your courtyard bungalow bedroom count and furnishing density—minimalist (0.85x), standard (1.00x), or heavy fully furnished with patio sets and bookshelves (1.22x)—directly to cubic volume, shipment weight, optimal crew headcount, and daily local truck rates ($0.99–$1.59/mile locally, $0.78–$1.42/mile one-way, 10 mpg at $3.55/gallon fuel)."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Courtyard Bungalow Volume, Weight, Crew Count & Rental Truck Sizing Guide",
+      "headers": [
+        "Bungalow Floor Plan & Load Multiplier",
+        "Adjusted Cubic Feet",
+        "Est. Weight (Lbs)",
+        "Recommended Truck Length",
+        "Truck Daily Base & Local Mile Rate",
+        "Optimal Mover Crew & Base Hours"
+      ],
+      "rows": [
+        [
+          "Studio Cottage — Standard (350–550 sq ft · 1.0x)",
+          "250 cu ft",
+          "2,000 lbs",
+          "10-ft Box Truck / Cargo Van",
+          "$20–$30/day + $0.99–$1.39/mi",
+          "2 Movers · 3.0–4.0 hrs (+1 hr travel)"
+        ],
+        [
+          "1-Bedroom Bungalow — Minimalist (0.85x)",
+          "357 cu ft",
+          "2,720 lbs",
+          "12-ft Cargo Van / 15-ft Truck",
+          "$30–$40/day + $1.09–$1.49/mi",
+          "2 Movers · 3.5–5.0 hrs (+1 hr travel)"
+        ],
+        [
+          "1-Bedroom Bungalow — Standard (600–850 sq ft · 1.0x)",
+          "420 cu ft",
+          "3,200 lbs",
+          "12–15 ft Moving Truck",
+          "$30–$40/day + $1.09–$1.49/mi",
+          "2 Movers · 4.0–6.0 hrs (+1 hr travel)"
+        ],
+        [
+          "1-Bedroom Bungalow — Heavy Craftsman (1.22x)",
+          "512 cu ft",
+          "3,904 lbs",
+          "Full 15-ft Box Truck",
+          "$35–$45/day + $1.09–$1.49/mi",
+          "2–3 Movers · 5.0–7.25 hrs (+1 hr)"
+        ],
+        [
+          "2-Bedroom Bungalow — Minimalist (0.85x)",
+          "578 cu ft",
+          "4,590 lbs",
+          "15-ft Box Truck",
+          "$40–$55/day + $1.19–$1.59/mi",
+          "3 Movers · 4.5–6.5 hrs (+1 hr travel)"
+        ],
+        [
+          "2-Bedroom Bungalow — Standard (900–1,250 sq ft · 1.0x)",
+          "680 cu ft",
+          "5,400 lbs",
+          "15–20 ft Moving Truck",
+          "$40–$55/day + $1.19–$1.59/mi",
+          "3 Movers · 5.0–7.5 hrs (+1 hr travel)"
+        ],
+        [
+          "2-Bedroom Bungalow — Heavy Furnished (1.22x)",
+          "830 cu ft",
+          "6,588 lbs",
+          "20-ft Moving Truck (or 26-ft)",
+          "$45–$60/day + $1.19–$1.69/mi",
+          "3–4 Movers · 6.0–8.5 hrs (+1 hr)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Rear-Courtyard Walkways Demand 3 Movers Instead of 2"
+    },
+    {
+      "type": "p",
+      "text": "Standard sizing assigns 2 movers ($130–$175/hr) to a 1-bedroom unit and 3 movers ($175–$235/hr) to a 2-bedroom unit. However, if your bungalow sits at the back of a deep courtyard—forcing a 100- to 160-foot walk across pavers to the street curb—a 2-mover team stalls inside the truck because both workers must leave the box together to carry every dresser and sofa, then walk 150 feet back empty-handed."
+    },
+    {
+      "type": "p",
+      "text": "Adding a third crew member on a heavy 1-bedroom (512 cu ft) or any rear 2-bedroom bungalow (680–830 cu ft) keeps one dedicated loader stacking inside the 15-ft or 20-ft truck bed non-stop while two carriers run a continuous courtyard shuttle. Even at a $45–$60/hr higher crew rate, total load time regularly drops by 1.75 to 2.5 hours, offsetting the hourly rate increase while protecting tired backs on long garden paths."
+    },
+    {
+      "type": "h2",
+      "text": "Dollies & Hand Trucks Engineered for Courtyard Pavers and Porch Steps"
+    },
+    {
+      "type": "p",
+      "text": "Tiny 2-inch hard plastic casters jam instantly in flagstone joints, wet grass edges, and cracked bungalow sidewalks. Equipping your crew or DIY move with wide polyurethane swivel casters and stair-glide appliance tracks turns a sluggish 150-foot courtyard walk into fast rolling trips:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Heavy Dressers, Console Credenzas & Box Stacks — Milwaukee 1,000-Lb Carpeted Hardwood 4-Wheel Furniture Movers Dolly 18\" x 30\" (2-Pack): Built with solid hardwood H-frames, padded carpeted ends that prevent finish mars, and 4-inch non-marking swivel polyurethane wheels that bridge brick pavers without scuffing hardwood floors indoors.",
+        "Oversized Sofas & Long Courtyard Straightaways — Snap-Loc 1,500-Lb Heavy-Duty Interlocking Plastic Push Cart & E-Track Dolly: Commercial 32\"x20\" polyethylene dolly with 4-inch polyurethane casters that locks end-to-end with a second unit to wheel 8-foot sectionals cleanly down straight garden paths.",
+        "Compact In-Unit Laundry & Vintage Refrigerators — 800-Lb Appliance Hand Truck with Ratchet Belt & Stair-Climber Belt Tracks: Upright 24-inch tall steel frame with an integrated ratcheting tension belt and rear rubber stair-glide tracks that ease stacked washers or refrigerators cleanly down three-step bungalow front porches."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Watch Street-Parking Clearance for 20-Ft Trucks on Historic Bungalow Blocks",
+      "text": "Older bungalow court neighborhoods frequently feature narrow two-lane streets lined with street trees and tight residential driveways. A 20-ft box truck measures roughly 27 feet bumper-to-bumper and needs 12 feet of overhead clearance—park a personal car across 30 feet of front curb the evening before move day so your truck isn't forced two blocks away."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Volume & Truck Verification Before Reserving"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inventory Room-by-Room Furniture Plus Porch Items",
+          "text": "Count every major piece—beds, sofas, dining tables, patio chairs, potted planters, and bicycles—to verify whether you sit at 0.85x minimalist, 1.0x standard, or 1.22x heavy density."
+        },
+        {
+          "name": "Convert Carton Count Into Cubic Feet",
+          "text": "Multiply your carton estimate (37 boxes for a 1BR, 55 for a 2BR) by roughly 3.0 cu ft average per mixed carton—boxes alone account for 110 to 165 cu ft before furniture enters the truck."
+        },
+        {
+          "name": "Add a 20% DIY Stacking Buffer to Select Truck Length",
+          "text": "Upgrade a 357–420 cu ft 1-bedroom straight to a 15-ft truck ($30–$40/day base), and step up a 680–830 cu ft 2-bedroom to a 20-ft truck ($40–$55/day base) to guarantee a single-trip load."
+        },
+        {
+          "name": "Inspect Curb Overhead Limbs & Courtyard Gate Width",
+          "text": "Confirm iron courtyard entry gates swing past 34 inches wide for sofas and check street trees along the parking lane so your 12-ft tall rental box doesn't scrape low branches."
+        },
+        {
+          "name": "Pair Your Truck With Two 4-Wheel Polyurethane Dollies",
+          "text": "Rent or pack at least two 1,000-lb carpeted hardwood dollies and a 800-lb ratchet appliance hand truck so heavy wooden pieces glide cleanly from living room rug to curb ramp."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to verify how your courtyard bungalow's cubic footage and truck tier impact total moving cost? Run your exact room count and mileage in our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 1-bedroom courtyard bungalow apartment fit inside a 10-ft box truck?",
+      "a": "Only if you have a very sparse 0.85x minimalist load (under 330 cu ft) and no bulky patio furniture or solid-wood dressers. Most 1-bedroom bungalows average 420 cu ft and 3,200 lbs, which exceeds a 10-ft truck's ~340 cu ft usable DIY capacity and requires a 12–15 ft truck ($30–$40/day local base) to avoid making two trips."
+    },
+    {
+      "q": "How does shipment weight in pounds affect long-distance courtyard bungalow quotes?",
+      "a": "Interstate carriers calculate long-distance moves by actual certified scale weight multiplied by distance tariffs—averaging $0.22–$0.36/lb at 160 miles, $0.42–$0.64/lb at 600 miles, and $0.68–$0.98/lb at 1,800 miles. Because a 2-bedroom bungalow averages 5,400 lbs (and 6,588 lbs at 1.22x heavy density), decluttering heavy particleboard bookshelves before move day yields immediate linehaul savings."
+    },
+    {
+      "q": "Why do movers still charge a 1-hour travel fee if I rent my own driveway or street curb?",
+      "a": "In local hourly moving contracts, the 1.0-hour travel fee reimburses the crew and truck for deadhead driving time from their commercial depot to your bungalow court and back to the depot after unloading (or California's Double Drive Time rule covering origin-to-destination drive minutes). It is completely separate from parking fees or long-carry surcharges."
+    },
+    {
+      "q": "What should I look for in an FMCSA Binding Estimate when moving a bungalow interstate?",
+      "a": "Make sure every outdoor patio set, garden bench, storage shed bicycle, and indoor furniture piece is logged during your video survey so the carrier's Binding or Binding Not-To-Exceed quote matches your true weight (3,200–6,588 lbs). Unlisted patio items added on move morning can trigger an addendum charge or revised estimate prior to loading."
+    },
+    {
+      "q": "Do I still need 85-lb quilted blankets and 5-mil mattress bags for a short 15-ft local truck haul?",
+      "a": "Yes. Even on a 12-mile local haul, wooden truck rub rails, corrugated corner edges, and metal E-track slots gouge bare wood dressers and dining tables on the very first turn. Use 12–18 full 85-lb-per-dozen quilted pads for a 1–2 bedroom bungalow, and slide every mattress into a 5-mil polyethylene bag before crossing damp outdoor courtyard grass or concrete."
+    }
+  ],
+  "amazonProductIds": [
+    "milwaukee-1-000-lb-carpeted-hardwood-4-wheel-furniture-movers-do",
+    "snap-loc-1-500-lb-heavy-duty-interlocking-plastic-push-cart-and-",
+    "800-lb-appliance-hand-truck-with-ratchet-belt-and-stair-climber-"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/courtyard-bungalow-court-unit-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/carriage-house-garage-apartment-moving-cost/",
+    "/moving-cost-by-apartment-size/carriage-house-garage-apartment-truck-size-and-cubic-feet/",
+    "/moving-blankets-and-mattress-bags/best-1-bedroom-furniture-protection-kit-on-amazon/"
+  ]
+}

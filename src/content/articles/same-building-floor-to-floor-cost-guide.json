@@ -1,0 +1,230 @@
+{
+  "slug": "same-building-floor-to-floor-cost-guide",
+  "pillar": "local-vs-long-distance-apartment-moves",
+  "path": "/local-vs-long-distance-apartment-moves/same-building-floor-to-floor-cost-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tariff estimate same building floor to floor d1",
+  "title": "Same-Building Floor-to-Floor Transfer (0 Miles) Cost: Studio, 1BR & 2BR Price Ranges",
+  "seoTitle": "Same-Building Floor-to-Floor Move Cost (0 Miles): 2026 Tariff Guide",
+  "metaDescription": "Compare same-building floor-to-floor transfer costs ($640–$2,378 movers vs. $65–$335 DIY) across Studio, 1BR & 2BR moves. Run our cost calculator.",
+  "excerpt": "Moving between floors inside the same apartment building cuts highway mileage to zero, yet professional movers still charge $640–$2,378 across Studio, 1BR, and 2BR units because of crew minimums, 1-hour travel fees, and elevator rules. Compare hourly vs. cubic-foot tariff quotes against DIY carting and baseline truck staging below.",
+  "quickAnswer": "A 0-mile same-building floor-to-floor transfer costs $640–$1,080 for a Studio, $820–$1,530 for a 1-bedroom, and $1,270–$2,378 for a 2-bedroom with DIY-packed boxes using licensed full-service movers (or $755–$2,963 if movers pack). Because no road transit occurs, pure DIY interior carting drops costs to $65–$235 for boxes and supplies ($235–$525 with 2-hour loading helpers), while detached-wing buildings that require staging in a 10–20 ft rental truck total $105–$335.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic interior view of a modern US mid-rise apartment building corridor with padded gray elevator protection blankets hung inside an open freight elevator cab while two movers push a stacked four-wheel platform dolly loaded with kraft moving boxes and wrapped furniture between floors, bright architectural lighting, zero text or logos or watermarks",
+    "alt": "Movers loading stacked boxes on a platform dolly into a padded freight elevator during a same-building apartment move"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Tariff Estimates Work on a 0-Mile Same-Building Floor-to-Floor Move"
+    },
+    {
+      "type": "p",
+      "text": "Renters upgrading from a 2nd-floor studio to a 6th-floor one-bedroom—or downsizing between apartments on the same courtyard—frequently expect a tiny moving bill because the truck never drives down a highway. In US residential tariff schedules, however, a 0-mile intra-building move is billed almost identically to a short in-town relocation."
+    },
+    {
+      "type": "p",
+      "text": "Licensed local carriers price same-building transfers strictly on an hourly labor tariff rather than federal interstate weight-per-pound tariffs ($0.22–$0.98/lb). Even though the moving truck stays parked at the curb or never opens its roll-up door, dispatchers assign a 2- to 4-person crew based on your unit's cubic volume (250 cu ft for a Studio, 420 cu ft for a 1BR, and 680 cu ft for a 2BR), add a mandatory 1.0-hour depot travel charge, and apply local truck/equipment fees ($75–$145) unless explicitly waived as an in-house labor-only rate."
+    },
+    {
+      "type": "h2",
+      "text": "Studio, 1-Bedroom & 2-Bedroom Cost Matrix: Movers vs. DIY"
+    },
+    {
+      "type": "p",
+      "text": "The benchmark table below breaks down Labor, Transportation/Truck, and Packing Materials across three apartment sizes assuming direct or ground-level staging with standard furniture density (1.0x multiplier) and a 1.0-hour depot travel window."
+    },
+    {
+      "type": "table",
+      "caption": "Same-Building Floor-to-Floor (0 Miles) Pricing Breakdown by Apartment Size",
+      "headers": [
+        "Apartment Size & Payload",
+        "Full-Service Crew & Billed Hours",
+        "Movers Total (DIY-Packed / Mover-Packed)",
+        "DIY Supplies Only / +2-Hr Helpers",
+        "DIY + Baseline Truck Staging"
+      ],
+      "rows": [
+        [
+          "Studio (350–550 sq ft | 250 cu ft | 2,000 lb)",
+          "2 movers | 3.0–4.0 active + 1.0 travel hr @ $125–$165/hr",
+          "$640 – $1,080 (DIY boxes) / $755 – $1,290 (mover kit)",
+          "$65 – $110 boxes / $235 – $400 w/ helpers",
+          "$105 – $185 (10-ft van/truck + minimal fuel)"
+        ],
+        [
+          "1-Bedroom (600–850 sq ft | 420 cu ft | 3,200 lb)",
+          "2 movers | 4.0–6.0 active + 1.0 travel hr @ $130–$175/hr",
+          "$820 – $1,530 (DIY boxes) / $1,015 – $1,890 (mover kit)",
+          "$95 – $160 boxes / $265 – $450 w/ helpers",
+          "$145 – $245 (12–15 ft truck + minimal fuel)"
+        ],
+        [
+          "2-Bedroom (900–1,250 sq ft | 680 cu ft | 5,400 lb)",
+          "3 movers | 5.0–7.5 active + 1.0 travel hr @ $175–$235/hr",
+          "$1,270 – $2,378 (DIY boxes) / $1,585 – $2,963 (mover kit)",
+          "$145 – $235 boxes / $315 – $525 w/ helpers",
+          "$205 – $335 (15–20 ft truck + minimal fuel)"
+        ],
+        [
+          "3-Bedroom (1,300–1,800 sq ft | 980 cu ft | 7,800 lb)",
+          "4 movers | 6.5–9.5 active + 1.0 travel hr @ $220–$295/hr",
+          "$1,930 – $3,573 (DIY boxes) / $2,405 – $4,423 (mover kit)",
+          "$205 – $330 boxes / $375 – $620 w/ helpers",
+          "$285 – $465 (20–26 ft truck + minimal fuel)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware Flat-Rate Cubic-Foot Broker Bids on Intra-Building Moves",
+      "text": "Some unlicensed brokers quote 0-mile transfers by multiplying estimated cubic feet (420–680 cu ft) by a flat rate, then tacking on surprise 'stair carry' or 'elevator wait' surcharges once furniture is in the hallway. Always insist on a transparent written hourly tariff capped by a Not-to-Exceed ceiling or itemized binding quote."
+    },
+    {
+      "type": "h2",
+      "text": "Hourly vs. Volume Tariffs and Accessorial Surcharges Inside One Building"
+    },
+    {
+      "type": "p",
+      "text": "Even when your old and new apartments share the same street address, vertical bottlenecks dictate how fast a crew cycles boxes and dressers. While you avoid highway fuel burn ($3.55/gal at 10 mpg) and inter-building traffic delays, inside-the-building obstacles still add real billable hours and flat accessorial fees."
+    },
+    {
+      "type": "table",
+      "caption": "Intra-Building Access Surcharges and Add-On Adjustments",
+      "headers": [
+        "Building Access or Load Condition",
+        "Extra Crew Time Added",
+        "Flat Accessorial Surcharge",
+        "Operational Impact on 0-Mile Moves"
+      ],
+      "rows": [
+        [
+          "Reserved Freight / Service Elevator",
+          "+0.5 – 1.0 hr",
+          "+$45 – $95",
+          "Covers elevator wall padding, lobby protection, and COI registration"
+        ],
+        [
+          "Shared Passenger Elevator (Unreserved)",
+          "+1.0 – 1.75 hrs",
+          "+$85 – $175",
+          "Small cab holds half a load; resident stops stretch cycles 30%–45%"
+        ],
+        [
+          "2nd-Floor Walk-Up (1 Flight)",
+          "+0.5 – 1.0 hr",
+          "+$55 – $95",
+          "Applies when moving between lower walk-up floors without elevator access"
+        ],
+        [
+          "3rd-Floor Walk-Up (2 Flights)",
+          "+1.0 – 1.75 hrs",
+          "+$110 – $190",
+          "Two flights up or down slows heavy solid-wood dressers and sectionals"
+        ],
+        [
+          "4th–5th Floor Walk-Up (3–4 Flights)",
+          "+1.75 – 3.0 hrs",
+          "+$185 – $340",
+          "Carriers often assign a 3rd or 4th helper to prevent carrier fatigue"
+        ],
+        [
+          "Long Corridor Carry (>75 ft) or King Bed",
+          "+0.5 – 1.0 hr",
+          "+$65 – $135 / +$60 – $130",
+          "Wing-to-wing walks past 75 ft or sectional/king disassembly bills extra"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When a 0-Mile Move Still Needs a Rental Truck vs. Just Boxes and Dollies"
+    },
+    {
+      "type": "p",
+      "text": "On paper, hiring a 10-ft to 20-ft rental truck ($20–$55 daily base plus $0.99–$1.59/mi for the short depot pickup loop) looks redundant if an interior hallway connects both units. In practice, three building realities still push DIY renters toward renting a truck as a temporary staging vault:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Same-Day Lease Turnover Gaps: Management often forces move-out by 10:00 AM while maintenance cleans and paints your new floor unit until 3:00 PM. Locking furniture inside a $30–$55 rental truck parked outside avoids a $150–$350 mover overnight/wait-time bill.",
+        "Disconnected Garden Towers: Many multi-building properties share one street address but lack indoor skybridges, meaning walking sofas down wet sidewalks or steep ramps is slower than loading a rolling truck across the parking lot.",
+        "Lobby Cart Restrictions: Luxury mid-rises sometimes prohibit residents from pushing heavy loads through carpeted front lobbies, routing all move-ins through an exterior loading dock that requires a raised-bed truck height."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Box Specifications Built for Elevator Stacking and Tight Corridors"
+    },
+    {
+      "type": "p",
+      "text": "Skipping highway travel does not protect fragile kitchenware from crushed corners inside cramped elevator cabs or multi-stack hand-truck loads. Matching box wall ratings to dense items keeps your DIY packing investment ($65–$235) intact:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pack heavy cookware and china in 48-ECT double-wall cartons",
+          "text": "Use Pratt Heavy-Duty Double-Wall Kitchen Dish Barrel Boxes 18\"x18\"x24\" (5-Pack) rated at 48 ECT double-wall strength so bottom-tier dish cartons do not buckle when stacked four-high on a platform dolly inside a freight elevator."
+        },
+        {
+          "name": "Standardize general goods in 32-ECT medium utility cartons",
+          "text": "Load pantry items, linens, and desk gear into Uboxes Medium Corrugated Moving Boxes 18\"x14\"x12\" (20-Bundle) graded at 32 ECT / 65 lb so every carton locks evenly onto a 4-wheel furniture dolly without overhang."
+        },
+        {
+          "name": "Stage books and rapid-access daily essentials in tape-free lids",
+          "text": "Pack books, routers, and small appliances inside Bankers Box SmoothMove Classic Medium Moving Boxes 18\"x15\"x14\" (10-Pack) featuring double-bottom construction, lift-off lids, and reinforced hand holes for quick corridor carries and immediate reopening."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Verify Elevator COI and Deposit Rules Before Moving Day",
+      "text": "Most managed apartment towers require a $1,000,000/$2,000,000 Certificate of Insurance (COI) naming the property owner as additionally insured—even for a transfer three floors up. DIY renters using their own dollies are usually exempt from commercial COI rules, but uncertified cash labor crews are routinely turned away at the concierge desk."
+    },
+    {
+      "type": "cta",
+      "text": "Want to price your exact floor numbers, elevator access, and furniture load? Enter your apartment size and access conditions into our Apartment Moving Cost Calculator or compare crews against DIY staging in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do movers still charge a 1-hour travel fee on a same-building floor-to-floor move?",
+      "a": "Even though your furniture moves 0 miles on public roads, the moving company must still dispatch its truck and 2- to 4-person crew from its local warehouse to your apartment complex and drive back afterward. Most local tariffs charge a 1.0-hour travel fee ($125–$295 depending on crew size) plus a $75–$145 truck/dispatch fee, though some companies waive the fuel component for intra-building jobs."
+    },
+    {
+      "q": "Are 0-mile intra-building moves billed by weight or by the hour?",
+      "a": "All legitimate US same-building floor-to-floor moves are billed by the hour plus applicable flat accessorials (stairs, elevators, long hallway carries), never by interstate FMCSA per-pound tariffs ($0.22–$0.98/lb). Your estimated weight (2,000 lb Studio to 7,800 lb 3BR) and cubic footage only help the estimator choose a 2-, 3-, or 4-person crew."
+    },
+    {
+      "q": "What is the cheapest way to move between floors in the same apartment building?",
+      "a": "If you have continuous indoor hallway and elevator access and overlapping keys for both apartments, buying a $65–$160 DIY box kit and borrowing or renting a 4-wheel dolly lets you move for under $200. If heavy dressers or walk-up stairs are involved, hiring 2 labor-only helpers for 2 hours ($170–$290) cuts costs by 60%–75% compared to full-service crews."
+    },
+    {
+      "q": "Do building stair fees still apply if my move stays inside the same walk-up building?",
+      "a": "Yes. Movers calculate stair effort by total flights traversed carrying heavy items—whether ascending or descending. Moving from a 1st-floor unit to a 3rd-floor walk-up adds 2 flights ($110–$190 flat surcharge plus 1.0–1.75 extra crew hours), while a 4th- or 5th-floor walk-up adds $185–$340 plus 1.75–3.0 hours."
+    },
+    {
+      "q": "Should I still buy mattress bags and 32-ECT vs. 48-ECT boxes if no truck is driven?",
+      "a": "Yes. Hallway scuffs, oily elevator door tracks, and tight stairwell turns tear unprotected fabric and crush weak grocery cartons. A 5-mil polyethylene mattress bag shields beds from lobby floor grime, while 32-ECT medium boxes and 48-ECT double-wall dish cartons prevent stacks from collapsing on hand trucks."
+    }
+  ],
+  "amazonProductIds": [
+    "bankers-box-smoothmove-classic-medium-moving-boxes-18x15x14-10-p",
+    "uboxes-medium-corrugated-moving-boxes-18x14x12-20-bundle",
+    "pratt-heavy-duty-double-wall-kitchen-dish-barrel-boxes-18x18x24-"
+  ],
+  "related": [
+    "/local-vs-long-distance-apartment-moves/",
+    "/local-vs-long-distance-apartment-moves/same-building-floor-to-floor-1-bedroom-budget/",
+    "/local-vs-long-distance-apartment-moves/same-building-floor-to-floor-2-bedroom-and-3-bedroom-cost/",
+    "/local-vs-long-distance-apartment-moves/same-building-floor-to-floor-transit-time-and-delivery-window/",
+    "/moving-boxes-and-wardrobe-kits/uboxes-tv-moving-box-vs-pratt-extra-large-tv-box/"
+  ]
+}

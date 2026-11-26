@@ -1,0 +1,239 @@
+{
+  "slug": "one-way-unlimited-miles-vs-in-town-per-mile-truck-rates-itemized-cost-table",
+  "pillar": "movers-vs-diy-truck-rental-costs",
+  "path": "/movers-vs-diy-truck-rental-costs/one-way-unlimited-miles-vs-in-town-per-mile-truck-rates-itemized-cost-table/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "labor transport material ledger one way unlimited miles vs in town per mile truck rates t17",
+  "title": "Labor, Truck & Material Ledger: One Way Unlimited Mileage Vs In Town Per Mile [Case #17]",
+  "seoTitle": "Case #17 Ledger: One-Way Unlimited vs. In-Town Per-Mile Rates",
+  "metaDescription": "Case #17 ledger breaking down one way unlimited mileage vs in town per mile truck costs ($160–$3,303) and movers ($820–$5,776). Run our moving cost tool.",
+  "excerpt": "See every line item separating an in-town per-mile truck, a one-way unlimited or mileage-allowance rental, and full-service movers on a standard 1-bedroom apartment move. This Case #17 spreadsheet ledger audits base rates, round-trip odometer penalties, fuel burn, optional waivers, and box kits.",
+  "quickAnswer": "In our Case #17 line-item ledger for a 1-bedroom apartment (420 cu ft, 3,200 lbs, 12–15 ft truck), an in-town per-mile truck dominates locally at $160–$245 (12 mi / 24 mi RT) and $226–$329 (35 mi / 70 mi RT) versus $820–$1,645 for two movers. On a 160-mile intrastate move, returning an in-town truck 320 miles balloons DIY cost to $618–$831, whereas a one-way rental or unlimited-mile package holds DIY spend to $353–$502—saving $726 to $1,500 against movers ($1,179–$2,002)—and widens to $926–$1,261 vs. $2,219–$3,558 at 600 miles.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "High-angle photorealistic interior view inside a bright American one-bedroom apartment living room showing 35 neatly taped brown kraft corrugated moving boxes stacked along a hardwood floor beside a lightweight folding aluminum hand truck and a heavy-duty tri-wheel stair-climbing dolly, warm natural window daylight, zero text, zero logos",
+    "alt": "Stacked kraft-taped moving boxes beside a folding aluminum hand truck and tri-wheel stair dolly inside a sunlit apartment"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Auditing Case #17: Why Headline Truck Rates Distort Real Out-of-Pocket Totals"
+    },
+    {
+      "type": "p",
+      "text": "Comparing 'one way unlimited mileage vs in town per mile' from sticker headlines alone almost always produces the wrong choice. Local counters promote $30–$40/day base rates on 12–15 ft trucks while burying $1.09–$1.49/mi fees in fine print—fees that apply to every mile driven back to the origin depot. Meanwhile, one-way unlimited or bundled-mileage contracts display higher upfront totals ($200–$950+) that already absorb the empty return leg."
+    },
+    {
+      "type": "p",
+      "text": "Case #17 builds an apples-to-apples financial ledger for a standard 600–850 sq ft 1-Bedroom Apartment (420 cu ft, 3,200 lbs, 35 boxes + 2 wardrobe cartons, 12 quilted blankets, 5 tape rolls, and 1 mattress bag) across three distance tiers: 35-Mile Extended Metro (70 mi round-trip), 160-Mile Intrastate Regional (2 DIY days), and 600-Mile Interstate (3 DIY days)."
+    },
+    {
+      "type": "h2",
+      "text": "Case #17 Spreadsheet Ledger: 1-Bedroom (12–15 Ft Truck) Across Three Distance Tiers"
+    },
+    {
+      "type": "table",
+      "caption": "Case #17 Line-Item Cost Ledger: In-Town Per-Mile vs. One-Way Mileage/Unlimited vs. Movers (1-BR, 3,200 Lbs)",
+      "headers": [
+        "Ledger Line Item",
+        "35-Mi Metro (70 Mi RT, 1 Day)",
+        "160-Mi Intrastate (2 Days)",
+        "600-Mi Interstate (3 Days)"
+      ],
+      "rows": [
+        [
+          "Mover Crew / Weight Tariff",
+          "Movers: $520–$1,050 (4–6 hrs @ $130–$175) | DIY: $0",
+          "Movers: $704–$1,152 (3,200 lb @ $0.22–$0.36) | DIY: $0",
+          "Movers: $1,344–$2,048 (3,200 lb @ $0.42–$0.64) | DIY: $0"
+        ],
+        [
+          "1.0-Hr Travel Fee (or CA DDT)",
+          "Movers: $130–$175 (higher under CA DDT) | DIY: $0",
+          "Included in carrier tariff | DIY: $0",
+          "Included in carrier tariff | DIY: $0"
+        ],
+        [
+          "Carrier Transport / Truck Base",
+          "Movers: $140–$260 | In-Town: $30–$40",
+          "Movers: $380–$690 | In-Town & 1-Way Base: $60–$80",
+          "Movers: $780–$1,350 | 1-Way Base: $90–$120"
+        ],
+        [
+          "Per-Mile Odometer Charge",
+          "In-Town (70 mi @ $1.09–$1.49): $76–$104",
+          "In-Town (320 mi RT): $349–$477 | 1-Way (160 mi): $141–$205",
+          "In-Town Trap (1,200 mi RT): $1,308–$1,788 | 1-Way: $528–$768"
+        ],
+        [
+          "Gasoline (10 MPG @ $3.55/gal)",
+          "In-Town (70 mi): ~$25 | Movers: $0",
+          "In-Town (320 mi): $114 | 1-Way (160 mi): $57",
+          "In-Town Trap (1,200 mi): $426 | 1-Way (600 mi): $213"
+        ],
+        [
+          "1-BR Materials & Box Kit",
+          "DIY Kit: $95–$160 | Mover-Packed: $290–$520",
+          "DIY Kit: $95–$160 | Mover-Packed: $290–$520",
+          "DIY Kit: $95–$160 | Mover-Packed: $290–$520"
+        ],
+        [
+          "Core All-In Total (Self-Packed)",
+          "In-Town DIY: $226–$329 | Movers: $885–$1,645",
+          "In-Town Trap: $618–$831 | 1-Way DIY: $353–$502 | Movers: $1,179–$2,002",
+          "In-Town Trap: $1,919–$2,494 | 1-Way DIY: $926–$1,261 | Movers: $2,219–$3,558"
+        ],
+        [
+          "Optional Waivers & 2-Hr Helpers",
+          "CDW/SafeMove: +$15–$40 | Hybrid Helpers: +$170–$290",
+          "2-Day Coverage: +$30–$80 | Helpers: +$170–$290",
+          "3-Day Coverage: +$45–$120 | Helpers: +$170–$290"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Exact Odometer Math Behind the 160-Mile Inflection Point",
+      "text": "Notice what happens on a 160-mile regional move: an in-town $30–$40/day truck looks harmless until 320 round-trip odometer miles multiply by $1.09–$1.49/mi ($349–$477) and double fuel burn from $57 to $114. Returning the truck to the origin depot inflates the DIY total from $353–$502 to $618–$831—and adds 5+ hours of unpaid return driving."
+    },
+    {
+      "type": "h2",
+      "text": "How Unlimited-Mile Flat Packages Compare Against Per-Mile Allowances"
+    },
+    {
+      "type": "p",
+      "text": "When shopping one-way rentals for the 160-mile or 600-mile columns above, you will encounter both itemized distance allowances (which track closely to the $0.88–$1.28/mi 1-BR one-way benchmark) and flat unlimited-mile packages. To audit whether a flat unlimited-mile quote is a bargain, divide the flat quote (after backing out $30–$40/day base days) by your map miles: if a 3-day unlimited-mile 16-ft truck at 600 miles quotes $650 total before fuel and tax, your effective mileage cost is roughly $0.90/mi—right at the bottom of the benchmark range."
+    },
+    {
+      "type": "p",
+      "text": "On the other hand, if seasonal outbound demand pushes that same 600-mile unlimited-mile quote to $1,250 before gas, you are paying nearly $1.90/mi effective—higher than our $0.88–$1.28/mi benchmark ($618–$888 base + mileage) and closing the gap with hybrid container services or budget LTL carriers. Checking exact mileage cost per mile eliminates emotional guesswork."
+    },
+    {
+      "type": "h2",
+      "text": "Line-Item Sensitivity: Walk-Up Stairs, Furniture Load, and Packing Grade"
+    },
+    {
+      "type": "p",
+      "text": "Every Case #17 mover column above assumes ground-floor access and standard furniture density (1.0x). Add a 3rd-floor walk-up (2 flights) on the 35-mile metro move, and full-service 1-bedroom movers add 1.0–1.75 crew hours ($130–$306) plus a $110–$190 flat stair surcharge—raising the metro mover bill to $1,125–$2,141. Switching to a heavy furniture load (1.22x multiplier for solid-wood dressers, sectionals, and full bookshelves) adds ~22% more labor time locally and pushes 3,200 lbs toward ~3,900 lbs on long-distance weight tariffs."
+    },
+    {
+      "type": "p",
+      "text": "Choosing the right DIY rolling and sealing hardware keeps walk-up time under control without inflating your material budget. On a 1-bedroom kit ($95–$160 DIY), pairing readable brown kraft flatback seam tape with a stair-climbing tri-wheel dolly eliminates collapsed box bottoms and halves stair trips."
+    },
+    {
+      "type": "table",
+      "caption": "Case #17 Rolling Equipment & Seam-Tape Spec Ledger for 1-Bedroom DIY Moves",
+      "headers": [
+        "Supply / Equipment Item",
+        "Dimensions & Load Rating",
+        "Included Count / Specs",
+        "Case #17 Ledger Advantage"
+      ],
+      "rows": [
+        [
+          "Uboxes Brown Kraft Paper Moving Box Seam Tape",
+          "2.0 in x 55 yd per roll | High-tack kraft flatback",
+          "6-Roll Bundle",
+          "Easy-tear paper backing lets you write room labels directly on carton seams across 35 boxes"
+        ],
+        [
+          "Magna Cart Personal Folding Aluminum Hand Truck",
+          "150 lb capacity | Aircraft aluminum frame",
+          "7 lb fold-flat | 10\" no-flat wheels",
+          "Tucks behind truck cab seats for fast flat-hallway and elevator box stacks without cargo space loss"
+        ],
+        [
+          "VEVOR Aluminum Stair-Climbing Hand Truck",
+          "460 lb flat / 220 lb stair | Alloy frame",
+          "6 rubber tri-star wheels",
+          "Walks stacked medium boxes and mini-fridges up 2nd–4th floor walk-up steps without heavy lifting strain"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Forget Counter Coverage ($15–$40/Day) When Comparing Multi-Day Rentals",
+      "text": "Multi-day one-way rentals (2 to 5 days) multiply daily protection waivers. Because personal auto insurance and nearly all credit cards exclude moving box trucks above 10,000 lbs GVWR, adding SafeMove/CDW at $15–$40/day adds $30–$80 on a 2-day intrastate trip and $75–$200 across a 5-day cross-country run—an essential line item in any honest DIY spreadsheet."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Spreadsheet Method to Audit Any Rental Truck Quote"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Convert Every Quote to Effective Cost Per Move Mile",
+          "text": "Take `(Base Rental + Mileage Fee + Return Fuel) ÷ One-Way Move Miles` so an in-town round-trip rate and a one-way unlimited package sit on the exact same unit metric."
+        },
+        {
+          "name": "Add True Fuel Cost Using 8–10 MPG and Local Pump Averages",
+          "text": "Never use your personal car's MPG. Divide total odometer miles by 10 MPG (8 MPG for loaded 20–26 ft trucks) and multiply by $3.55/gal or regional pump prices."
+        },
+        {
+          "name": "Include Exact Multi-Day Damage Waivers and Self-Packed Material Kits",
+          "text": "Add $15–$40 per rental day for truck liability/damage coverage plus $95–$160 (1-BR) or $145–$235 (2-BR) for boxes, tape, blankets, and mattress bags."
+        },
+        {
+          "name": "Compare Against Both Mover Self-Packed and Hybrid Helper Totals",
+          "text": "Benchmark your finalized DIY total against a 2-hour loading helper hybrid (+$170–$290) and a written full-service mover estimate including travel fee and stair surcharges."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Core Case #17 Ledger Takeaways"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Under 50 miles one-way, an in-town per-mile truck saves $650–$1,300 over full-service movers and avoids one-way minimums.",
+        "At 160 miles, returning an in-town rental costs ~$265–$330 more than a one-way contract before valuing 5+ hours of extra return driving.",
+        "Packing 35 boxes yourself ($95–$160) instead of paying movers to pack ($290–$520) yields an immediate $195–$360 savings regardless of truck contract."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact apartment bedroom count, route miles, and rental days into our Apartment Moving Cost Calculator or compare every line item in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does an in-town rental cost almost twice as much on a 160-mile move as a one-way rental?",
+      "a": "An in-town contract requires returning the truck to the exact pickup branch, doubling your 160-mile route to 320 odometer miles ($349–$477 in mileage fees at $1.09–$1.49/mi) and doubling fuel from $57 to $114. A one-way contract drops the truck near your destination for $353–$502 all-in including boxes."
+    },
+    {
+      "q": "How much do movers charge to pack a 1-bedroom apartment compared to buying boxes myself?",
+      "a": "Our 1-bedroom materials benchmark (12 small, 15 medium, 8 large, 2 wardrobe boxes, 5 tape rolls, 12 blankets, 1 mattress bag) runs $95–$160 DIY versus $290–$520 when supplied and packed by movers—not counting extra hourly crew packing time."
+    },
+    {
+      "q": "Does a 15-foot rental truck qualify for credit card rental car insurance?",
+      "a": "Almost never. Major credit card collision damage waivers explicitly exclude commercial box trucks, moving vans, and vehicles over 10,000 lbs Gross Vehicle Weight Rating (GVWR), so budget $15–$40/day for counter coverage unless your auto insurer provides a written rider."
+    },
+    {
+      "q": "How does a stair-climbing tri-wheel dolly differ from a standard 2-wheel folding cart?",
+      "a": "A 7-lb folding aluminum hand truck (150 lb limit) excels on flat hallways, freight elevators, and smooth sidewalks, whereas a 460-lb rated tri-wheel stair dolly uses rotating three-wheel clusters to pivot smoothly over walk-up step noses (up to 220 lbs on stairs) without banging box bottoms."
+    },
+    {
+      "q": "What extra charges can appear on a full-service mover ledger that do not appear on a DIY truck ledger?",
+      "a": "Full-service local mover bills frequently add a 1.0-hour depot travel fee ($130–$175 for 2 movers, or California Double Drive Time), walk-up stair surcharges ($55–$340 flat plus 0.5–3.0 extra crew hours), long-carry fees over 75 feet ($65–$135), and shared passenger elevator delays ($85–$175)."
+    }
+  ],
+  "amazonProductIds": [
+    "brown-kraft-paper-gummed-and-acrylic-moving-box-seam-tape-6-roll",
+    "magna-cart-personal-150-lb-lightweight-folding-aluminum-hand-tru",
+    "heavy-duty-460-lb-aluminum-stair-climbing-hand-truck-with-6-tri-"
+  ],
+  "related": [
+    "/movers-vs-diy-truck-rental-costs/",
+    "/movers-vs-diy-truck-rental-costs/one-way-unlimited-miles-vs-in-town-per-mile-truck-rates-hidden-fees-and-time/",
+    "/movers-vs-diy-truck-rental-costs/moving-truck-mpg-and-fuel-cost-calculator-8-to-12-mpg/",
+    "/movers-vs-diy-truck-rental-costs/moving-truck-mpg-and-fuel-cost-calculator-8-to-12-mpg-itemized-cost-table/",
+    "/moving-blankets-and-mattress-bags/best-1-bedroom-furniture-protection-kit-on-amazon/"
+  ]
+}

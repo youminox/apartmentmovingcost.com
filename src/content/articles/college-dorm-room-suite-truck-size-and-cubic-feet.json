@@ -1,0 +1,196 @@
+{
+  "slug": "college-dorm-room-suite-truck-size-and-cubic-feet",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/college-dorm-room-suite-truck-size-and-cubic-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "van capacity sizing college dorm room suite u20",
+  "title": "What Size Moving Truck Fits a College Dorm Room & Suite? (Cu Ft Guide)",
+  "seoTitle": "College Dorm Room & Suite Truck Size, Van Capacity & Cu Ft",
+  "metaDescription": "College dorm room & suite loads span 100–250 cu ft (800–2,000 lbs), fitting a 9-ft cargo van or 10-ft truck ($20–$30/day). Verify size in our calculator.",
+  "excerpt": "Match your college dorm room or multi-student campus suite inventory to exact cubic footage, payload pounds, cargo van vs. 10-ft or 15-ft box truck sizing, and campus parking clearance. Includes strap break-strength specs and helper counts.",
+  "quickAnswer": "A single furnished college dorm room averages 100–140 cu ft (800–1,100 lbs) and fits inside a 9-ft cargo van (~245 cu ft usable) or 10-ft box truck ($20–$30/day + $0.99–$1.39/mi local). An unfurnished or multi-student campus suite jumps to 250–380 cu ft (2,000–3,000 lbs), filling a 10-ft truck to capacity or requiring a 12–15 ft moving truck ($30–$40/day + $1.09–$1.49/mi) once shared futons, tables, and mini-fridges are loaded.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic overhead three-quarter view inside the open cargo bay of a clean 10-foot rental box truck parked near a leafy US college campus street, showing stacked clear dorm storage totes, a padded futon frame, and a compact refrigerator strapped cleanly against the wood rub rail with orange and black ratchet tie-downs, bright daylight, wide-angle shot, zero text or logos",
+    "alt": "Interior view of a 10-foot rental moving truck packed with dorm storage totes, a padded futon, and a strapped mini-fridge"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Dorm Rooms vs. Campus Suites Measure in Cubic Feet & Pounds"
+    },
+    {
+      "type": "p",
+      "text": "Families routinely misjudge dorm volume because a single `140 sq ft` dorm room feels tiny—until two students stack plastic drawer towers, a 4.5 cu ft mini-fridge, a gaming chair, microwave, Twin XL foam topper, winter bin, bicycle, and boxed textbooks beside the curb. Even an SUV with folded rear seats tops out around `70–95 cu ft`, forcing uncomfortable roof-rack strapping or abandoned furniture."
+    },
+    {
+      "type": "p",
+      "text": "Measuring load volume in cubic feet (`cu ft`) and payload weight in pounds (`lbs`) removes guesswork before reserve-by dates sell out every May and August. A standard single student averages `100–140 cu ft` (`800–1,100 lbs`), whereas a 2-to-4-student suite carrying shared lounge seating and kitchen boxes matches the full Studio apartment benchmark (`250 cu ft` / `2,000 lbs`, or `320–420 cu ft` if including private bed frames)."
+    },
+    {
+      "type": "h2",
+      "text": "Cargo Van vs. 10-ft vs. 15-ft Truck Sizing Matrix for Students"
+    },
+    {
+      "type": "p",
+      "text": "Compare true usable cube (accounting for ~15%–20% padding and odd-shape gap loss), payload weight, crew or student-helper counts, and rental truck daily/per-mile benchmarks below."
+    },
+    {
+      "type": "table",
+      "caption": "College Dorm Room & Suite Volume, Weight (lbs) & Rental Vehicle Sizing Guide",
+      "headers": [
+        "Dorm / Suite Inventory Tier",
+        "True Load (cu ft / lbs)",
+        "Best Vehicle & Usable Capacity",
+        "Recommended Helpers / Pro Crew",
+        "DIY Rental Base & Per-Mile Rate"
+      ],
+      "rows": [
+        [
+          "Minimalist Single Dorm (No Furniture)",
+          "~80–110 cu ft / 650–900 lbs",
+          "9-ft Cargo Van (~245 cu ft usable)",
+          "1–2 students/parents (no pro crew needed)",
+          "$20–$30/day + $0.99–$1.39/mi local"
+        ],
+        [
+          "Standard Double Dorm (Mini-Fridge + Chair + Bike)",
+          "~120–165 cu ft / 1,000–1,350 lbs",
+          "9-ft Cargo Van or 10-ft Box Truck (~320 cu ft)",
+          "2 helpers (or 2-mover 3-hr min)",
+          "$20–$30/day + $0.78–$1.15/mi one-way"
+        ],
+        [
+          "Campus Suite (Shared Futon, Table, 4 Residents)",
+          "250 cu ft / 2,000 lbs (Studio tier)",
+          "10-ft Box Truck (~402 cu ft gross / ~320 usable)",
+          "2 movers (4.0–5.0 hrs) or 3–4 students",
+          "$20–$30/day + $0.99–$1.39/mi local"
+        ],
+        [
+          "Unfurnished Apartment-Style Suite / 2+ Beds",
+          "310–420 cu ft / 2,500–3,200 lbs",
+          "12–15 ft Moving Truck (~580 cu ft usable)",
+          "2 movers (5.0–7.0 hrs) or 4 helpers",
+          "$30–$40/day + $1.09–$1.49/mi local"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Cargo Vans Clear Campus Parking Garages That Block Box Trucks"
+    },
+    {
+      "type": "p",
+      "text": "Vehicle exterior height matters almost as much as interior volume near urban university campuses. A `9-ft` rental cargo van sits roughly `7 ft 6 in` to `8 ft 4 in` tall, letting drivers pull into most `8 ft 6 in` campus visitor garages, covered dorm drop-off bays, and narrow frat-row alleys—while still holding `245` usable cu ft cleanly."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, a `10-ft` box truck stands `~10 ft` high and a `15-ft` ramp truck reaches `~11 ft`, banning both from multi-level parking structures and requiring street curb permits. Book the `10-ft` or `15-ft` truck only when your suite contains upright full mattresses, tall shelving, or shared living-room sofas that will not slide through a 49-inch cargo van roof opening."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Do Not Overlook 10-ft Box Truck Ramp Limitations",
+      "text": "Standard 10-ft rental box trucks do not include a pull-out walk ramp, meaning every 85-lb mini-fridge and 150-lb futon must be lifted straight up to a 32-inch deck height. If your suite inventory approaches 250–320 cu ft with heavy appliances, paying `$10` more for a `12–15 ft` truck (`$30–$40/day`) buys an integrated loading ramp that cuts student back strain in half."
+    },
+    {
+      "type": "h2",
+      "text": "Tie-Down Straps & Carry Harnesses for Dorm Mini-Fridges and Futons"
+    },
+    {
+      "type": "p",
+      "text": "Because dorm totes are slick plastic and cargo vans often hold partial loads with open floor gaps behind them, sudden highway stops send microwaves, monitors, and mini-fridges tumbling forward unless locked to truck rub rails or D-rings. Equip your student crew with proper carry ergonomics and strap break ratings:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Move heavy dorm mini-fridges, sleeper futons, and dresser trunks through tight fire-rated dorm doors without pinching fingers on jambs using the Shoulder Dolly LD1000 2-Person Hands-Free Harness Moving System (800-Lb Rated), combining two padded shoulder vests with a 12 ft x 5 in, 800-lb polypropylene strap.",
+        "Anchor dorm furniture walls cleanly inside local 10-ft to 15-ft box trucks with Rhino USA Retractable Ratchet Tie-Down Straps 1\" x 10 ft with Padded S-Hooks (4-Pack), built with self-retracting push-button ratchets and 1,209-lb break-strength webbing so slack straps never tangle around dorm gear.",
+        "Secure multi-student highway loads or cargo-van floor D-rings across 300+ mile interstate drives with the Heavy-Duty Ratchet Straps & Soft Loop Tie-Down Kit 15 ft (4-Pack + Storage Bag) (AUGO), pairing 1.5 in x 15 ft webbing rated at a 2,200-lb break strength with 4 soft loops for anchor rails lacking wide hook cutouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Crew Headcount & Fuel Math: Local vs. One-Way Interstate Trips"
+    },
+    {
+      "type": "p",
+      "text": "Two capable helpers (two students, or one parent and one student) load a `120 cu ft` dorm room into a cargo van in `60–90 minutes` if totes are pre-packed. For a full `250 cu ft` 4-student suite, assigning 2 carriers inside the room/elevator and 2 stackers at the van/truck keeps wait cycles balanced without paying for idle movers."
+    },
+    {
+      "type": "p",
+      "text": "When driving out of state (`160` to `600` miles), calculate one-way truck mileage (`$0.78–$1.15/mi` for 10-ft trucks, `$0.88–$1.28/mi` for 12–15 ft trucks) plus real pump fuel at roughly `10 mpg` (`$3.55/gal` = `$0.355/mi`) for box trucks or `14–16 mpg` (`~$0.24/mi`) for cargo vans."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Dorm Van & Box Truck Loading Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Defrost and Drain Dorm Mini-Fridges 24 Hours Before Pickup",
+          "text": "Unplug compact refrigerators one full day ahead and tape a dry towel inside the bottom shelf so freezer melt never pools across cardboard boxes."
+        },
+        {
+          "name": "Confirm Garage Height Limits Before Choosing a Van vs. 10-ft Box",
+          "text": "Measure or call Campus Parking for dorm bay height; pick a 9-ft cargo van whenever covered drop-off clearances sit under 9 feet."
+        },
+        {
+          "name": "Stack Heavy Snap-Lock Totes Flat Against the Front Bulkhead",
+          "text": "Place book cartons, mini-fridges upright, and dense plastic bins right behind the driver divider over the front axle."
+        },
+        {
+          "name": "Strap Vertical Layers Before Loading Loose Bags or Bikes",
+          "text": "Run `1,209-lb` or `2,200-lb` ratchet straps tightly across the main box wall, then wedge padded desk chairs, Twin XL toppers, and bikes last at the rear."
+        },
+        {
+          "name": "Snap Dash & Fuel Gauge Photos Before Pulling Off the Lot",
+          "text": "Verify odometer miles and starting fuel bar with the rental counter so return refueling matches exact starting levels."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your dorm cargo van vs. 10-ft or 15-ft truck cost and mileage in the Movers vs. DIY Rental Truck Comparator, or total full moving expenses in the Apartment Moving Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will all my dorm room belongings fit inside a 9-ft rental cargo van?",
+      "a": "Yes for almost every single or double dorm student—a 9-ft cargo van holds roughly `245` usable cu ft (`~3,500` lbs payload), comfortably fitting `100–140` cu ft of totes, bedding, mini-fridge, desk chair, and TV without a walk-up truck ramp."
+    },
+    {
+      "q": "When does a college suite need a 15-ft moving truck instead of a 10-ft truck?",
+      "a": "Step up to a `12–15 ft` truck (`$30–$40/day`) whenever 3 to 4 suitemates share bulky unfurnished living-room pieces (full sofa, dining table, multiple beds) exceeding `260–300 cu ft`, or when you need a walk-up ramp for heavy appliances."
+    },
+    {
+      "q": "How much does a full college suite weigh in pounds for a rental truck?",
+      "a": "A single student dorm averages `800–1,100 lbs`, while a full 4-student campus suite reaches roughly `2,000 lbs` (Studio benchmark)—or `2,800–3,200 lbs` if carrying personal solid-wood beds and shared kitchen furniture."
+    },
+    {
+      "q": "Can I transport a dorm mini-fridge lying on its side inside a cargo van?",
+      "a": "Avoid laying refrigerators flat whenever possible, as compressor oil can migrate into cooling lines; if unavoidable, keep the unit upright for at least 24 hours after unloading before plugging it back in."
+    },
+    {
+      "q": "Do rental truck daily rates include mileage for out-of-state dorm moves?",
+      "a": "Local rentals charge `$20–$40/day` base *plus* `$0.99–$1.49/mi` and gas (`$3.55/gal` at `10 mpg`), while one-way interstate rentals bundle an exact mileage allowance or charge `$0.78–$1.28/mi` plus fuel depending on route demand."
+    }
+  ],
+  "amazonProductIds": [
+    "shoulder-dolly-ld1000-2-person-hands-free-harness-moving-system-",
+    "rhino-usa-retractable-ratchet-tie-down-straps-1-x-10-ft-with-pad",
+    "heavy-duty-ratchet-straps-and-soft-loop-tie-down-kit-15-ft-4-pac"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/college-dorm-room-suite-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/off-campus-student-quad-unit-moving-cost/",
+    "/moving-cost-by-apartment-size/off-campus-student-quad-unit-truck-size-and-cubic-feet/",
+    "/moving-dollies-straps-and-sliders/cosco-shifter-vs-stanley-ft585-2-in-1-folding-truck/"
+  ]
+}

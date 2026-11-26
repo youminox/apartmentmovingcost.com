@@ -1,0 +1,10 @@
+# ApartmentMovingCost.com — US Apartment Relocation & Moving Cost Reference
+
+- Site: https://apartmentmovingcost.com
+- Publisher & Legal Owner: CARLOS LINGAN BORJA (Lima, Peru · info@charlielingan.com)
+- Primary Tools:
+  - https://apartmentmovingcost.com/apartment-moving-cost-calculator/
+  - https://apartmentmovingcost.com/movers-vs-diy-truck-rental-calculator/
+- Scope:
+  - 1,000 US Apartment Moving Cost Guides (150 US metro city benchmarks, Studio/1BR/2BR/3BR costs, walk-up stairs vs freight elevator surcharges, local vs long-distance mileage rates, Full-Service Movers vs DIY Rental Truck labor/transportation/materials breakdowns, furniture & appliance handling, COI and FMCSA quote audits)
+  - 200 Transactional Moving Supply Buying Guides (corrugated moving boxes, wardrobe boxes, heavy-duty packing tape, bubble wrap, quilted moving blankets, mattress bags, lifting straps, and folding hand trucks on Amazon US with affiliate ID apartmentmovingcost-20)

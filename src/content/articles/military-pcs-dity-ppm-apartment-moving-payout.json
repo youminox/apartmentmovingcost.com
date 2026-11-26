@@ -1,0 +1,226 @@
+{
+  "slug": "military-pcs-dity-ppm-apartment-moving-payout",
+  "pillar": "apartment-moving-cost-guides",
+  "path": "/apartment-moving-cost-guides/military-pcs-dity-ppm-apartment-moving-payout/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "military pcs dity ppm weight",
+  "title": "Military PCS & DITY (PPM) Apartment Move Cost and Weight Ticket Guide",
+  "seoTitle": "Military PCS DITY (PPM) Weight Tickets & Apartment Payout Guide",
+  "metaDescription": "Military PCS DITY (PPM) weight tickets determine your tax-free allowance vs. $1,100–$4,800 move costs. Compare DIY truck profits in our calculator.",
+  "excerpt": "Moving an apartment on military PCS orders via a Personally Procured Move (PPM, formerly DITY) lets service members earn up to 100% of the Government Constructed Cost based on certified weight tickets. Learn exact apartment weight ranges, CAT Scale rules, deductible operating expenses, and tax traps.",
+  "quickAnswer": "A military PCS DITY (PPM) payout depends on your certified household goods net weight—typically 2,000 lbs for a studio, 3,200 lbs for a 1-bedroom, and 5,400 lbs for a 2-bedroom—multiplied by the DoD Government Constructed Cost (GCC) for your exact PCS route. While 600-to-1,800-mile carrier benchmarks run $2,124–$5,616 for a 1-bedroom (3,200 lbs) and $3,048–$7,772 for a 2-bedroom (5,400 lbs), executing a DIY rental truck PPM often costs $1,100–$3,400 out of pocket, leaving $800–$2,800+ in pre-tax incentive profit when weight tickets and operating receipts are properly documented.",
+  "readingMinutes": 10,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic morning view outside a brick garden-style apartment near a US military base as a service member in civilian clothes loads sturdy labeled brown corrugated moving boxes onto a parked 15-ft rental box truck ramp, crisp golden morning sunlight, realistic 35mm DSLR camera shot, zero logos or readable text.",
+    "alt": "Person loading tightly taped brown moving boxes onto a 15-ft rental truck ramp outside an apartment"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Military PCS DITY (PPM) Weight Tickets Determine Your Payout"
+    },
+    {
+      "type": "p",
+      "text": "The Department of Defense formally renamed DITY (Do-It-Yourself) moves to Personally Procured Moves (PPM), yet the financial engine remains identical: the military reimburses you up to 100% of what it would have cost the government to hire a commercial Household Goods (HHG) carrier—known as the Government Constructed Cost (GCC)—up to your pay-grade weight allowance."
+    },
+    {
+      "type": "p",
+      "text": "For apartment renters, rank weight allowances (starting at 5,000 lbs without dependents and 8,000 lbs with dependents for E-1 through E-4, rising to 7,000–13,000+ lbs for NCOs and junior officers) comfortably cover typical apartment loads: roughly 2,000 lbs for a studio, 3,200 lbs for a 1-bedroom, 5,400 lbs for a 2-bedroom, and 7,800 lbs for a 3-bedroom. Because you are paid strictly on certified net pounds moved—not truck size or box count—every legitimate pound documented on your empty and full scale tickets directly drives your GCC payout."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Never Move a Single Box Before TMO / MilMove Counseling Approval",
+      "text": "Under Joint Travel Regulations (JTR), you must establish your PPM in DPS / MilMove and obtain your Transportation Office (TMO/PPO) authorization on DD Form 2278 BEFORE renting a truck or moving household goods. Unapproved early moves can be rejected completely, leaving you paying 100% out of pocket."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Apartment PCS Costs: DIY PPM Expenses vs. Commercial Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "Actual DoD GCC tariffs fluctuate weekly by zip code, season (May 15–September 30 peak vs. off-peak), and contract carrier rates, so check your exact quote inside MilMove. To budget your out-of-pocket cash float and expected margin, compare standard US commercial mover costs against one-way DIY rental truck expenses across 600-mile and 1,800-mile PCS corridors."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Military Apartment PCS Cost & DIY Expense Benchmarks (600-Mile vs. 1,800-Mile Moves)",
+      "headers": [
+        "Apartment Size & Typical Certified Weight",
+        "Commercial Carrier Benchmark (600 mi / 1,800 mi)",
+        "DIY Rental Truck + Fuel (600 mi / 1,800 mi @ $3.55/gal)",
+        "Deductible Packing Materials (DIY Kit)",
+        "Optional Hired 2-Hr Loading + Unloading Helpers",
+        "Typical Total DIY Out-of-Pocket Expense"
+      ],
+      "rows": [
+        [
+          "Studio (250 cu ft / ~2,000 lbs)",
+          "$1,620–$2,630 / $2,810–$4,440",
+          "$680–$940 / $1,920–$2,690 (10–12 ft truck)",
+          "$65–$110",
+          "$170–$290 (origin only) or $340–$580 (both)",
+          "$915–$1,630 (600 mi) / $2,325–$3,380 (1,800 mi)"
+        ],
+        [
+          "1-Bedroom (420 cu ft / ~3,200 lbs)",
+          "$2,124–$3,398 / $3,626–$5,616",
+          "$760–$1,090 / $2,190–$3,050 (15-ft truck)",
+          "$95–$160",
+          "$170–$290 (origin) or $340–$580 (both)",
+          "$1,025–$1,830 (600 mi) / $2,625–$3,790 (1,800 mi)"
+        ],
+        [
+          "2-Bedroom (680 cu ft / ~5,400 lbs)",
+          "$3,048–$4,806 / $5,122–$7,772",
+          "$890–$1,280 / $2,550–$3,580 (20-ft truck)",
+          "$145–$235",
+          "$170–$290 (origin) or $340–$580 (both)",
+          "$1,205–$2,095 (600 mi) / $3,035–$4,395 (1,800 mi)"
+        ],
+        [
+          "3-Bedroom (980 cu ft / ~7,800 lbs)",
+          "$4,056–$6,342 / $6,754–$10,124",
+          "$1,050–$1,520 / $2,990–$4,150 (26-ft truck)",
+          "$205–$330",
+          "$220–$360 (origin) or $440–$720 (both)",
+          "$1,475–$2,570 (600 mi) / $3,635–$5,200 (1,800 mi)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Strict Certified Weight Ticket Rules (And Disqualification Traps)"
+    },
+    {
+      "type": "p",
+      "text": "Finance and TMO auditors reject more apartment PPM packets for botched scale tickets than for any other mistake. Every vehicle or rental truck carrying HHG—including a personal SUV or U-Haul trailer—requires two certified scale tickets (typically $12–$15 per weigh at a CAT Scale or certified state truck stop): an Empty (Tare) weight ticket and a Full (Gross) weight ticket."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Match Fuel Levels & Empty Cab Rules: Weigh the rental truck empty with a FULL tank of fuel, zero passengers, zero pets, and zero cargo inside. Weigh it full with the EXACT same full fuel tank and empty cab—if the driver stayed inside for one ticket and stepped off for the other, auditors deduct driver weight or void the ticket.",
+        "Required Ticket Data: Every printed weight ticket must show the scale name and location, date, driver/member name or truck license/VIN, gross/tare weight, and weighmaster signature or certified CAT Scale stamp. Never hand-write corrections on a scale ticket.",
+        "Include Rental Agreement & POV Registration: Attach the signed rental contract showing the truck's unit number matching your weight tickets, or registration if claiming a personally owned vehicle (POV) load.",
+        "Exclude Non-Allowable Weight: Do not load firewood, propane tanks, watercraft trailers, or building materials onto the scale; only bona fide personal Household Goods qualify for military pcs dity ppm weight reimbursement."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tax Rules: Why Packing Receipts Put Cash Back in Your Pocket"
+    },
+    {
+      "type": "p",
+      "text": "Unlike civilian corporate stipends, active-duty military PPM payments are NOT taxed on legitimate operating expenses. The IRS treats only your net PPM profit (Gross PPM Incentive minus documented authorized moving expenses) as taxable income—with DFAS typically withholding 22% federal tax upfront on that profit portion."
+    },
+    {
+      "type": "p",
+      "text": "Keep every itemized receipt for truck/trailer rental, fuel, highway tolls, 32-ECT boxes, packing tape, 85-lb moving blankets, 5-mil mattress bags, and commercial loading helpers ($170–$290 for 2 hours). Every $100 of valid receipts lowers your taxable incentive profit by $100, saving $22+ in withheld taxes while protecting your furniture from damage during multi-state highway transit. (Note: You cannot deduct unreceipted cash paid to friends or your own labor hours.)"
+    },
+    {
+      "type": "table",
+      "caption": "Deductible PPM Tape & Packing Specs for Apartment & Barracks Packing",
+      "headers": [
+        "Product & Brand",
+        "Roll Dimensions & Pack Size",
+        "Film / Adhesive Spec",
+        "PCS PPM Packing & Tax Receipt Value"
+      ],
+      "rows": [
+        [
+          "Scotch Heavy Duty Shipping & Moving Packaging Tape (6-Roll Pack)",
+          "1.88 in x 54.6 yd (327 yd)",
+          "3.0 Mil Solvent-Free Hot-Melt",
+          "Secures heavy 80-lb book, gear, and kitchen cartons; itemized receipt counts as deductible PPM expense"
+        ],
+        [
+          "Duck Max Strength Heavy-Duty Clear Packing Tape (6-Pack)",
+          "1.88 in x 54.6 yd (6 Rolls)",
+          "3.1 Mil Commercial BOPP",
+          "Prevents seam blowouts over 1,000+ mile interstate vibration on rental truck decks"
+        ],
+        [
+          "Duck EZ Start Frustration-Free Quiet Packaging Tape (6-Roll Pack)",
+          "1.88 in x 55 yd (6 Rolls)",
+          "2.6 Mil Quiet-Release Adhesive",
+          "Ideal for quiet late-night packing in shared apartment buildings and military barracks"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Do a Partial PPM (Car + Small Trailer) When You Own Heavy Gear",
+      "text": "If you prefer letting government movers pack and haul your apartment furniture, you can still file a Partial PPM for 500–1,200 lbs of uniforms, tools, kitchenware, and boxes carried in your SUV or compact cargo trailer—getting paid per pound on items you'd drive with anyway."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Maximize and Settle Your Apartment PPM Claim Fast"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log into MilMove / DPS and request TMO counseling immediately upon orders",
+          "text": "Select either Full PPM or Partial PPM alongside a government HHG move, verify your exact rank weight cap, and request an operating advance (up to 60% of estimated incentive) if you need cash for the rental truck deposit."
+        },
+        {
+          "name": "Compare military discount truck rates (10%–20% off one-way)",
+          "text": "Major national truck rental chains offer active-duty military discounts on one-way 15-ft to 26-ft trucks and unlimited-mileage packages—check two quotes before locking your reservation."
+        },
+        {
+          "name": "Pack smart with 32-ECT / 48-ECT boxes and photograph loaded cargo",
+          "text": "Keep every itemized packing supply receipt in a dedicated folder and take two clear photos of the open loaded truck bed showing household goods inside before closing the roll-up door."
+        },
+        {
+          "name": "Capture clean CAT Scale empty & full weight tickets",
+          "text": "Confirm matching full fuel tanks, zero passengers on the scale pad, and crisp legible printouts showing unit ID and date."
+        },
+        {
+          "name": "Submit DD Form 1351-2, DD 2278, weight tickets, and receipts within 45 days",
+          "text": "Turn in your complete PPM voucher packet to your gaining installation's Finance / TMO office promptly—delayed settlements risk automatic collection of any advance payment."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimating your apartment's weight and truck budget before submitting MilMove paperwork? Check realistic weight, box counts, and one-way DIY truck costs in our Apartment Moving Cost Calculator or our Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I hire professional apartment movers or 2-hour loading helpers during a PPM and still claim the reimbursement?",
+      "a": "Yes! Under a Personally Procured Move, you are free to hire commercial local labor—such as 2-hour loading helpers ($170–$290) at origin or full local movers—and deduct their itemized invoice as an authorized operating expense against your taxable PPM payout. Just ensure the company gives you a formal paid receipt showing services rendered and dates."
+    },
+    {
+      "q": "Can I combine two separate trips or two vehicles on one PCS PPM weight claim?",
+      "a": "Yes, as long as each trip and each vehicle (for example, your 15-ft rental truck plus your spouse's SUV) has its own matching pair of empty and full certified weight tickets and you do not exceed your authorized rank weight allowance across the combined total."
+    },
+    {
+      "q": "What if my apartment doesn't have an elevator or has narrow walk-up stairs?",
+      "a": "Walk-up stairs (adding $55–$340 in local helper surcharges) and building COI or freight elevator fees ($45–$95) do not increase your military GCC payout, which is strictly calculated on mileage and certified weight. However, itemized commercial labor charges for carrying furniture down 3rd-floor or 4th-floor stairs qualify as deductible PPM expenses that lower your taxable profit."
+    },
+    {
+      "q": "Do I still get paid if my actual certified weight is below my rank allowance?",
+      "a": "Yes—you are paid based on your actual certified net weight moved, up to your maximum rank limit. For example, if your rank allows 8,000 lbs and your 1-bedroom apartment weighs 3,200 lbs on certified tickets, your GCC payout is calculated on 3,200 lbs."
+    },
+    {
+      "q": "Does DFAS reimburse tolls, tie-down straps, and mattress bags?",
+      "a": "Authorized operating expenses directly tied to packing and transporting household goods—including rental trucks, fuel, tolls, boxes, packing tape, 85-lb quilted pads, ratchet straps, and 5-mil mattress bags—reduce your taxable PPM incentive dollar-for-dollar on your final tax statement, though they do not increase your capped gross GCC payout."
+    }
+  ],
+  "amazonProductIds": [
+    "scotch-heavy-duty-shipping-and-moving-packaging-tape-188-x-546-y",
+    "duck-max-strength-heavy-duty-clear-packing-tape-188-x-546-yd-6-p",
+    "duck-ez-start-frustration-free-quiet-packaging-tape-6-roll-pack"
+  ],
+  "related": [
+    "/apartment-moving-cost-guides/",
+    "/apartment-moving-cost-guides/senior-and-assisted-living-apartment-downsizing-cost/",
+    "/apartment-moving-cost-guides/first-apartment-move-in-budget-from-parents-house/",
+    "/apartment-moving-cost-guides/moving-with-dogs-and-cats-apartment-cost-addons/",
+    "/moving-boxes-and-wardrobe-kits/best-all-in-one-kitchen-and-closet-specialty-box-add-on/"
+  ]
+}

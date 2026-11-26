@@ -1,0 +1,220 @@
+{
+  "slug": "3rd-floor-walk-up-2-flights-moving-cost",
+  "pillar": "walk-up-stairs-and-elevator-moving-costs",
+  "path": "/walk-up-stairs-and-elevator-moving-costs/3rd-floor-walk-up-2-flights-moving-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "stairway tariff 3rd floor walk up 2 flights a2",
+  "title": "How Much Do Movers Charge for 3rd-Floor Walk-Up (2 Flights of Stairs)?",
+  "seoTitle": "3rd-Floor Walk-Up (2 Flights) Moving Cost: Stairway Tariffs & Time",
+  "metaDescription": "3rd-floor walk-up (2 flights) stairway tariffs add $110–$190 flat or 1.0–1.75 extra crew hours ($130–$411). Estimate your total in our moving cost calculator.",
+  "excerpt": "Moving out of a 3rd-floor walk-up (2 flights of stairs) triggers a noticeable cost jump as crew carrying time rises by 20% to 30% across two switchback stair landings. See exact per-flight tariff fees ($110–$190) plus hourly labor totals across studio through 3-bedroom apartments.",
+  "quickAnswer": "US moving companies charge a flat stairway surcharge of $110–$190 ($55–$95 per flight for 2 flights) plus 1.0 to 1.75 extra crew hours ($125–$516 depending on a 2- to 4-mover crew) for a 3rd-floor walk-up—adding $235 to $706 compared to a ground-floor apartment. Expect local under-15-mile totals of $875–$1,559 for a studio, $1,060–$2,026 for a 1-bedroom, and $1,555–$2,979 for a 2-bedroom when DIY-packed.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic vertical-leaning wide architectural shot inside a classic three-story US brick apartment stairwell showing two movers carefully angling a blanket-wrapped wooden chest around the second switchback landing down two flights of worn oak stairs, warm window daylight streaming onto the intermediate landing, zero text or logos",
+    "alt": "Two movers carrying a padded wooden dresser down two flights of stairs around a switchback landing in a 3rd-floor walk-up"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Two Flights of Stairs Cost More Than Twice a 2nd-Floor Walk-Up"
+    },
+    {
+      "type": "p",
+      "text": "A 3rd-floor walk-up (2 flights of stairs, spanning roughly 24 to 32 steps across two intermediate switchback landings) marks the operational inflection point in residential apartment moving. Whereas crews can power through a single 12-to-16-step flight in 30 to 60 extra minutes, descending two full flights adds 20% to 30% to total carrying time—translating into 1.0 to 1.75 extra billable crew hours on local moves."
+    },
+    {
+      "type": "p",
+      "text": "The jump stems from switchback geometry and cumulative leg fatigue. Every sofa, dresser, and 4-box carry must navigate two tight 180-degree turns where drywall and handrail clearance tighten, while movers climb 24 to 32 empty stairs back up after every drop. Under standard US stairway tariffs, flat per-flight surcharges double from $55–$95 (often quoted as $50–$90 per flight) to $110–$190 for 2 flights—and when combined with extra hourly labor, a 3rd-floor walk-up adds $240 to $706 above ground-floor pricing."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 3rd-Floor Walk-Ups Trigger Per-Flight + Hourly Stacking",
+      "text": "Many local movers who waive a flat stair fee on the 2nd floor automatically enforce their stairway tariff starting on the 3rd floor (2 flights). That means you pay $110–$190 upfront as a flat stair access fee AND pay your crew's hourly rate ($130–$295/hr) for the 1.0 to 1.75 additional hours spent hauling items down two flights."
+    },
+    {
+      "type": "h2",
+      "text": "3rd-Floor Walk-Up Cost Breakdown Across All Apartment Sizes (<15 Miles)"
+    },
+    {
+      "type": "p",
+      "text": "The table below models a local move under 15 miles (12-mile average) from a 3rd-floor walk-up, incorporating each crew's 1.0-hour travel fee, the 1.0 to 1.75 extra stair hours, the $110–$190 flat 2-flight surcharge, $75–$145 carrier truck fee, and DIY packing supplies (vs. mover-packed materials, which add $115 to $850+):"
+    },
+    {
+      "type": "table",
+      "caption": "3rd-Floor Walk-Up (2 Flights) Local Move Cost by Apartment Size (<15 Miles, DIY-Packed Boxes)",
+      "headers": [
+        "Apartment Size & Volume",
+        "Crew Size & Hourly Rate",
+        "Total Hours (Base + 1-hr Travel + 1.0–1.75 Stair)",
+        "Labor + $110–$190 Stair Tariff",
+        "Truck ($75–$145) + DIY Materials",
+        "3rd-Floor Walk-Up Total (vs. Ground)"
+      ],
+      "rows": [
+        [
+          "Studio (250 cu ft / 2,000 lbs)",
+          "2 Movers ($125–$165/hr)",
+          "5.0 – 6.75 hrs",
+          "$625–$1,114 Labor + $110–$190 Fee",
+          "$140 – $255",
+          "$875 – $1,559 (+$235–$479)"
+        ],
+        [
+          "1-Bedroom (420 cu ft / 3,200 lbs)",
+          "2 Movers ($130–$175/hr)",
+          "6.0 – 8.75 hrs",
+          "$780–$1,531 Labor + $110–$190 Fee",
+          "$170 – $305",
+          "$1,060 – $2,026 (+$240–$496)"
+        ],
+        [
+          "2-Bedroom (680 cu ft / 5,400 lbs)",
+          "3 Movers ($175–$235/hr)",
+          "7.0 – 10.25 hrs",
+          "$1,225–$2,409 Labor + $110–$190 Fee",
+          "$220 – $380",
+          "$1,555 – $2,979 (+$285–$601)"
+        ],
+        [
+          "3-Bedroom (980 cu ft / 7,800 lbs)",
+          "4 Movers ($220–$295/hr)",
+          "8.5 – 12.25 hrs",
+          "$1,870–$3,614 Labor + $110–$190 Fee",
+          "$280 – $475",
+          "$2,260 – $4,279 (+$330–$706)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Floor-by-Floor Stairway Escalation: 2nd Floor vs. 3rd Floor vs. 4th–5th Floor"
+    },
+    {
+      "type": "p",
+      "text": "Comparing stair tiers side-by-side clarifies why moving just one story higher causes such a steep shift in both quotes and fatigue—especially if your new apartment is also a walk-up:"
+    },
+    {
+      "type": "table",
+      "caption": "Access Tier Escalation for a 1-Bedroom Apartment (420 cu ft, 2 Movers @ $130–$175/hr)",
+      "headers": [
+        "Building Access Tier",
+        "Extra Crew Hours",
+        "Flat Stairway Tariff",
+        "Extra Labor + Fee Cost",
+        "Operational Effect on Move Day"
+      ],
+      "rows": [
+        [
+          "Ground Floor / Dock",
+          "0 hrs",
+          "$0",
+          "$0 baseline",
+          "Continuous 4-wheel dolly rolling straight to ramp"
+        ],
+        [
+          "2nd-Floor Walk-Up (1 Flight)",
+          "+0.5 – 1.0 hr",
+          "$55 – $95",
+          "+$120 – $270",
+          "Manageable 1-flight carry; 2 movers handle 1BR cleanly"
+        ],
+        [
+          "3rd-Floor Walk-Up (2 Flights)",
+          "+1.0 – 1.75 hrs",
+          "$110 – $190",
+          "+$240 – $496",
+          "20%–30% slower carries; 2BRs strongly benefit from 3rd mover"
+        ],
+        [
+          "4th–5th Floor Walk-Up (3–4 Flights)",
+          "+1.75 – 3.0 hrs",
+          "$185 – $340",
+          "+$413 – $865",
+          "High exhaustion; carriers frequently mandate extra carrier"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tariff Loopholes That Turn a '3rd-Floor' Move Into a 3-Flight Bill"
+    },
+    {
+      "type": "p",
+      "text": "Before accepting an oral estimate over the phone, audit your building's actual step count against four common stairway tariff triggers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Garden-level stoop plus two interior flights: An 8-step brownstone stoop leading to a 1st-floor lobby followed by two interior staircases totals 3 separate flights in most mover tariffs—jumping the flat fee from $110–$190 toward $185–$285.",
+        "Split-level landings: Long hallway runs interrupted by 4 to 6 steps connecting rear wings are occasionally counted as an extra half-flight or a combined long-carry ($65–$135 for distances >75 ft).",
+        "Heavy appliance and sectional stair fees: Carrying a washer/dryer or Peloton bike down 2 flights adds $75–$160 on top of the base stairway tariff, while king bed or sectional disassembly adds $60–$130.",
+        "Both-ends walk-up pricing: If you leave a 3rd-floor walk-up and move into another 3rd-floor walk-up, interstate binding quotes double the stairway tariff ($220–$380), and local crews add 2.0 to 3.5 total stair hours."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Audit Binding vs. Non-Binding Stair Disclosures Under FMCSA Rules",
+      "text": "On interstate moves governed by the Federal Motor Carrier Safety Administration (FMCSA), omitting your 3rd-floor staircase on the inventory sheet voids binding-estimate protections on move day, allowing the driver to issue a revised bill of lading or hold unloading until the stairway tariff is paid."
+    },
+    {
+      "type": "h2",
+      "text": "Smart DIY & Ground-Staging Gear That Trims 3rd-Floor Stair Costs"
+    },
+    {
+      "type": "p",
+      "text": "Whether you rent your own 15–20 ft truck ($40–$55/day + $1.19–$1.59/mi local) or pay movers hourly, the fastest way to slash a 3rd-floor bill is cutting down unnecessary crew trips from the sidewalk to the truck and keeping delicate furniture locked down in transit:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Ground-level quick-convert shuttling: Cosco Shifter 300-Lb Multi-Position Folding Hand Truck & 4-Wheel Flatbed Cart weighs just 15.5 lbs, folds flat for tight closets, and switches in 5 seconds between an upright 2-wheel hand truck and a 4-wheel platform cart for fast street runs.",
+        "Heavy curbside & appliance hauls: Milwaukee 800-Lb Convertible 2-in-1 Commercial Hand Truck (800 lb upright / 1,000 lb 4-wheel cart rating with 10-inch pneumatic tires and 5-inch swivel casters) rolls heavy stacked dishpacks and appliances smoothly across uneven concrete from the stair door to the truck ramp.",
+        "Gentle wood-furniture tie-downs: Cam-Buckle Quick-Release Lashing Straps (1 in x 12 ft 6-pack, 300 lb working load limit / 900 lb break strength) let you secure delicate antique chests and wood frames tightly to truck rails without cranking excessive ratchet tension that dents wood edges."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact 3rd-floor walk-up crew rate, stairway tariff, and DIY truck savings right now in the Apartment Moving Cost Calculator or the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do movers define 2 flights of stairs on a 3rd-floor walk-up?",
+      "a": "US movers count flights by transitions between full floor levels: 1st floor to 2nd floor is 1 flight, and 2nd floor to 3rd floor is 2 flights (typically 24 to 32 total steps). Exterior entry stoops with 7 or more steps often count as an extra flight."
+    },
+    {
+      "q": "Can I avoid the $110–$190 flat stairway fee by booking an hourly local mover?",
+      "a": "Some local companies omit a flat per-flight fee and bill purely by actual clock time—which still adds 1.0 to 1.75 extra hours ($130–$411 depending on crew size). Always ask whether the quoted hourly rate includes stairs or adds a separate stairway tariff."
+    },
+    {
+      "q": "What is the single best way to lower a 3rd-floor walk-up moving bill?",
+      "a": "Downsize heavy low-value pressboard furniture before moving, pre-stage sealed 32-ECT/44-ECT cartons near your inside doorway, and consider a hybrid approach—carrying light boxes downstairs yourself before 2-hour loading helpers arrive for sofas and dressers."
+    },
+    {
+      "q": "Do movers charge extra for a 3rd-floor walk-up if there is a small passenger elevator?",
+      "a": "If a shared passenger elevator can fit boxes and beds, movers bill the shared-elevator surcharge (+1.0–1.75 hrs, $85–$175) instead of a stair fee—except for oversized sofas or dressers that cannot fit inside the cab and must travel up or down the stairs."
+    },
+    {
+      "q": "How does a 1-hour depot travel fee interact with a 3rd-floor walk-up move?",
+      "a": "The 1.0-hour travel fee covers driving between the moving depot and your apartments and stays fixed regardless of stairs. However, in states with rules like California's Double Drive Time (DDT), actual drive time between origin and destination is doubled separately from on-site stair hours."
+    }
+  ],
+  "amazonProductIds": [
+    "cam-buckle-quick-release-lashing-straps-1-x-12-ft-for-rental-tru",
+    "cosco-shifter-300-lb-multi-position-folding-hand-truck-and-4-whe",
+    "milwaukee-800-lb-convertible-2-in-1-commercial-hand-truck-and-4-"
+  ],
+  "related": [
+    "/walk-up-stairs-and-elevator-moving-costs/",
+    "/walk-up-stairs-and-elevator-moving-costs/3rd-floor-walk-up-2-flights-1-bedroom-time-and-cost/",
+    "/walk-up-stairs-and-elevator-moving-costs/3rd-floor-walk-up-2-flights-2-bedroom-crew-size-guide/",
+    "/walk-up-stairs-and-elevator-moving-costs/3rd-floor-walk-up-2-flights-diy-vs-hiring-movers/",
+    "/moving-dollies-straps-and-sliders/best-dolly-and-slider-kit-for-protecting-luxury-vinyl-lvt/"
+  ]
+}

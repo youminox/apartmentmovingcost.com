@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "apartment-moving-cost-guides",
+    "name": "Apartment Moving Cost Guides",
+    "shortName": "Cost Basics",
+    "eyebrow": "Core Pricing Benchmarks",
+    "description": "National US apartment moving rates per hour, flat-rate vs hourly crew math, travel fees, seasonal surcharges, and labor-transportation-materials breakdowns.",
+    "isTransactional": false,
+    "targetCount": 115,
+    "ambientImage": "cat-apartment-moving-cost-guides"
+  },
+  {
+    "slug": "city-apartment-moving-costs",
+    "name": "Apartment Moving Cost by City",
+    "shortName": "150 US Cities",
+    "eyebrow": "Local Metro Rates",
+    "description": "Localized hourly mover rates, DIY rental truck costs, parking permit rules, and typical Studio to 3-Bedroom apartment moving budgets across 150 US cities.",
+    "isTransactional": false,
+    "targetCount": 150,
+    "ambientImage": "cat-city-apartment-moving-costs"
+  },
+  {
+    "slug": "moving-cost-by-apartment-size",
+    "name": "Moving Cost by Apartment Size & Bedrooms",
+    "shortName": "By Bedroom Size",
+    "eyebrow": "Volume & Crew Sizing",
+    "description": "Detailed labor hours, cubic footage, truck size, and box count estimates for micro-studios, studios, 1-bedroom, 2-bedroom, 3-bedroom, loft, and penthouse apartments.",
+    "isTransactional": false,
+    "targetCount": 115,
+    "ambientImage": "cat-moving-cost-by-apartment-size"
+  },
+  {
+    "slug": "walk-up-stairs-and-elevator-moving-costs",
+    "name": "Walk-Up Stairs & Elevator Moving Costs",
+    "shortName": "Stairs & Elevators",
+    "eyebrow": "Building Access Fees",
+    "description": "How 2nd- to 5th-floor walk-up stair flights, freight elevator booking windows, long-carry corridors, and shuttle trucks change your moving bill.",
+    "isTransactional": false,
+    "targetCount": 110,
+    "ambientImage": "cat-walk-up-stairs-and-elevator-moving-costs"
+  },
+  {
+    "slug": "movers-vs-diy-truck-rental-costs",
+    "name": "Hiring Movers vs. DIY Rental Truck Costs",
+    "shortName": "Movers vs. DIY",
+    "eyebrow": "Side-by-Side Cost Math",
+    "description": "Head-to-head budget breakdowns comparing full-service moving companies against renting a 10ft–26ft truck with itemized labor, mileage, fuel, insurance, and packing materials.",
+    "isTransactional": false,
+    "targetCount": 120,
+    "ambientImage": "cat-movers-vs-diy-truck-rental-costs"
+  },
+  {
+    "slug": "local-vs-long-distance-apartment-moves",
+    "name": "Local vs. Long-Distance Apartment Moves",
+    "shortName": "By Move Distance",
+    "eyebrow": "Mileage & Interstate Rates",
+    "description": "Pricing tiers from same-building floor transfers and 10-mile local hops to 100-mile intrastate, 500-mile regional, and 2,000+ mile cross-country apartment relocations.",
+    "isTransactional": false,
+    "targetCount": 105,
+    "ambientImage": "cat-local-vs-long-distance-apartment-moves"
+  },
+  {
+    "slug": "furniture-and-appliance-moving-costs",
+    "name": "Furniture & Specialty Item Moving Costs",
+    "shortName": "Furniture & Items",
+    "eyebrow": "Item-Level Handling",
+    "description": "Labor time, disassembly fees, and protective wrapping costs for sectionals, sleeper sofas, King beds, Pelotons, glass tables, OLED TVs, and stacked washer-dryers.",
+    "isTransactional": false,
+    "targetCount": 100,
+    "ambientImage": "cat-furniture-and-appliance-moving-costs"
+  },
+  {
+    "slug": "packing-labor-and-material-cost-guides",
+    "name": "Packing Service & Supply Cost Calculators",
+    "shortName": "Packing & Box Math",
+    "eyebrow": "Materials & Packing Labor",
+    "description": "How much movers charge for full or fragile-only kitchen packing versus buying your own moving boxes, tape, blankets, and mattress bags by bedroom count.",
+    "isTransactional": false,
+    "targetCount": 95,
+    "ambientImage": "cat-packing-labor-and-material-cost-guides"
+  },
+  {
+    "slug": "moving-quotes-insurance-and-hidden-fees",
+    "name": "Moving Quotes, Building COI & Hidden Fees",
+    "shortName": "Quotes & COI",
+    "eyebrow": "Contract & Fee Audits",
+    "description": "Binding vs non-binding estimates, landlord Certificate of Insurance (COI) requirements, valuation coverage ($0.60/lb vs Full Value), and hidden mover surcharges.",
+    "isTransactional": false,
+    "targetCount": 90,
+    "ambientImage": "cat-moving-quotes-insurance-and-hidden-fees"
+  },
+  {
+    "slug": "moving-boxes-and-wardrobe-kits",
+    "name": "Moving Boxes, Wardrobe Boxes & Dish Kits",
+    "shortName": "Moving Boxes",
+    "eyebrow": "Amazon Moving Picks",
+    "description": "Independent buying guides and comparisons of 32-ECT and double-wall corrugated moving box bundles, hanging wardrobe cartons, TV boxes, and dish packs on Amazon US.",
+    "isTransactional": true,
+    "targetCount": 55,
+    "ambientImage": "cat-moving-boxes-and-wardrobe-kits"
+  },
+  {
+    "slug": "packing-tape-bubble-wrap-and-paper",
+    "name": "Packing Tape, Tape Guns, Bubble Wrap & Paper",
+    "shortName": "Tape & Cushioning",
+    "eyebrow": "Amazon Moving Picks",
+    "description": "Heavy-duty acrylic and hot-melt shipping tape packs, pistol-grip 2-inch tape dispensers, perforated bubble rolls, unprinted newsprint paper, and color-coded labels on Amazon US.",
+    "isTransactional": true,
+    "targetCount": 50,
+    "ambientImage": "cat-packing-tape-bubble-wrap-and-paper"
+  },
+  {
+    "slug": "moving-blankets-and-mattress-bags",
+    "name": "Moving Blankets, Stretch Wrap & Mattress Bags",
+    "shortName": "Blankets & Mattress Bags",
+    "eyebrow": "Amazon Moving Picks",
+    "description": "Quilted 80x72 furniture moving pads, 80-gauge industrial stretch wrap rolls, heavy-duty 5-mil polyethylene mattress bags, and zippered tarp mattress carriers with handles on Amazon US.",
+    "isTransactional": true,
+    "targetCount": 50,
+    "ambientImage": "cat-moving-blankets-and-mattress-bags"
+  },
+  {
+    "slug": "moving-dollies-straps-and-sliders",
+    "name": "Moving Straps, Hand Trucks, Dollies & Sliders",
+    "shortName": "Dollies & Straps",
+    "eyebrow": "Amazon Moving Picks",
+    "description": "2-person forearm and shoulder lifting straps for walk-up stairs, convertible folding hand trucks, stair-climbing carts, 4-wheel hardwood dollies, and furniture sliders on Amazon US.",
+    "isTransactional": true,
+    "targetCount": 45,
+    "ambientImage": "cat-moving-dollies-straps-and-sliders"
+  }
+]

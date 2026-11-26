@@ -1,0 +1,195 @@
+{
+  "slug": "fuel-surcharge-percentage-on-local-moving-bills",
+  "pillar": "apartment-moving-cost-guides",
+  "path": "/apartment-moving-cost-guides/fuel-surcharge-percentage-on-local-moving-bills/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "diesel fuel surcharge tariff percentage",
+  "title": "How Moving Company Fuel Surcharges (5%–12%) and Diesel Tariffs Work",
+  "seoTitle": "Diesel Fuel Surcharge Tariff Percentage on Local Moving Bills (5%–12%)",
+  "metaDescription": "A diesel fuel surcharge tariff percentage of 5%–12% adds $45–$215 to local apartment moving bills. Compare mover fuel fees vs. 10-MPG DIY truck gas.",
+  "excerpt": "Many apartment renters are shocked when a moving company adds a 5% to 12% diesel fuel surcharge tariff percentage on top of their total hourly labor bill—even when the truck only drives 12 miles across town. Learn how to distinguish legitimate transportation fuel fees from padded total-invoice percentage surcharges.",
+  "quickAnswer": "On a local apartment move under 50 miles, a moving company fuel surcharge takes one of three forms: a flat local truck and fuel fee of $75 to $145 (under 15 miles) or $140 to $260 (15–50 miles), a standard 1.0-hour portal-to-portal travel time charge ($125–$235), or a diesel fuel surcharge tariff percentage of 5% to 12% ($45 to $215+). By comparison, filling a 10-MPG DIY rental truck yourself at the $3.55/gallon national benchmark costs just $8.50 to $25.00 in actual pump fuel for a local in-town move.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic editorial shot of a commercial 26-foot box moving truck parked at a clean modern diesel fuel pump island during early morning pre-dispatch inspection, warm sunrise light reflecting off the white cab and stainless side mirrors, packed moving pads and dollies visible inside the partially open rear roll-up door, zero text or logos or watermarks",
+    "alt": "Commercial 26-foot moving truck refueling at a diesel pump island during early morning dispatch before an apartment move"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a 12-Mile Local Apartment Move Can Carry a $120 Fuel Surcharge"
+    },
+    {
+      "type": "p",
+      "text": "If you are moving from a 1-bedroom or 2-bedroom apartment to a new building just 12 miles away, basic arithmetic tells you how much fuel a commercial box truck actually burns. Even counting a 15-mile dispatch drive from the moving company's suburban warehouse to your origin apartment, the 12-mile loaded transit between apartments, and a 15-mile return drive back to the yard (42 total truck miles), a 20-to-26-foot diesel moving truck averaging 8 to 10 MPG consumes roughly 4.2 to 5.25 gallons of fuel. At our national benchmark of $3.55 per gallon (or even $4.10 per gallon for highway diesel in high-tax coastal states), the raw fuel burned in the tank costs between $15.00 and $21.50."
+    },
+    {
+      "type": "p",
+      "text": "Why, then, do many apartment moving estimates display a $75 to $185 line item labeled 'Fuel & Truck Surcharge' or apply a 5% to 12% diesel fuel surcharge tariff percentage? Understanding how interstate EIA-indexed fuel tariffs spilled over into local hourly moving contracts is the key to auditing your estimate and avoiding double-billing before you pay a booking deposit."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Moving Fuel Cost Comparison: Actual Pump Gas vs. Mover Tariff Structures (1-Bedroom & 2-Bedroom)",
+      "headers": [
+        "Move Distance & Scenario",
+        "Actual Fuel Burned (10 MPG @ $3.55/gal)",
+        "Standard Mover Transport & Travel Fee",
+        "5%–12% Total-Bill Fuel Tariff Surcharge"
+      ],
+      "rows": [
+        [
+          "Local In-Town (< 15 mi; ~35 mi w/ yard dispatch)",
+          "3.5 gal = $12.43 actual pump cost",
+          "$75–$145 truck/transport fee (+ 1.0 hr travel labor)",
+          "$40–$165 (if 5%–12% applied to $800–$1,375 total bill)"
+        ],
+        [
+          "Extended Metro (15–50 mi; ~75 mi w/ yard dispatch)",
+          "7.5 gal = $26.63 actual pump cost",
+          "$140–$260 metro transport fee (+ 1.0–1.5 hr travel)",
+          "$55–$220 (if 5%–12% applied to $1,100–$1,850 total bill)"
+        ],
+        [
+          "Intrastate Regional (50–250 mi; ~340 mi round-trip)",
+          "34.0 gal = $120.70 actual pump cost",
+          "$380–$690 regional transport fee (or per-lb tariff)",
+          "$85–$275 (7%–11% indexed on linehaul transportation)"
+        ],
+        [
+          "Interstate Regional (250–1,000 mi; 600 mi benchmark)",
+          "60.0 gal one-way = $213.00 actual fuel",
+          "$780–$1,350 transport fee (or $0.42–$0.64/lb)",
+          "$135–$360 (EIA DOE diesel index % on linehaul only)"
+        ],
+        [
+          "Cross-Country (1,000–2,500+ mi; 1,800 mi benchmark)",
+          "180.0 gal one-way = $639.00 actual fuel",
+          "$1,450–$2,480 transport fee (or $0.68–$0.98/lb)",
+          "$260–$680 (EIA DOE diesel index % on linehaul only)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How the Official EIA Diesel Fuel Surcharge Tariff Percentage Works on Long-Distance Moves"
+    },
+    {
+      "type": "p",
+      "text": "On regulated interstate moves (250 to 1,800+ miles) and state-regulated intrastate regional moves (50 to 250 miles), a diesel fuel surcharge tariff percentage is a legitimate, formula-driven calculation tied to the U.S. Energy Information Administration (EIA) Weekly Retail On-Highway Diesel Fuel Price Index. Because commercial van lines publish their base per-pound weight tariffs ($0.22–$0.36/lb for regional moves; $0.42–$0.98/lb for interstate moves) months or years in advance using a baseline diesel price (commonly $1.30 to $2.50 per gallon), their filed tariff includes a sliding-scale surcharge table."
+    },
+    {
+      "type": "p",
+      "text": "For every $0.10 to $0.15 per gallon that the weekly DOE/EIA national average diesel price exceeds the tariff baseline, the carrier adds 1.0% to the transportation linehaul charge—typically resulting in an 8% to 12% fuel surcharge when highway diesel sits between $3.50 and $4.25 per gallon. Crucially, under legitimate van-line tariffs, that 8% to 12% percentage applies ONLY to the linehaul transportation portion of the bill—never to packing boxes ($290–$820), walk-up stair carry fees ($55–$340), or valuation coverage."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Local 'Triple-Dip' Billing Red Flag",
+      "text": "Watch out for local moving quotes that stack three separate vehicle charges on the same 12-mile move: (1) a 1.0-hour portal-to-portal Travel Time fee ($130–$235), PLUS (2) a flat Truck/Dispatch fee ($95–$145), PLUS (3) an 8%–12% 'Fuel Surcharge' calculated against the ENTIRE hourly labor invoice. When an 8% fuel fee is calculated against 7 hours of crew labor climbing 3rd-floor walk-up stairs while the truck sits parked at the curb with the engine off, you are paying a hidden labor markup disguised as fuel."
+    },
+    {
+      "type": "h2",
+      "text": "Three Ways Local Movers Bill for Fuel and Truck Dispatch (And Which Is Fair)"
+    },
+    {
+      "type": "p",
+      "text": "When comparing estimates from 2-person ($130–$175/hr) or 3-person ($175–$235/hr) local apartment movers, look closely at how their dispatch and fuel expenses are structured:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Structure A: Standard 1-Hour Travel Fee + Flat Local Transport/Truck Fee ($75–$145 for <15 mi; $140–$260 for 15–50 mi): This is the cleanest, most predictable industry benchmark. The 1.0 travel hour covers the crew's wages while driving from their warehouse to your origin and back from your destination, while the flat $75–$145 transport fee covers diesel fuel, commercial auto insurance, DOT maintenance, and truck depreciation. Your fuel cost does not artificially rise if your elevator breaks and loading takes two extra hours.",
+        "Structure B: All-Inclusive Portal-to-Portal Hourly Rate ( or California 'Double Drive Time' DDT): In regulated markets like California, the state maximum rate tariff mandates Double Drive Time (DDT) between your origin and destination addresses to cover round-trip crew time and vehicle costs without surprise percentage add-ons.",
+        "Structure C: Total-Invoice Percentage Fuel Surcharge (5%–12% of Total Labor + Accessorials): The least transparent model for local apartment moves. If your 2-bedroom move takes 7.5 base hours plus 1.75 extra hours for a 3rd-floor walk-up at $210/hour ($1,942.50 in pure human carrying labor), a 10% total-bill fuel surcharge tacks on $194.25 for a truck that burned $15 worth of diesel."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DIY Rental Truck Fuel Math: Avoid the $6.50–$9.00/Gallon Rental Counter Refuel Penalty"
+    },
+    {
+      "type": "p",
+      "text": "If you decide to rent a 12-to-20-foot moving truck ($30–$55/day base plus $1.09–$1.59/mile local) to dodge inflated mover fuel tariffs, you only pay for the exact gallons of regular unleaded gasoline (or diesel on certain 26-foot commercial trucks) you pump at the gas station. Because box trucks have flat vertical cab-over profiles and carry 3,200 to 7,800 lbs of household goods, they average roughly 10 miles per gallon (8 MPG on stop-and-go city streets; 10 to 12 MPG on highway regional drives)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Ask Your Mover Whether Their Fuel Surcharge Is Flat or Percentage-Based",
+          "text": "Before paying a booking deposit, ask the estimator in writing: 'Is your fuel/truck fee a flat dollar amount based on mileage, or a percentage of the total hourly labor bill?' If it is a percentage of total labor, ask them to cap it at a flat $75–$145 local transport fee."
+        },
+        {
+          "name": "Photograph the DIY Rental Truck Fuel Gauge at Key Pickup",
+          "text": "Unlike airport passenger rental cars that always leave the lot 100% full, DIY moving trucks are frequently dispatched at 3/8, 1/2, or 5/8 tank. Snap a timestamped photo of the dashboard needle and odometer before driving out of the lot and verify the contract matches the exact fraction."
+        },
+        {
+          "name": "Refuel Within 2 Miles of the Return Depot Using the 10-MPG Rule",
+          "text": "Divide your total odometer miles driven by 10 MPG to know exactly how many gallons to pump to restore the needle to its starting mark. If you return a rental truck below the starting fuel mark, rental counters charge $6.50 to $9.00 per gallon plus a $25–$35 refueling service penalty."
+        },
+        {
+          "name": "Pack Dense Tightly Tiered Loads to Prevent Second-Trip Fuel Burn",
+          "text": "Use uniform box sizes, quiet-release 2.6-mil tape, and 35-lb/dz to 85-lb/dz moving pads so your entire apartment fits cleanly in a single truck load without requiring a second round-trip."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Packing Tape and Furniture Pads for Single-Trip Truck Efficiency"
+    },
+    {
+      "type": "p",
+      "text": "Fitting a 1-bedroom (420 cu ft) or 2-bedroom (680 cu ft) apartment into a single moving truck load—whether to avoid an extra round-trip in a DIY truck or keep a hired crew's hours low—depends on tight vertical floor-to-ceiling stacking ('tiering'). Using cushioned blankets and sturdy tape allows boxes and furniture to stack safely to the 7-foot ceiling without shifting:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Duck EZ Start Frustration-Free Quiet Packaging Tape (6-Roll Pack, 1.88 in x 55 yd): Smooth 2.6-mil quiet-release packaging tape that seals uniform 32-ECT boxes quickly during evening apartment packing sessions without loud screeching.",
+        "Sure-Max 6 Heavy-Duty Pro Moving Blankets (80 x 72 in, 85 lb/dz Navy Blue/Black): Thick 85-lb/dozen quilted furniture pads that let you safely stack lighter boxes on top of dressers, desks, and dining tables inside the truck cargo bay to maximize cubic capacity.",
+        "Economy Non-Woven Textile Moving & Storage Pads (12-Pack, 72 x 80 in, 35 lb/dz): Lightweight breathable 35-lb/dozen textile pads ideal for wrapping chairs, shelf boards, mirrors, and items going into portable containers or mini-storage units."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Compare 'All-In Bottom Line' Quotes, Not Just Base Hourly Rates",
+      "text": "A local mover advertising a low $119/hour 2-person crew rate who tacks on a 12% total-bill fuel surcharge, a $125 truck fee, and a 4% credit card surcharge will often cost $90 to $160 MORE at the end of a 5-hour move than a competitor quoting an honest $140/hour rate with a flat $95 local truck/transport charge."
+    },
+    {
+      "type": "cta",
+      "text": "Want to compare true all-in moving company transport fees against exact 10-MPG DIY truck fuel and mileage costs? Enter your apartment size and route mileage into our Apartment Moving Cost Calculator and Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a 10% fuel surcharge normal on a local apartment move under 15 miles?",
+      "a": "While many local moving companies list an 8% to 12% fuel surcharge on their estimates, applying a 10% surcharge to the entire hourly labor bill on a 12-mile local move is an aggressive pricing practice. For example, 10% on a $1,100 local 1-bedroom labor bill equals $110—nearly nine times the $12.43 in actual fuel the truck consumes at 10 MPG and $3.55/gallon. A fair local estimate charges either a flat $75 to $145 truck/transport fee (which includes fuel and truck operating costs) or calculates the fuel percentage strictly against the travel/transport line item."
+    },
+    {
+      "q": "Can I negotiate or waive a moving company's fuel surcharge?",
+      "a": "On regulated interstate moves where the diesel fuel surcharge tariff percentage is legally filed in the carrier's published tariff, the sales representative cannot delete the fuel surcharge line item without violating federal tariff rules—instead, ask them for a higher bottom-line tariff discount percentage (e.g., a 62% tariff discount instead of 58%) or a binding Not-To-Exceed estimate. On unregulated local hourly moves, you can frequently ask the dispatcher to convert a percentage fuel surcharge into a capped flat $75 to $125 truck fee, especially when booking mid-month (the 5th through the 24th)."
+    },
+    {
+      "q": "Do U-Haul, Penske, or Budget charge a separate fuel surcharge on top of their per-mile rate?",
+      "a": "No. DIY truck rental companies charge a daily base rate ($20–$85/day depending on 10-ft to 26-ft truck size) and a per-mile rate ($0.99–$1.79/mile locally, or $0.78–$1.72/mile one-way) to cover tire wear, maintenance, and depreciation. You purchase your own fuel directly at any retail gas station and return the truck with the fuel gauge at the exact same level it started at, paying zero percentage fuel surcharges."
+    },
+    {
+      "q": "Do portable moving containers (like PODS or U-Pack ReloCubes) charge a diesel fuel surcharge?",
+      "a": "Most portable container companies roll their local drop-off and pickup fuel costs into their flat container delivery fees ($75–$150 per delivery/redelivery leg locally), while long-distance inter-city container quotes incorporate current EIA highway diesel rates directly into the bundled point-to-point transit quote. Always verify whether the quoted container transit price is locked in at booking or subject to a fuel-index adjustment on the shipping date."
+    }
+  ],
+  "amazonProductIds": [
+    "duck-ez-start-frustration-free-quiet-packaging-tape-6-roll-pack",
+    "sure-max-6-heavy-duty-pro-moving-blankets-80-x-72-85-lb-dz-navy-",
+    "economy-non-woven-textile-moving-and-storage-pads-72-x-80-12-pac"
+  ],
+  "related": [
+    "/apartment-moving-cost-guides/",
+    "/apartment-moving-cost-guides/credit-card-processing-fee-vs-cash-discount-movers/",
+    "/apartment-moving-cost-guides/mover-booking-deposit-and-cancellation-refund-rules/",
+    "/apartment-moving-cost-guides/stop-en-route-extra-pickup-or-dropoff-fee/",
+    "/packing-tape-bubble-wrap-and-paper/bomei-pack-12-roll-bulk-moving-tape-with-dispenser-review/"
+  ]
+}

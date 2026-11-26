@@ -1,0 +1,5252 @@
+[
+  {
+    "slug": "new-york-ny",
+    "city": "New York",
+    "state": "New York",
+    "stateCode": "NY",
+    "region": "Northeast",
+    "costMultiplier": 1.38,
+    "hourlyRange": [
+      172,
+      235
+    ],
+    "threeMoversHourlyRange": [
+      235,
+      317
+    ],
+    "oneBedroomMoverRange": [
+      745,
+      1408
+    ],
+    "oneBedroomDiyRange": [
+      240,
+      480
+    ],
+    "twoBedroomMoverRange": [
+      1270,
+      2374
+    ],
+    "twoBedroomDiyRange": [
+      357,
+      679
+    ],
+    "climateWearNote": "5th-floor walk-up brownstones, alternate-side street parking, and strict 9am\u20134pm weekday freight elevator windows drive labor hours.",
+    "businessDistricts": "Manhattan, Brooklyn Williamsburg, Astoria Queens, Park Slope, Upper West Side",
+    "regulatoryNote": "Nearly all NYC condos and co-ops mandate a $1M\u2013$5M Certificate of Insurance (COI) naming the management company 5 days prior."
+  },
+  {
+    "slug": "los-angeles-ca",
+    "city": "Los Angeles",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.25,
+    "hourlyRange": [
+      156,
+      212
+    ],
+    "threeMoversHourlyRange": [
+      212,
+      288
+    ],
+    "oneBedroomMoverRange": [
+      675,
+      1275
+    ],
+    "oneBedroomDiyRange": [
+      228,
+      456
+    ],
+    "twoBedroomMoverRange": [
+      1150,
+      2150
+    ],
+    "twoBedroomDiyRange": [
+      339,
+      645
+    ],
+    "climateWearNote": "Courtyard walk-ups, subterranean garage clearance limits (under 7 ft), and I-405/I-10 travel time shape hourly moving bills.",
+    "businessDistricts": "Santa Monica, West Hollywood, Koreatown, Downtown LA, Silver Lake, Culver City",
+    "regulatoryNote": "California CPUC/BHGS T-number licensed movers charge Regulated Double Drive Time (DDT) between origin and destination apartments."
+  },
+  {
+    "slug": "chicago-il",
+    "city": "Chicago",
+    "state": "Illinois",
+    "stateCode": "IL",
+    "region": "Midwest",
+    "costMultiplier": 1.22,
+    "hourlyRange": [
+      152,
+      207
+    ],
+    "threeMoversHourlyRange": [
+      207,
+      281
+    ],
+    "oneBedroomMoverRange": [
+      659,
+      1244
+    ],
+    "oneBedroomDiyRange": [
+      225,
+      451
+    ],
+    "twoBedroomMoverRange": [
+      1122,
+      2098
+    ],
+    "twoBedroomDiyRange": [
+      335,
+      637
+    ],
+    "climateWearNote": "Three-flat brick walk-up external back stairs, alley loading zones, and winter snow/ice ordinances affect crew speed.",
+    "businessDistricts": "Lincoln Park, Lakeview, River North, West Loop, Wicker Park, Hyde Park",
+    "regulatoryNote": "City of Chicago 'No Parking' moving van signs and high-rise loading dock COI reservations are required 48\u201372 hours ahead."
+  },
+  {
+    "slug": "houston-tx",
+    "city": "Houston",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.96,
+    "hourlyRange": [
+      120,
+      163
+    ],
+    "threeMoversHourlyRange": [
+      163,
+      221
+    ],
+    "oneBedroomMoverRange": [
+      518,
+      979
+    ],
+    "oneBedroomDiyRange": [
+      201,
+      403
+    ],
+    "twoBedroomMoverRange": [
+      883,
+      1651
+    ],
+    "twoBedroomDiyRange": [
+      300,
+      570
+    ],
+    "climateWearNote": "Sprawling garden-style apartment complexes often involve 100\u2013200 ft long-carry corridors from the fire lane to interior doors.",
+    "businessDistricts": "Midtown, Montrose, The Heights, Galleria/Uptown, Medical Center, EaDo",
+    "regulatoryNote": "TxDMV-licensed movers offer competitive hourly rates, though summer heat/humidity makes morning 8am slots critical."
+  },
+  {
+    "slug": "phoenix-az",
+    "city": "Phoenix",
+    "state": "Arizona",
+    "stateCode": "AZ",
+    "region": "West",
+    "costMultiplier": 0.98,
+    "hourlyRange": [
+      122,
+      167
+    ],
+    "threeMoversHourlyRange": [
+      167,
+      225
+    ],
+    "oneBedroomMoverRange": [
+      529,
+      1000
+    ],
+    "oneBedroomDiyRange": [
+      203,
+      406
+    ],
+    "twoBedroomMoverRange": [
+      902,
+      1686
+    ],
+    "twoBedroomDiyRange": [
+      302,
+      575
+    ],
+    "climateWearNote": "Extreme 105\u00b0F+ summer heat shifts apartment moves to 6am\u20137am early starts across wide gated mid-rise communities.",
+    "businessDistricts": "Downtown Roosevelt Row, Midtown, Arcadia, Biltmore, North Phoenix",
+    "regulatoryNote": "Most mid-rise complexes require gate access codes and elevator pad reservations without heavy city street permit fees."
+  },
+  {
+    "slug": "philadelphia-pa",
+    "city": "Philadelphia",
+    "state": "Pennsylvania",
+    "stateCode": "PA",
+    "region": "Northeast",
+    "costMultiplier": 1.18,
+    "hourlyRange": [
+      148,
+      201
+    ],
+    "threeMoversHourlyRange": [
+      201,
+      271
+    ],
+    "oneBedroomMoverRange": [
+      637,
+      1204
+    ],
+    "oneBedroomDiyRange": [
+      222,
+      443
+    ],
+    "twoBedroomMoverRange": [
+      1086,
+      2030
+    ],
+    "twoBedroomDiyRange": [
+      330,
+      627
+    ],
+    "climateWearNote": "Narrow historic trinity staircases, tight one-way streets, and rowhouse turns frequently require furniture hoisting or shuttle vans.",
+    "businessDistricts": "Rittenhouse Square, Fishtown, Northern Liberties, University City, Old City",
+    "regulatoryNote": "PPA Temporary No Parking permits ($25\u2013$50) and high-rise management COIs are standard across Center City."
+  },
+  {
+    "slug": "san-antonio-tx",
+    "city": "San Antonio",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.9,
+    "hourlyRange": [
+      112,
+      153
+    ],
+    "threeMoversHourlyRange": [
+      153,
+      207
+    ],
+    "oneBedroomMoverRange": [
+      486,
+      918
+    ],
+    "oneBedroomDiyRange": [
+      196,
+      392
+    ],
+    "twoBedroomMoverRange": [
+      828,
+      1548
+    ],
+    "twoBedroomDiyRange": [
+      291,
+      554
+    ],
+    "climateWearNote": "Three-story garden apartments with open breezeway stairs and easy surface-lot truck parking keep move times efficient.",
+    "businessDistricts": "Pearl District, Southtown, Alamo Heights, Medical Center, Stone Oak",
+    "regulatoryNote": "Standard Texas mover liability applies; military PCS season (May\u2013August) tightens weekend truck availability."
+  },
+  {
+    "slug": "san-diego-ca",
+    "city": "San Diego",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.22,
+    "hourlyRange": [
+      152,
+      207
+    ],
+    "threeMoversHourlyRange": [
+      207,
+      281
+    ],
+    "oneBedroomMoverRange": [
+      659,
+      1244
+    ],
+    "oneBedroomDiyRange": [
+      225,
+      451
+    ],
+    "twoBedroomMoverRange": [
+      1122,
+      2098
+    ],
+    "twoBedroomDiyRange": [
+      335,
+      637
+    ],
+    "climateWearNote": "Coastal beach-block parking shortages and hilly stair entries add carry time for 1- and 2-bedroom apartments.",
+    "businessDistricts": "Gaslamp Quarter, North Park, Pacific Beach, Little Italy, Hillcrest, UTC",
+    "regulatoryNote": "California Double Drive Time (DDT) applies on local hourly moves along I-5 and I-805."
+  },
+  {
+    "slug": "dallas-tx",
+    "city": "Dallas",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.99,
+    "hourlyRange": [
+      124,
+      168
+    ],
+    "threeMoversHourlyRange": [
+      168,
+      228
+    ],
+    "oneBedroomMoverRange": [
+      535,
+      1010
+    ],
+    "oneBedroomDiyRange": [
+      204,
+      408
+    ],
+    "twoBedroomMoverRange": [
+      911,
+      1703
+    ],
+    "twoBedroomDiyRange": [
+      304,
+      577
+    ],
+    "climateWearNote": "High-density luxury mid-rises with interior wrapping corridors often add 100+ ft long-carry pushing time on 4-wheel dollies.",
+    "businessDistricts": "Uptown, Deep Ellum, Oak Lawn, Victory Park, Lower Greenville, Bishop Arts",
+    "regulatoryNote": "Luxury management companies (Greystar/Camden) require a 2\u20133 hour freight elevator booking and $1M COI."
+  },
+  {
+    "slug": "san-jose-ca",
+    "city": "San Jose",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.33,
+    "hourlyRange": [
+      166,
+      226
+    ],
+    "threeMoversHourlyRange": [
+      226,
+      306
+    ],
+    "oneBedroomMoverRange": [
+      718,
+      1357
+    ],
+    "oneBedroomDiyRange": [
+      235,
+      471
+    ],
+    "twoBedroomMoverRange": [
+      1224,
+      2288
+    ],
+    "twoBedroomDiyRange": [
+      350,
+      666
+    ],
+    "climateWearNote": "Silicon Valley podium-style apartment buildings feature long interior corridors from loading docks to residential wings.",
+    "businessDistricts": "Downtown San Jose, Santana Row, Willow Glen, North San Jose, Japantown",
+    "regulatoryNote": "High Bay Area prevailing wages and California Double Drive Time rules keep hourly crew rates among the top 5 in the US."
+  },
+  {
+    "slug": "austin-tx",
+    "city": "Austin",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 1.03,
+    "hourlyRange": [
+      129,
+      175
+    ],
+    "threeMoversHourlyRange": [
+      175,
+      237
+    ],
+    "oneBedroomMoverRange": [
+      556,
+      1051
+    ],
+    "oneBedroomDiyRange": [
+      208,
+      416
+    ],
+    "twoBedroomMoverRange": [
+      948,
+      1772
+    ],
+    "twoBedroomDiyRange": [
+      309,
+      588
+    ],
+    "climateWearNote": "August student and tech lease-turnover spikes create high demand around UT Campus and downtown high-rises.",
+    "businessDistricts": "Downtown, South Congress, East Austin, The Domain, Zilker, Mueller",
+    "regulatoryNote": "Downtown towers require dock scheduling; late-July/August peak dates carry 15%\u201325% seasonal surcharges."
+  },
+  {
+    "slug": "jacksonville-fl",
+    "city": "Jacksonville",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 0.92,
+    "hourlyRange": [
+      115,
+      156
+    ],
+    "threeMoversHourlyRange": [
+      156,
+      212
+    ],
+    "oneBedroomMoverRange": [
+      497,
+      938
+    ],
+    "oneBedroomDiyRange": [
+      198,
+      395
+    ],
+    "twoBedroomMoverRange": [
+      846,
+      1582
+    ],
+    "twoBedroomDiyRange": [
+      294,
+      559
+    ],
+    "climateWearNote": "Suburban garden apartments offer direct surface parking, while afternoon summer storms demand plastic stretch-wrapping.",
+    "businessDistricts": "Riverside, San Marco, Southside/Town Center, Brooklyn, Jacksonville Beach",
+    "regulatoryNote": "Florida IM-registered movers provide straightforward hourly quotes with low parking friction."
+  },
+  {
+    "slug": "fort-worth-tx",
+    "city": "Fort Worth",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.94,
+    "hourlyRange": [
+      118,
+      160
+    ],
+    "threeMoversHourlyRange": [
+      160,
+      216
+    ],
+    "oneBedroomMoverRange": [
+      508,
+      959
+    ],
+    "oneBedroomDiyRange": [
+      199,
+      399
+    ],
+    "twoBedroomMoverRange": [
+      865,
+      1617
+    ],
+    "twoBedroomDiyRange": [
+      297,
+      564
+    ],
+    "climateWearNote": "Accessible surface parking and modern mid-rise freight elevators make 1- and 2-bedroom turnarounds fast.",
+    "businessDistricts": "Sundance Square, Near Southside, West 7th, Trinity Groves, Alliance",
+    "regulatoryNote": "Standard TxDMV household goods regulations and simple apartment office elevator key sign-outs."
+  },
+  {
+    "slug": "columbus-oh",
+    "city": "Columbus",
+    "state": "Ohio",
+    "stateCode": "OH",
+    "region": "Midwest",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Brick walk-ups and mid-rise podium complexes see heavy late-summer turnover around Ohio State and Short North.",
+    "businessDistricts": "Short North, German Village, Victorian Village, Grandview Heights, Arena District",
+    "regulatoryNote": "PUCO-registered Ohio movers charge standard 2- to 3-hour minimums plus 1 hour travel time."
+  },
+  {
+    "slug": "charlotte-nc",
+    "city": "Charlotte",
+    "state": "North Carolina",
+    "stateCode": "NC",
+    "region": "South",
+    "costMultiplier": 0.98,
+    "hourlyRange": [
+      122,
+      167
+    ],
+    "threeMoversHourlyRange": [
+      167,
+      225
+    ],
+    "oneBedroomMoverRange": [
+      529,
+      1000
+    ],
+    "oneBedroomDiyRange": [
+      203,
+      406
+    ],
+    "twoBedroomMoverRange": [
+      902,
+      1686
+    ],
+    "twoBedroomDiyRange": [
+      302,
+      575
+    ],
+    "climateWearNote": "Five-over-one mid-rise apartment buildings feature long carpeted hallways that benefit from speed-pack box carts.",
+    "businessDistricts": "South End, Uptown, NoDa, Plaza Midwood, Dilworth, Ballantyne",
+    "regulatoryNote": "NC Utilities Commission (NCUC) Maximum Rate Tariff sets transparent hourly and mileage guidelines for licensed movers."
+  },
+  {
+    "slug": "indianapolis-in",
+    "city": "Indianapolis",
+    "state": "Indiana",
+    "stateCode": "IN",
+    "region": "Midwest",
+    "costMultiplier": 0.92,
+    "hourlyRange": [
+      115,
+      156
+    ],
+    "threeMoversHourlyRange": [
+      156,
+      212
+    ],
+    "oneBedroomMoverRange": [
+      497,
+      938
+    ],
+    "oneBedroomDiyRange": [
+      198,
+      395
+    ],
+    "twoBedroomMoverRange": [
+      846,
+      1582
+    ],
+    "twoBedroomDiyRange": [
+      294,
+      559
+    ],
+    "climateWearNote": "Easy curb access and low congestion keep local 1- and 2-bedroom apartment moving hours predictable.",
+    "businessDistricts": "Mass Ave, Fountain Square, Broad Ripple, Mile Square, Fletcher Place",
+    "regulatoryNote": "Standard $1M property COI requested only by downtown high-rise towers."
+  },
+  {
+    "slug": "san-francisco-ca",
+    "city": "San Francisco",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.37,
+    "hourlyRange": [
+      171,
+      233
+    ],
+    "threeMoversHourlyRange": [
+      233,
+      315
+    ],
+    "oneBedroomMoverRange": [
+      740,
+      1397
+    ],
+    "oneBedroomDiyRange": [
+      239,
+      478
+    ],
+    "twoBedroomMoverRange": [
+      1260,
+      2356
+    ],
+    "twoBedroomDiyRange": [
+      356,
+      677
+    ],
+    "climateWearNote": "Steep 20%+ hill grades, narrow Victorian split staircases, and SFMTA meter tow-away permits increase labor and truck fees.",
+    "businessDistricts": "Marina, Mission District, SoMa, Nob Hill, Hayes Valley, Pacific Heights",
+    "regulatoryNote": "California Double Drive Time plus SFMTA Temporary Sign posting ($250+) and strict condo COI rules."
+  },
+  {
+    "slug": "seattle-wa",
+    "city": "Seattle",
+    "state": "Washington",
+    "stateCode": "WA",
+    "region": "West",
+    "costMultiplier": 1.26,
+    "hourlyRange": [
+      158,
+      214
+    ],
+    "threeMoversHourlyRange": [
+      214,
+      290
+    ],
+    "oneBedroomMoverRange": [
+      680,
+      1285
+    ],
+    "oneBedroomDiyRange": [
+      229,
+      458
+    ],
+    "twoBedroomMoverRange": [
+      1159,
+      2167
+    ],
+    "twoBedroomDiyRange": [
+      341,
+      648
+    ],
+    "climateWearNote": "Hilly damp streets, tight alley docks, and SDOT temporary street-use permits shape high-rise and mid-rise moves.",
+    "businessDistricts": "Capitol Hill, South Lake Union, Ballard, Fremont, Belltown, Queen Anne",
+    "regulatoryNote": "WUTC-regulated movers must provide written hourly/estimate disclosures and moisture-protected floor runners."
+  },
+  {
+    "slug": "denver-co",
+    "city": "Denver",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "region": "West",
+    "costMultiplier": 1.12,
+    "hourlyRange": [
+      140,
+      190
+    ],
+    "threeMoversHourlyRange": [
+      190,
+      258
+    ],
+    "oneBedroomMoverRange": [
+      605,
+      1142
+    ],
+    "oneBedroomDiyRange": [
+      216,
+      432
+    ],
+    "twoBedroomMoverRange": [
+      1030,
+      1926
+    ],
+    "twoBedroomDiyRange": [
+      321,
+      611
+    ],
+    "climateWearNote": "Historic Cheesman/Capitol Hill walk-ups contrast with modern RiNo/LoDo elevator buildings requiring dock reservations.",
+    "businessDistricts": "LoDo, RiNo, Capitol Hill, Highlands, Cherry Creek, Wash Park",
+    "regulatoryNote": "Colorado PUC-permitted movers and downtown meter-bagging permits for 20-ft+ trucks."
+  },
+  {
+    "slug": "washington-dc",
+    "city": "Washington",
+    "state": "District of Columbia",
+    "stateCode": "DC",
+    "region": "South",
+    "costMultiplier": 1.28,
+    "hourlyRange": [
+      160,
+      218
+    ],
+    "threeMoversHourlyRange": [
+      218,
+      294
+    ],
+    "oneBedroomMoverRange": [
+      691,
+      1306
+    ],
+    "oneBedroomDiyRange": [
+      231,
+      462
+    ],
+    "twoBedroomMoverRange": [
+      1178,
+      2202
+    ],
+    "twoBedroomDiyRange": [
+      343,
+      653
+    ],
+    "climateWearNote": "Historic Dupont/Adams Morgan rowhouse walk-ups and DDOT Emergency No Parking signs (posted 72 hrs ahead) are critical.",
+    "businessDistricts": "Navy Yard, NoMa, Dupont Circle, Logan Circle, Adams Morgan, Georgetown",
+    "regulatoryNote": "Strict DDOT TOPS moving truck parking permits and $2M+ building management COI compliance."
+  },
+  {
+    "slug": "boston-ma",
+    "city": "Boston",
+    "state": "Massachusetts",
+    "stateCode": "MA",
+    "region": "Northeast",
+    "costMultiplier": 1.32,
+    "hourlyRange": [
+      165,
+      224
+    ],
+    "threeMoversHourlyRange": [
+      224,
+      304
+    ],
+    "oneBedroomMoverRange": [
+      713,
+      1346
+    ],
+    "oneBedroomDiyRange": [
+      235,
+      469
+    ],
+    "twoBedroomMoverRange": [
+      1214,
+      2270
+    ],
+    "twoBedroomDiyRange": [
+      349,
+      664
+    ],
+    "climateWearNote": "The famous 'September 1st Allston Christmas' lease cycle, spiral Triple-Decker stairs, and Storrow Drive height limits.",
+    "businessDistricts": "Back Bay, South End, Beacon Hill, Allston/Brighton, Seaport, Cambridge",
+    "regulatoryNote": "City of Boston Moving Truck Permits ($65\u2013$110 posted 48 hrs prior) and strict avoid-Storrow-Drive routing."
+  },
+  {
+    "slug": "nashville-tn",
+    "city": "Nashville",
+    "state": "Tennessee",
+    "stateCode": "TN",
+    "region": "South",
+    "costMultiplier": 0.97,
+    "hourlyRange": [
+      121,
+      165
+    ],
+    "threeMoversHourlyRange": [
+      165,
+      223
+    ],
+    "oneBedroomMoverRange": [
+      524,
+      989
+    ],
+    "oneBedroomDiyRange": [
+      202,
+      404
+    ],
+    "twoBedroomMoverRange": [
+      892,
+      1668
+    ],
+    "twoBedroomDiyRange": [
+      301,
+      572
+    ],
+    "climateWearNote": "Booming Gulch and Midtown high-rises require strict 2- to 3-hour freight elevator windows and loading dock check-ins.",
+    "businessDistricts": "The Gulch, Germantown, East Nashville, Midtown, Sobro, 12 South",
+    "regulatoryNote": "Downtown high-rise managers enforce COI filings and charge fines for overstaying dock windows."
+  },
+  {
+    "slug": "detroit-mi",
+    "city": "Detroit",
+    "state": "Michigan",
+    "stateCode": "MI",
+    "region": "Midwest",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Converted industrial lofts and pre-war apartment buildings feature deep freight elevators and winter salt slush.",
+    "businessDistricts": "Midtown, Corktown, Downtown, Brush Park, Royal Oak, Ferndale",
+    "regulatoryNote": "Standard Michigan commercial liability and service elevator reservations in renovated downtown towers."
+  },
+  {
+    "slug": "portland-or",
+    "city": "Portland",
+    "state": "Oregon",
+    "stateCode": "OR",
+    "region": "West",
+    "costMultiplier": 1.14,
+    "hourlyRange": [
+      142,
+      194
+    ],
+    "threeMoversHourlyRange": [
+      194,
+      262
+    ],
+    "oneBedroomMoverRange": [
+      616,
+      1163
+    ],
+    "oneBedroomDiyRange": [
+      218,
+      436
+    ],
+    "twoBedroomMoverRange": [
+      1049,
+      1961
+    ],
+    "twoBedroomDiyRange": [
+      324,
+      617
+    ],
+    "climateWearNote": "Vintage fourplex walk-ups, narrow tree-lined streets, and rainy 9-month seasons require floor protection and stretch wrap.",
+    "businessDistricts": "Pearl District, Northwest/Nob Hill, Hawthorne, Alberta Arts, South Waterfront",
+    "regulatoryNote": "ODOT-regulated Oregon tariff rates regulate hourly local mover charges within metro boundaries."
+  },
+  {
+    "slug": "las-vegas-nv",
+    "city": "Las Vegas",
+    "state": "Nevada",
+    "stateCode": "NV",
+    "region": "West",
+    "costMultiplier": 1.04,
+    "hourlyRange": [
+      130,
+      177
+    ],
+    "threeMoversHourlyRange": [
+      177,
+      239
+    ],
+    "oneBedroomMoverRange": [
+      562,
+      1061
+    ],
+    "oneBedroomDiyRange": [
+      209,
+      417
+    ],
+    "twoBedroomMoverRange": [
+      957,
+      1789
+    ],
+    "twoBedroomDiyRange": [
+      310,
+      590
+    ],
+    "climateWearNote": "Gated 2- and 3-story stucco apartment complexes and extreme summer afternoon heat make 6am crew dispatches standard.",
+    "businessDistricts": "Summerlin, Henderson, Downtown Arts District, Spring Valley, Southwest",
+    "regulatoryNote": "Nevada Transportation Authority (NTA) certificated movers enforce regulated hourly tariff minimums."
+  },
+  {
+    "slug": "memphis-tn",
+    "city": "Memphis",
+    "state": "Tennessee",
+    "stateCode": "TN",
+    "region": "South",
+    "costMultiplier": 0.87,
+    "hourlyRange": [
+      109,
+      148
+    ],
+    "threeMoversHourlyRange": [
+      148,
+      200
+    ],
+    "oneBedroomMoverRange": [
+      470,
+      887
+    ],
+    "oneBedroomDiyRange": [
+      193,
+      386
+    ],
+    "twoBedroomMoverRange": [
+      800,
+      1496
+    ],
+    "twoBedroomDiyRange": [
+      287,
+      546
+    ],
+    "climateWearNote": "Low congestion and direct parking access make local apartment moves among the most affordable in major US metros.",
+    "businessDistricts": "Downtown South Main, Cooper-Young, Midtown, Mud Island, Germantown",
+    "regulatoryNote": "Affordable Mid-South hourly labor with 2-hour minimums on weekday moves."
+  },
+  {
+    "slug": "louisville-ky",
+    "city": "Louisville",
+    "state": "Kentucky",
+    "stateCode": "KY",
+    "region": "South",
+    "costMultiplier": 0.9,
+    "hourlyRange": [
+      112,
+      153
+    ],
+    "threeMoversHourlyRange": [
+      153,
+      207
+    ],
+    "oneBedroomMoverRange": [
+      486,
+      918
+    ],
+    "oneBedroomDiyRange": [
+      196,
+      392
+    ],
+    "twoBedroomMoverRange": [
+      828,
+      1548
+    ],
+    "twoBedroomDiyRange": [
+      291,
+      554
+    ],
+    "climateWearNote": "Historic Old Louisville Victorian third-floor apartments require extra stair carry time compared to East End complexes.",
+    "businessDistricts": "NuLu, Highlands, Old Louisville, Clifton, St. Matthews",
+    "regulatoryNote": "Kentucky household goods carrier certificate rules and standard 1-hour travel time."
+  },
+  {
+    "slug": "baltimore-md",
+    "city": "Baltimore",
+    "state": "Maryland",
+    "stateCode": "MD",
+    "region": "South",
+    "costMultiplier": 1.1,
+    "hourlyRange": [
+      138,
+      187
+    ],
+    "threeMoversHourlyRange": [
+      187,
+      253
+    ],
+    "oneBedroomMoverRange": [
+      594,
+      1122
+    ],
+    "oneBedroomDiyRange": [
+      214,
+      428
+    ],
+    "twoBedroomMoverRange": [
+      1012,
+      1892
+    ],
+    "twoBedroomDiyRange": [
+      319,
+      606
+    ],
+    "climateWearNote": "Brick rowhouse basement-to-third-floor stairs and harbor high-rise docks define city apartment moves.",
+    "businessDistricts": "Fells Point, Federal Hill, Canton, Mount Vernon, Harbor East, Hampden",
+    "regulatoryNote": "Baltimore City temporary 'No Parking' signs for narrow rowhouse blocks and waterfront tower COIs."
+  },
+  {
+    "slug": "milwaukee-wi",
+    "city": "Milwaukee",
+    "state": "Wisconsin",
+    "stateCode": "WI",
+    "region": "Midwest",
+    "costMultiplier": 0.98,
+    "hourlyRange": [
+      122,
+      167
+    ],
+    "threeMoversHourlyRange": [
+      167,
+      225
+    ],
+    "oneBedroomMoverRange": [
+      529,
+      1000
+    ],
+    "oneBedroomDiyRange": [
+      203,
+      406
+    ],
+    "twoBedroomMoverRange": [
+      902,
+      1686
+    ],
+    "twoBedroomDiyRange": [
+      302,
+      575
+    ],
+    "climateWearNote": "Historic cream-city brick walk-ups and converted Third Ward warehouse lofts see peak May\u2013August lease turnover.",
+    "businessDistricts": "Historic Third Ward, Lower East Side, Walker's Point, Bay View, Wauwatosa",
+    "regulatoryNote": "City snow-emergency parking rules in winter and freight elevator bookings in Third Ward lofts."
+  },
+  {
+    "slug": "albuquerque-nm",
+    "city": "Albuquerque",
+    "state": "New Mexico",
+    "stateCode": "NM",
+    "region": "West",
+    "costMultiplier": 0.9,
+    "hourlyRange": [
+      112,
+      153
+    ],
+    "threeMoversHourlyRange": [
+      153,
+      207
+    ],
+    "oneBedroomMoverRange": [
+      486,
+      918
+    ],
+    "oneBedroomDiyRange": [
+      196,
+      392
+    ],
+    "twoBedroomMoverRange": [
+      828,
+      1548
+    ],
+    "twoBedroomDiyRange": [
+      291,
+      554
+    ],
+    "climateWearNote": "Two- and three-story adobe/stucco garden complexes with open exterior stairs allow rapid box and furniture loading.",
+    "businessDistricts": "Nob Hill, Downtown, Northeast Heights, Uptown, Westside",
+    "regulatoryNote": "PRC-regulated New Mexico mover tariffs and low parking overhead."
+  },
+  {
+    "slug": "tucson-az",
+    "city": "Tucson",
+    "state": "Arizona",
+    "stateCode": "AZ",
+    "region": "West",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "August University of Arizona student move-in waves and triple-digit heat reward early-morning weekday bookings.",
+    "businessDistricts": "4th Avenue/University, Downtown, Sam Hughes, Catalina Foothills, Oro Valley",
+    "regulatoryNote": "Early 6am summer start windows and shaded truck staging protect wood and electronics."
+  },
+  {
+    "slug": "fresno-ca",
+    "city": "Fresno",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.02,
+    "hourlyRange": [
+      128,
+      173
+    ],
+    "threeMoversHourlyRange": [
+      173,
+      235
+    ],
+    "oneBedroomMoverRange": [
+      551,
+      1040
+    ],
+    "oneBedroomDiyRange": [
+      207,
+      414
+    ],
+    "twoBedroomMoverRange": [
+      938,
+      1754
+    ],
+    "twoBedroomDiyRange": [
+      308,
+      585
+    ],
+    "climateWearNote": "Garden-style apartments with accessible carports keep carry distances short, though summer Valley heat demands hydration pauses.",
+    "businessDistricts": "Tower District, Woodward Park, Fig Garden, North Fresno, Clovis",
+    "regulatoryNote": "California BHGS licensing and Double Drive Time rules apply to local hourly crews."
+  },
+  {
+    "slug": "sacramento-ca",
+    "city": "Sacramento",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.15,
+    "hourlyRange": [
+      144,
+      195
+    ],
+    "threeMoversHourlyRange": [
+      195,
+      264
+    ],
+    "oneBedroomMoverRange": [
+      621,
+      1173
+    ],
+    "oneBedroomDiyRange": [
+      219,
+      438
+    ],
+    "twoBedroomMoverRange": [
+      1058,
+      1978
+    ],
+    "twoBedroomDiyRange": [
+      326,
+      619
+    ],
+    "climateWearNote": "Midtown tree-lined streets with 2nd-floor vintage fourplexes require municipal parking coordination for 26-ft trucks.",
+    "businessDistricts": "Midtown, Downtown Grid, East Sacramento, Land Park, Natomas",
+    "regulatoryNote": "California BHGS T-permit movers with regulated Double Drive Time and optional city meter reservations."
+  },
+  {
+    "slug": "mesa-az",
+    "city": "Mesa",
+    "state": "Arizona",
+    "stateCode": "AZ",
+    "region": "West",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Wide suburban apartment driveways and ground/2nd-floor access keep crew hours on the low end of national averages.",
+    "businessDistricts": "Downtown Mesa, Fiesta District, Eastmark, Dobson Ranch, Red Mountain",
+    "regulatoryNote": "Standard Arizona mover insurance and gate-code coordination for HOA/gated communities."
+  },
+  {
+    "slug": "kansas-city-mo",
+    "city": "Kansas City",
+    "state": "Missouri",
+    "stateCode": "MO",
+    "region": "Midwest",
+    "costMultiplier": 0.94,
+    "hourlyRange": [
+      118,
+      160
+    ],
+    "threeMoversHourlyRange": [
+      160,
+      216
+    ],
+    "oneBedroomMoverRange": [
+      508,
+      959
+    ],
+    "oneBedroomDiyRange": [
+      199,
+      399
+    ],
+    "twoBedroomMoverRange": [
+      865,
+      1617
+    ],
+    "twoBedroomDiyRange": [
+      297,
+      564
+    ],
+    "climateWearNote": "Converted garment-district lofts and Plaza mid-rises combine freight elevators with classic brick walk-up flats.",
+    "businessDistricts": "River Market, Crossroads, Country Club Plaza, Westport, Overland Park",
+    "regulatoryNote": "Bi-state MO/KS operating authority needed for moves crossing State Line Road."
+  },
+  {
+    "slug": "atlanta-ga",
+    "city": "Atlanta",
+    "state": "Georgia",
+    "stateCode": "GA",
+    "region": "South",
+    "costMultiplier": 1.01,
+    "hourlyRange": [
+      126,
+      172
+    ],
+    "threeMoversHourlyRange": [
+      172,
+      232
+    ],
+    "oneBedroomMoverRange": [
+      545,
+      1030
+    ],
+    "oneBedroomDiyRange": [
+      206,
+      412
+    ],
+    "twoBedroomMoverRange": [
+      929,
+      1737
+    ],
+    "twoBedroomDiyRange": [
+      306,
+      583
+    ],
+    "climateWearNote": "Massive 5-story wrap apartment decks in Midtown/Buckhead often require walking 150+ feet from the loading bay to the unit.",
+    "businessDistricts": "Midtown, Buckhead, Old Fourth Ward, Inman Park, Virginia-Highland, Sandy Springs",
+    "regulatoryNote": "Georgia DPS Maximum Rate Tariff rules and strict high-rise COI + elevator deposit policies."
+  },
+  {
+    "slug": "omaha-ne",
+    "city": "Omaha",
+    "state": "Nebraska",
+    "stateCode": "NE",
+    "region": "Midwest",
+    "costMultiplier": 0.91,
+    "hourlyRange": [
+      114,
+      155
+    ],
+    "threeMoversHourlyRange": [
+      155,
+      209
+    ],
+    "oneBedroomMoverRange": [
+      491,
+      928
+    ],
+    "oneBedroomDiyRange": [
+      197,
+      393
+    ],
+    "twoBedroomMoverRange": [
+      837,
+      1565
+    ],
+    "twoBedroomDiyRange": [
+      293,
+      557
+    ],
+    "climateWearNote": "Brick Old Market lofts and West Omaha garden complexes offer smooth loading except during winter ice storms.",
+    "businessDistricts": "Old Market, Blackstone, Aksarben, Benson, Dundee, West Omaha",
+    "regulatoryNote": "Nebraska PSC-licensed household goods carriers with transparent 2-hour weekday minimums."
+  },
+  {
+    "slug": "colorado-springs-co",
+    "city": "Colorado Springs",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "region": "West",
+    "costMultiplier": 1.0,
+    "hourlyRange": [
+      125,
+      170
+    ],
+    "threeMoversHourlyRange": [
+      170,
+      230
+    ],
+    "oneBedroomMoverRange": [
+      540,
+      1020
+    ],
+    "oneBedroomDiyRange": [
+      205,
+      410
+    ],
+    "twoBedroomMoverRange": [
+      920,
+      1720
+    ],
+    "twoBedroomDiyRange": [
+      305,
+      580
+    ],
+    "climateWearNote": "High military PCS turnover near Fort Carson/Peterson and steep foothill driveways shape summer apartment rates.",
+    "businessDistricts": "Downtown, Old Colorado City, Briargate, Manitou Border, Interquest",
+    "regulatoryNote": "Colorado PUC mover permit verification and DITY/PPM military weight-ticket support."
+  },
+  {
+    "slug": "raleigh-nc",
+    "city": "Raleigh",
+    "state": "North Carolina",
+    "stateCode": "NC",
+    "region": "South",
+    "costMultiplier": 0.97,
+    "hourlyRange": [
+      121,
+      165
+    ],
+    "threeMoversHourlyRange": [
+      165,
+      223
+    ],
+    "oneBedroomMoverRange": [
+      524,
+      989
+    ],
+    "oneBedroomDiyRange": [
+      202,
+      404
+    ],
+    "twoBedroomMoverRange": [
+      892,
+      1668
+    ],
+    "twoBedroomDiyRange": [
+      301,
+      572
+    ],
+    "climateWearNote": "Fast-growing Glenwood South and North Hills mid-rises require reserved loading dock slots and long-corridor dollies.",
+    "businessDistricts": "Glenwood South, Downtown Warehouse District, North Hills, Cameron Village, Cary",
+    "regulatoryNote": "North Carolina Utilities Commission (NCUC) tariff protections and standard building COI rules."
+  },
+  {
+    "slug": "miami-fl",
+    "city": "Miami",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 1.09,
+    "hourlyRange": [
+      136,
+      185
+    ],
+    "threeMoversHourlyRange": [
+      185,
+      251
+    ],
+    "oneBedroomMoverRange": [
+      589,
+      1112
+    ],
+    "oneBedroomDiyRange": [
+      213,
+      427
+    ],
+    "twoBedroomMoverRange": [
+      1003,
+      1875
+    ],
+    "twoBedroomDiyRange": [
+      317,
+      603
+    ],
+    "climateWearNote": "Brickell and Edgewater luxury towers enforce strict $2M COI, $500 refundable elevator deposits, and 9am\u20134pm weekday-only moves.",
+    "businessDistricts": "Brickell, Wynwood, Edgewater, South Beach, Coral Gables, Coconut Grove",
+    "regulatoryNote": "Miami-Dade Consumer Protection registration plus mandatory condo HOA move-in applications 7\u201314 days prior."
+  },
+  {
+    "slug": "virginia-beach-va",
+    "city": "Virginia Beach",
+    "state": "Virginia",
+    "stateCode": "VA",
+    "region": "South",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Coastal apartment complexes and military PCS schedules drive peak May\u2013August weekend demand.",
+    "businessDistricts": "Town Center, Oceanfront, Chic's Beach, Hilltop, Red Mill",
+    "regulatoryNote": "Virginia DMV HHG certificate rules and DITY certified cat-scale weight tickets for military renters."
+  },
+  {
+    "slug": "oakland-ca",
+    "city": "Oakland",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.29,
+    "hourlyRange": [
+      161,
+      219
+    ],
+    "threeMoversHourlyRange": [
+      219,
+      297
+    ],
+    "oneBedroomMoverRange": [
+      697,
+      1316
+    ],
+    "oneBedroomDiyRange": [
+      232,
+      464
+    ],
+    "twoBedroomMoverRange": [
+      1187,
+      2219
+    ],
+    "twoBedroomDiyRange": [
+      345,
+      656
+    ],
+    "climateWearNote": "Lake Merritt and Uptown high-rises plus hillside duplex stairs reflect Bay Area wage and California DDT pricing.",
+    "businessDistricts": "Uptown, Lake Merritt, Rockridge, Temescal, Jack London Square, Adams Point",
+    "regulatoryNote": "California BHGS Double Drive Time and Oakland street meter hooding for large moving trucks."
+  },
+  {
+    "slug": "minneapolis-mn",
+    "city": "Minneapolis",
+    "state": "Minnesota",
+    "stateCode": "MN",
+    "region": "Midwest",
+    "costMultiplier": 1.11,
+    "hourlyRange": [
+      139,
+      189
+    ],
+    "threeMoversHourlyRange": [
+      189,
+      255
+    ],
+    "oneBedroomMoverRange": [
+      599,
+      1132
+    ],
+    "oneBedroomDiyRange": [
+      215,
+      430
+    ],
+    "twoBedroomMoverRange": [
+      1021,
+      1909
+    ],
+    "twoBedroomDiyRange": [
+      320,
+      609
+    ],
+    "climateWearNote": "Sub-zero winter moves require neoprene floor runners, salt-protected ramps, and heated loading docks in North Loop towers.",
+    "businessDistricts": "North Loop, Uptown, Northeast, Loring Park, Dinkytown, Mill District",
+    "regulatoryNote": "Winter snow-emergency parking restrictions can block curbside truck staging overnight."
+  },
+  {
+    "slug": "tulsa-ok",
+    "city": "Tulsa",
+    "state": "Oklahoma",
+    "stateCode": "OK",
+    "region": "South",
+    "costMultiplier": 0.87,
+    "hourlyRange": [
+      109,
+      148
+    ],
+    "threeMoversHourlyRange": [
+      148,
+      200
+    ],
+    "oneBedroomMoverRange": [
+      470,
+      887
+    ],
+    "oneBedroomDiyRange": [
+      193,
+      386
+    ],
+    "twoBedroomMoverRange": [
+      800,
+      1496
+    ],
+    "twoBedroomDiyRange": [
+      287,
+      546
+    ],
+    "climateWearNote": "Easy surface parking and low traffic keep local 1- and 2-bedroom apartment labor bills under the national average.",
+    "businessDistricts": "Blue Dome, Cherry Street, Brookside, Brady Arts, South Tulsa",
+    "regulatoryNote": "Oklahoma Corporation Commission household goods rules and simple 2-hour local minimums."
+  },
+  {
+    "slug": "arlington-tx",
+    "city": "Arlington",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.96,
+    "hourlyRange": [
+      120,
+      163
+    ],
+    "threeMoversHourlyRange": [
+      163,
+      221
+    ],
+    "oneBedroomMoverRange": [
+      518,
+      979
+    ],
+    "oneBedroomDiyRange": [
+      201,
+      403
+    ],
+    "twoBedroomMoverRange": [
+      883,
+      1651
+    ],
+    "twoBedroomDiyRange": [
+      300,
+      570
+    ],
+    "climateWearNote": "Central DFW location between Dallas and Fort Worth means watch out for I-30 travel time charges on cross-metro hops.",
+    "businessDistricts": "Downtown/UTA, Entertainment District, North Arlington, Viridian",
+    "regulatoryNote": "TxDMV licensed movers typically charge a flat 1-hour DFW travel fee."
+  },
+  {
+    "slug": "new-orleans-la",
+    "city": "New Orleans",
+    "state": "Louisiana",
+    "stateCode": "LA",
+    "region": "South",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Shotgun double apartments, narrow French Quarter balconies, and sudden downpours require experienced local crews.",
+    "businessDistricts": "Warehouse District, Lower Garden District, Marigny, Mid-City, Uptown",
+    "regulatoryNote": "Louisiana Public Service Commission (LPSC) tariff rules and French Quarter truck size restrictions."
+  },
+  {
+    "slug": "tampa-fl",
+    "city": "Tampa",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 0.97,
+    "hourlyRange": [
+      121,
+      165
+    ],
+    "threeMoversHourlyRange": [
+      165,
+      223
+    ],
+    "oneBedroomMoverRange": [
+      524,
+      989
+    ],
+    "oneBedroomDiyRange": [
+      202,
+      404
+    ],
+    "twoBedroomMoverRange": [
+      892,
+      1668
+    ],
+    "twoBedroomDiyRange": [
+      301,
+      572
+    ],
+    "climateWearNote": "Channelside and Hyde Park mid-rises require freight elevator reservations and humidity-safe mattress/sofa wrapping.",
+    "businessDistricts": "Channelside/Water Street, Hyde Park, SoHo, Seminole Heights, Westshore",
+    "regulatoryNote": "Hillsborough County / Florida IM mover registration and high-rise COI verification."
+  },
+  {
+    "slug": "honolulu-hi",
+    "city": "Honolulu",
+    "state": "Hawaii",
+    "stateCode": "HI",
+    "region": "West",
+    "costMultiplier": 1.3,
+    "hourlyRange": [
+      162,
+      221
+    ],
+    "threeMoversHourlyRange": [
+      221,
+      299
+    ],
+    "oneBedroomMoverRange": [
+      702,
+      1326
+    ],
+    "oneBedroomDiyRange": [
+      233,
+      465
+    ],
+    "twoBedroomMoverRange": [
+      1196,
+      2236
+    ],
+    "twoBedroomDiyRange": [
+      346,
+      658
+    ],
+    "climateWearNote": "High-rise lanais, tight Kakaako/Waikiki loading bays, and island fuel/labor overhead push local hourly rates up 30%.",
+    "businessDistricts": "Kakaako, Ala Moana, Waikiki, Makiki, Downtown Honolulu, Manoa",
+    "regulatoryNote": "Hawaii PUC regulated carriers and strict AOAO condo resident manager elevator bookings."
+  },
+  {
+    "slug": "anaheim-ca",
+    "city": "Anaheim",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.19,
+    "hourlyRange": [
+      149,
+      202
+    ],
+    "threeMoversHourlyRange": [
+      202,
+      274
+    ],
+    "oneBedroomMoverRange": [
+      643,
+      1214
+    ],
+    "oneBedroomDiyRange": [
+      223,
+      445
+    ],
+    "twoBedroomMoverRange": [
+      1095,
+      2047
+    ],
+    "twoBedroomDiyRange": [
+      331,
+      630
+    ],
+    "climateWearNote": "Platinum Triangle podium apartments feature long interior garage-to-elevator corridors requiring 4-wheel speed carts.",
+    "businessDistricts": "Platinum Triangle, Anaheim Colony, Canyon District, CtrCity",
+    "regulatoryNote": "California BHGS rules and Double Drive Time across Orange County freeways."
+  },
+  {
+    "slug": "aurora-co",
+    "city": "Aurora",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "region": "West",
+    "costMultiplier": 1.03,
+    "hourlyRange": [
+      129,
+      175
+    ],
+    "threeMoversHourlyRange": [
+      175,
+      237
+    ],
+    "oneBedroomMoverRange": [
+      556,
+      1051
+    ],
+    "oneBedroomDiyRange": [
+      208,
+      416
+    ],
+    "twoBedroomMoverRange": [
+      948,
+      1772
+    ],
+    "twoBedroomDiyRange": [
+      309,
+      588
+    ],
+    "climateWearNote": "Three-story garden walk-ups around Fitzsimons and Southlands offer wide parking lots but frequent 2nd/3rd-floor stairs.",
+    "businessDistricts": "Fitzsimons, Stanley Marketplace, Southlands, City Center",
+    "regulatoryNote": "Colorado PUC permit rules and winter stair de-icing precautions."
+  },
+  {
+    "slug": "santa-ana-ca",
+    "city": "Santa Ana",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.18,
+    "hourlyRange": [
+      148,
+      201
+    ],
+    "threeMoversHourlyRange": [
+      201,
+      271
+    ],
+    "oneBedroomMoverRange": [
+      637,
+      1204
+    ],
+    "oneBedroomDiyRange": [
+      222,
+      443
+    ],
+    "twoBedroomMoverRange": [
+      1086,
+      2030
+    ],
+    "twoBedroomDiyRange": [
+      330,
+      627
+    ],
+    "climateWearNote": "Dense courtyard apartments and mid-rise lofts require street parking coordination and California DDT billing.",
+    "businessDistricts": "Downtown Artists Village, South Coast Metro, Floral Park, French Park",
+    "regulatoryNote": "California BHGS licensed movers and HOA elevator pad requirements."
+  },
+  {
+    "slug": "st-louis-mo",
+    "city": "St. Louis",
+    "state": "Missouri",
+    "stateCode": "MO",
+    "region": "Midwest",
+    "costMultiplier": 0.94,
+    "hourlyRange": [
+      118,
+      160
+    ],
+    "threeMoversHourlyRange": [
+      160,
+      216
+    ],
+    "oneBedroomMoverRange": [
+      508,
+      959
+    ],
+    "oneBedroomDiyRange": [
+      199,
+      399
+    ],
+    "twoBedroomMoverRange": [
+      865,
+      1617
+    ],
+    "twoBedroomDiyRange": [
+      297,
+      564
+    ],
+    "climateWearNote": "Classic red-brick Central West End and Soulard walk-ups feature high ceilings and deep 2nd/3rd-floor staircases.",
+    "businessDistricts": "Central West End, Soulard, Downtown Loft District, Tower Grove, Clayton",
+    "regulatoryNote": "MoDOT household goods authority and historic stairwell furniture protection."
+  },
+  {
+    "slug": "pittsburgh-pa",
+    "city": "Pittsburgh",
+    "state": "Pennsylvania",
+    "stateCode": "PA",
+    "region": "Northeast",
+    "costMultiplier": 1.03,
+    "hourlyRange": [
+      129,
+      175
+    ],
+    "threeMoversHourlyRange": [
+      175,
+      237
+    ],
+    "oneBedroomMoverRange": [
+      556,
+      1051
+    ],
+    "oneBedroomDiyRange": [
+      208,
+      416
+    ],
+    "twoBedroomMoverRange": [
+      948,
+      1772
+    ],
+    "twoBedroomDiyRange": [
+      309,
+      588
+    ],
+    "climateWearNote": "Steep hillside streets, porch step entries, and narrow rowhouse doors make lifting straps and furniture disassembly vital.",
+    "businessDistricts": "Shadyside, Lawrenceville, Squirrel Hill, Strip District, South Side, Oakland",
+    "regulatoryNote": "PA PUC tariff rates and city street parking variances for steep narrow blocks."
+  },
+  {
+    "slug": "corpus-christi-tx",
+    "city": "Corpus Christi",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.88,
+    "hourlyRange": [
+      110,
+      150
+    ],
+    "threeMoversHourlyRange": [
+      150,
+      202
+    ],
+    "oneBedroomMoverRange": [
+      475,
+      898
+    ],
+    "oneBedroomDiyRange": [
+      194,
+      388
+    ],
+    "twoBedroomMoverRange": [
+      810,
+      1514
+    ],
+    "twoBedroomDiyRange": [
+      289,
+      549
+    ],
+    "climateWearNote": "Coastal breeze and salt air make stretch-wrapping upholstered sofas and mattresses essential even on short moves.",
+    "businessDistricts": "Downtown Marina, Southside, Padre Island, Calallen",
+    "regulatoryNote": "TxDMV licensing and low regional hourly labor rates."
+  },
+  {
+    "slug": "riverside-ca",
+    "city": "Riverside",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.09,
+    "hourlyRange": [
+      136,
+      185
+    ],
+    "threeMoversHourlyRange": [
+      185,
+      251
+    ],
+    "oneBedroomMoverRange": [
+      589,
+      1112
+    ],
+    "oneBedroomDiyRange": [
+      213,
+      427
+    ],
+    "twoBedroomMoverRange": [
+      1003,
+      1875
+    ],
+    "twoBedroomDiyRange": [
+      317,
+      603
+    ],
+    "climateWearNote": "Inland Empire garden apartments offer generous truck access, though moves to LA/OC trigger highway Double Drive Time.",
+    "businessDistricts": "Downtown Riverside, Canyon Crest, University/UCR, Orangecrest",
+    "regulatoryNote": "California BHGS regulation and summer morning heat scheduling."
+  },
+  {
+    "slug": "cincinnati-oh",
+    "city": "Cincinnati",
+    "state": "Ohio",
+    "stateCode": "OH",
+    "region": "Midwest",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Over-the-Rhine Italianate walk-ups have narrow 19th-century turns that often require splitting queen box springs.",
+    "businessDistricts": "Over-the-Rhine, The Banks, Hyde Park, Oakley, Mt. Adams, Clifton",
+    "regulatoryNote": "PUCO registration and bi-state KY/OH bridge mileage rules."
+  },
+  {
+    "slug": "lexington-ky",
+    "city": "Lexington",
+    "state": "Kentucky",
+    "stateCode": "KY",
+    "region": "South",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "August UK student turnover and accessible suburban complexes make mid-month weekday moves 20% cheaper.",
+    "businessDistricts": "Downtown, Chevy Chase, Distillery District, Hamburg, Beaumont",
+    "regulatoryNote": "Kentucky household goods carrier rules and standard 2-hour minimums."
+  },
+  {
+    "slug": "anchorage-ak",
+    "city": "Anchorage",
+    "state": "Alaska",
+    "stateCode": "AK",
+    "region": "West",
+    "costMultiplier": 1.24,
+    "hourlyRange": [
+      155,
+      211
+    ],
+    "threeMoversHourlyRange": [
+      211,
+      285
+    ],
+    "oneBedroomMoverRange": [
+      670,
+      1265
+    ],
+    "oneBedroomDiyRange": [
+      227,
+      454
+    ],
+    "twoBedroomMoverRange": [
+      1141,
+      2133
+    ],
+    "twoBedroomDiyRange": [
+      338,
+      643
+    ],
+    "climateWearNote": "Sub-freezing winter stairs, ice cleats, and higher Alaska labor wages add 20%\u201325% over Lower-48 baselines.",
+    "businessDistricts": "Downtown, Midtown, South Addition, Turnagain, Spenard",
+    "regulatoryNote": "Winter daylight limits and insulated truck blanket wrapping for electronics."
+  },
+  {
+    "slug": "stockton-ca",
+    "city": "Stockton",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.05,
+    "hourlyRange": [
+      131,
+      178
+    ],
+    "threeMoversHourlyRange": [
+      178,
+      242
+    ],
+    "oneBedroomMoverRange": [
+      567,
+      1071
+    ],
+    "oneBedroomDiyRange": [
+      210,
+      419
+    ],
+    "twoBedroomMoverRange": [
+      966,
+      1806
+    ],
+    "twoBedroomDiyRange": [
+      312,
+      593
+    ],
+    "climateWearNote": "Low-rise garden complexes allow direct truck backing, keeping California hourly minimums reasonable.",
+    "businessDistricts": "Miracle Mile, Brookside, Lincoln Village, Downtown Waterfront",
+    "regulatoryNote": "California BHGS T-permit rules and Double Drive Time."
+  },
+  {
+    "slug": "st-paul-mn",
+    "city": "St. Paul",
+    "state": "Minnesota",
+    "stateCode": "MN",
+    "region": "Midwest",
+    "costMultiplier": 1.09,
+    "hourlyRange": [
+      136,
+      185
+    ],
+    "threeMoversHourlyRange": [
+      185,
+      251
+    ],
+    "oneBedroomMoverRange": [
+      589,
+      1112
+    ],
+    "oneBedroomDiyRange": [
+      213,
+      427
+    ],
+    "twoBedroomMoverRange": [
+      1003,
+      1875
+    ],
+    "twoBedroomDiyRange": [
+      317,
+      603
+    ],
+    "climateWearNote": "Historic Summit/Grand Avenue brownstone walk-ups and snow-emergency street rules require careful timing.",
+    "businessDistricts": "Cathedral Hill, Grand Avenue, Lowertown, Highland Park, Mac-Groveland",
+    "regulatoryNote": "Twin Cities winter parking bans and pre-war stairwell padding."
+  },
+  {
+    "slug": "newark-nj",
+    "city": "Newark",
+    "state": "New Jersey",
+    "stateCode": "NJ",
+    "region": "Northeast",
+    "costMultiplier": 1.24,
+    "hourlyRange": [
+      155,
+      211
+    ],
+    "threeMoversHourlyRange": [
+      211,
+      285
+    ],
+    "oneBedroomMoverRange": [
+      670,
+      1265
+    ],
+    "oneBedroomDiyRange": [
+      227,
+      454
+    ],
+    "twoBedroomMoverRange": [
+      1141,
+      2133
+    ],
+    "twoBedroomDiyRange": [
+      338,
+      643
+    ],
+    "climateWearNote": "Ironbound walk-ups and downtown commuter towers mirror NYC-metro labor costs and COI insurance standards.",
+    "businessDistricts": "Downtown, Ironbound, University Heights, Forest Hill",
+    "regulatoryNote": "NJ Division of Consumer Affairs Public Movers license and $2M high-rise COI."
+  },
+  {
+    "slug": "greensboro-nc",
+    "city": "Greensboro",
+    "state": "North Carolina",
+    "stateCode": "NC",
+    "region": "South",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "Breezeway garden apartments and NCUC tariff rates keep 1- and 2-bedroom moves transparent and budget-friendly.",
+    "businessDistricts": "Downtown Elm St, Lindley Park, Friendly Center, Westerwood",
+    "regulatoryNote": "North Carolina Utilities Commission Maximum Rate Tariff compliance."
+  },
+  {
+    "slug": "buffalo-ny",
+    "city": "Buffalo",
+    "state": "New York",
+    "stateCode": "NY",
+    "region": "Northeast",
+    "costMultiplier": 1.04,
+    "hourlyRange": [
+      130,
+      177
+    ],
+    "threeMoversHourlyRange": [
+      177,
+      239
+    ],
+    "oneBedroomMoverRange": [
+      562,
+      1061
+    ],
+    "oneBedroomDiyRange": [
+      209,
+      417
+    ],
+    "twoBedroomMoverRange": [
+      957,
+      1789
+    ],
+    "twoBedroomDiyRange": [
+      310,
+      590
+    ],
+    "climateWearNote": "Elmwood Village double-decker flats and heavy lake-effect snow seasons demand enclosed ramps and floor mats.",
+    "businessDistricts": "Elmwood Village, Allentown, North Buffalo/Hertel, Canalside",
+    "regulatoryNote": "NYSDOT licensed movers and winter storm rescheduling clauses."
+  },
+  {
+    "slug": "plano-tx",
+    "city": "Plano",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 1.0,
+    "hourlyRange": [
+      125,
+      170
+    ],
+    "threeMoversHourlyRange": [
+      170,
+      230
+    ],
+    "oneBedroomMoverRange": [
+      540,
+      1020
+    ],
+    "oneBedroomDiyRange": [
+      205,
+      410
+    ],
+    "twoBedroomMoverRange": [
+      920,
+      1720
+    ],
+    "twoBedroomDiyRange": [
+      305,
+      580
+    ],
+    "climateWearNote": "Legacy West luxury mid-rises feature long interior garage corridors and mandatory freight elevator reservations.",
+    "businessDistricts": "Legacy West, Downtown Plano Arts, Shops at Legacy, Granite Park",
+    "regulatoryNote": "Property management COI ($1M+) and reserved 3-hour loading dock windows."
+  },
+  {
+    "slug": "lincoln-ne",
+    "city": "Lincoln",
+    "state": "Nebraska",
+    "stateCode": "NE",
+    "region": "Midwest",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "Haymarket lofts and UNL campus apartments see sharp May and August demand spikes.",
+    "businessDistricts": "Historic Haymarket, Near South, Telegraph District, Fallbrook",
+    "regulatoryNote": "Nebraska PSC regulated mover rates and low weekday minimums."
+  },
+  {
+    "slug": "orlando-fl",
+    "city": "Orlando",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Three- and four-story elevator/breezeway apartments and daily summer rain showers call for shrink-wrapped boxes.",
+    "businessDistricts": "Thornton Park, Lake Eola/Downtown, Baldwin Park, Mills 50, Lake Nona",
+    "regulatoryNote": "Florida IM registration and downtown high-rise dock bookings."
+  },
+  {
+    "slug": "irvine-ca",
+    "city": "Irvine",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.23,
+    "hourlyRange": [
+      154,
+      209
+    ],
+    "threeMoversHourlyRange": [
+      209,
+      283
+    ],
+    "oneBedroomMoverRange": [
+      664,
+      1255
+    ],
+    "oneBedroomDiyRange": [
+      226,
+      452
+    ],
+    "twoBedroomMoverRange": [
+      1132,
+      2116
+    ],
+    "twoBedroomDiyRange": [
+      337,
+      640
+    ],
+    "climateWearNote": "Master-planned Irvine Company apartment communities enforce strict move-in hours, dock paths, and COI rules.",
+    "businessDistricts": "Irvine Spectrum, Woodbridge, University Town Center, Business Complex",
+    "regulatoryNote": "Irvine Company community move rules + California Double Drive Time."
+  },
+  {
+    "slug": "toledo-oh",
+    "city": "Toledo",
+    "state": "Ohio",
+    "stateCode": "OH",
+    "region": "Midwest",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "Affordable Midwest hourly rates and easy parking make hiring a 2-person crew competitive with DIY rentals.",
+    "businessDistricts": "Downtown Warehouse District, Old West End, Ottawa Hills, Perrysburg",
+    "regulatoryNote": "PUCO Ohio household goods carrier registration."
+  },
+  {
+    "slug": "jersey-city-nj",
+    "city": "Jersey City",
+    "state": "New Jersey",
+    "stateCode": "NJ",
+    "region": "Northeast",
+    "costMultiplier": 1.3,
+    "hourlyRange": [
+      162,
+      221
+    ],
+    "threeMoversHourlyRange": [
+      221,
+      299
+    ],
+    "oneBedroomMoverRange": [
+      702,
+      1326
+    ],
+    "oneBedroomDiyRange": [
+      233,
+      465
+    ],
+    "twoBedroomMoverRange": [
+      1196,
+      2236
+    ],
+    "twoBedroomDiyRange": [
+      346,
+      658
+    ],
+    "climateWearNote": "Newport and Exchange Place glass towers require strict $2M\u2013$5M COIs, while Historic Downtown brownstones have steep stairs.",
+    "businessDistricts": "Downtown/Grove St, Paulus Hook, Newport, Journal Square, The Heights",
+    "regulatoryNote": "Jersey City Parking Authority 'No Parking' signs posted 48 hrs ahead + tower COI."
+  },
+  {
+    "slug": "chula-vista-ca",
+    "city": "Chula Vista",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.15,
+    "hourlyRange": [
+      144,
+      195
+    ],
+    "threeMoversHourlyRange": [
+      195,
+      264
+    ],
+    "oneBedroomMoverRange": [
+      621,
+      1173
+    ],
+    "oneBedroomDiyRange": [
+      219,
+      438
+    ],
+    "twoBedroomMoverRange": [
+      1058,
+      1978
+    ],
+    "twoBedroomDiyRange": [
+      326,
+      619
+    ],
+    "climateWearNote": "Eastlake and Otay Ranch townhome-style apartments often have internal garage-to-living-room stairs.",
+    "businessDistricts": "Eastlake, Otay Ranch, Third Avenue Village, Marina District",
+    "regulatoryNote": "California BHGS licensing and San Diego metro Double Drive Time."
+  },
+  {
+    "slug": "durham-nc",
+    "city": "Durham",
+    "state": "North Carolina",
+    "stateCode": "NC",
+    "region": "South",
+    "costMultiplier": 0.97,
+    "hourlyRange": [
+      121,
+      165
+    ],
+    "threeMoversHourlyRange": [
+      165,
+      223
+    ],
+    "oneBedroomMoverRange": [
+      524,
+      989
+    ],
+    "oneBedroomDiyRange": [
+      202,
+      404
+    ],
+    "twoBedroomMoverRange": [
+      892,
+      1668
+    ],
+    "twoBedroomDiyRange": [
+      301,
+      572
+    ],
+    "climateWearNote": "Converted tobacco-warehouse lofts and Research Triangle mid-rises feature long freight elevator corridors.",
+    "businessDistricts": "American Tobacco District, Brightleaf, Ninth Street, Southpoint, Trinity Park",
+    "regulatoryNote": "North Carolina NCUC Maximum Rate Tariff and loft freight elevator booking."
+  },
+  {
+    "slug": "fort-wayne-in",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "stateCode": "IN",
+    "region": "Midwest",
+    "costMultiplier": 0.88,
+    "hourlyRange": [
+      110,
+      150
+    ],
+    "threeMoversHourlyRange": [
+      150,
+      202
+    ],
+    "oneBedroomMoverRange": [
+      475,
+      898
+    ],
+    "oneBedroomDiyRange": [
+      194,
+      388
+    ],
+    "twoBedroomMoverRange": [
+      810,
+      1514
+    ],
+    "twoBedroomDiyRange": [
+      289,
+      549
+    ],
+    "climateWearNote": "Low hourly labor rates and short drive times make local apartment relocations fast and economical.",
+    "businessDistricts": "Downtown, West Central, Covington, Dupont Corridor",
+    "regulatoryNote": "Standard Indiana commercial mover insurance and 2-hour minimums."
+  },
+  {
+    "slug": "st-petersburg-fl",
+    "city": "St. Petersburg",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 0.96,
+    "hourlyRange": [
+      120,
+      163
+    ],
+    "threeMoversHourlyRange": [
+      163,
+      221
+    ],
+    "oneBedroomMoverRange": [
+      518,
+      979
+    ],
+    "oneBedroomDiyRange": [
+      201,
+      403
+    ],
+    "twoBedroomMoverRange": [
+      883,
+      1651
+    ],
+    "twoBedroomDiyRange": [
+      300,
+      570
+    ],
+    "climateWearNote": "Downtown Central Ave high-rises and historic Old Northeast bungalow apartments require humidity and rain protection.",
+    "businessDistricts": "Downtown Waterfront, Grand Central, Old Northeast, Edge District, Kenwood",
+    "regulatoryNote": "Pinellas County / Florida IM mover registration and condo elevator reservations."
+  },
+  {
+    "slug": "laredo-tx",
+    "city": "Laredo",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.85,
+    "hourlyRange": [
+      106,
+      144
+    ],
+    "threeMoversHourlyRange": [
+      144,
+      196
+    ],
+    "oneBedroomMoverRange": [
+      459,
+      867
+    ],
+    "oneBedroomDiyRange": [
+      191,
+      382
+    ],
+    "twoBedroomMoverRange": [
+      782,
+      1462
+    ],
+    "twoBedroomDiyRange": [
+      284,
+      541
+    ],
+    "climateWearNote": "Among the lowest hourly mover labor rates in Texas, with easy ground and 2nd-floor garden access.",
+    "businessDistricts": "North Laredo, McPherson Corridor, Downtown, San Isidro",
+    "regulatoryNote": "TxDMV registration and early-morning summer dispatch."
+  },
+  {
+    "slug": "madison-wi",
+    "city": "Madison",
+    "state": "Wisconsin",
+    "stateCode": "WI",
+    "region": "Midwest",
+    "costMultiplier": 1.03,
+    "hourlyRange": [
+      129,
+      175
+    ],
+    "threeMoversHourlyRange": [
+      175,
+      237
+    ],
+    "oneBedroomMoverRange": [
+      556,
+      1051
+    ],
+    "oneBedroomDiyRange": [
+      208,
+      416
+    ],
+    "twoBedroomMoverRange": [
+      948,
+      1772
+    ],
+    "twoBedroomDiyRange": [
+      309,
+      588
+    ],
+    "climateWearNote": "The famous 'August 14\u201315 Hippie Christmas' lease gap creates massive peak demand across Isthmus apartments.",
+    "businessDistricts": "Capitol Square, Williamson/Willy St, Monroe St, Hilldale, Middleton",
+    "regulatoryNote": "Book 6\u20138 weeks early for mid-August Madison lease turnover dates."
+  },
+  {
+    "slug": "chandler-az",
+    "city": "Chandler",
+    "state": "Arizona",
+    "stateCode": "AZ",
+    "region": "West",
+    "costMultiplier": 0.97,
+    "hourlyRange": [
+      121,
+      165
+    ],
+    "threeMoversHourlyRange": [
+      165,
+      223
+    ],
+    "oneBedroomMoverRange": [
+      524,
+      989
+    ],
+    "oneBedroomDiyRange": [
+      202,
+      404
+    ],
+    "twoBedroomMoverRange": [
+      892,
+      1668
+    ],
+    "twoBedroomDiyRange": [
+      301,
+      572
+    ],
+    "climateWearNote": "Modern gated communities with wide parking bays allow 20-ft and 26-ft trucks to park close to stairwells.",
+    "businessDistricts": "Downtown Chandler, Ocotillo, Price Corridor, Fulton Ranch",
+    "regulatoryNote": "Gate code coordination and early 6am summer moving windows."
+  },
+  {
+    "slug": "lubbock-tx",
+    "city": "Lubbock",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.85,
+    "hourlyRange": [
+      106,
+      144
+    ],
+    "threeMoversHourlyRange": [
+      144,
+      196
+    ],
+    "oneBedroomMoverRange": [
+      459,
+      867
+    ],
+    "oneBedroomDiyRange": [
+      191,
+      382
+    ],
+    "twoBedroomMoverRange": [
+      782,
+      1462
+    ],
+    "twoBedroomDiyRange": [
+      284,
+      541
+    ],
+    "climateWearNote": "Low West Texas labor costs and flat terrain make both full-service and DIY apartment moves inexpensive.",
+    "businessDistricts": "Overton, Depot District, Tech Terrace, Southwest Lubbock",
+    "regulatoryNote": "TxDMV licensed movers; watch late-July/August Texas Tech turnover."
+  },
+  {
+    "slug": "scottsdale-az",
+    "city": "Scottsdale",
+    "state": "Arizona",
+    "stateCode": "AZ",
+    "region": "West",
+    "costMultiplier": 1.05,
+    "hourlyRange": [
+      131,
+      178
+    ],
+    "threeMoversHourlyRange": [
+      178,
+      242
+    ],
+    "oneBedroomMoverRange": [
+      567,
+      1071
+    ],
+    "oneBedroomDiyRange": [
+      210,
+      419
+    ],
+    "twoBedroomMoverRange": [
+      966,
+      1806
+    ],
+    "twoBedroomDiyRange": [
+      312,
+      593
+    ],
+    "climateWearNote": "Old Town and Kierland luxury complexes require elevator padding, COI certificates, and heat-protected staging.",
+    "businessDistricts": "Old Town Scottsdale, Kierland, Scottsdale Quarter, McCormick Ranch",
+    "regulatoryNote": "Luxury community COI filings and early morning summer crew hours."
+  },
+  {
+    "slug": "reno-nv",
+    "city": "Reno",
+    "state": "Nevada",
+    "stateCode": "NV",
+    "region": "West",
+    "costMultiplier": 1.03,
+    "hourlyRange": [
+      129,
+      175
+    ],
+    "threeMoversHourlyRange": [
+      175,
+      237
+    ],
+    "oneBedroomMoverRange": [
+      556,
+      1051
+    ],
+    "oneBedroomDiyRange": [
+      208,
+      416
+    ],
+    "twoBedroomMoverRange": [
+      948,
+      1772
+    ],
+    "twoBedroomDiyRange": [
+      309,
+      588
+    ],
+    "climateWearNote": "Midtown and Riverwalk apartments combine NTA-regulated hourly tariffs with winter Sierra snow precautions.",
+    "businessDistricts": "Midtown, Riverwalk District, South Meadows, Sparks Marina",
+    "regulatoryNote": "Nevada Transportation Authority (NTA) regulated household goods tariffs."
+  },
+  {
+    "slug": "baton-rouge-la",
+    "city": "Baton Rouge",
+    "state": "Louisiana",
+    "stateCode": "LA",
+    "region": "South",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "LSU lease cycles and summer Gulf downpours make waterproof mattress bags and stretch wrap essential.",
+    "businessDistricts": "Mid City, Downtown, Perkins Rowe, Southdowns, Spanish Town",
+    "regulatoryNote": "Louisiana LPSC regulated mover rates and summer rain protection."
+  },
+  {
+    "slug": "boise-id",
+    "city": "Boise",
+    "state": "Idaho",
+    "stateCode": "ID",
+    "region": "West",
+    "costMultiplier": 0.98,
+    "hourlyRange": [
+      122,
+      167
+    ],
+    "threeMoversHourlyRange": [
+      167,
+      225
+    ],
+    "oneBedroomMoverRange": [
+      529,
+      1000
+    ],
+    "oneBedroomDiyRange": [
+      203,
+      406
+    ],
+    "twoBedroomMoverRange": [
+      902,
+      1686
+    ],
+    "twoBedroomDiyRange": [
+      302,
+      575
+    ],
+    "climateWearNote": "Rapid Treasure Valley apartment growth keeps downtown and North End moving schedules busy spring through fall.",
+    "businessDistricts": "Downtown BoDo, North End, Hyde Park, Bench, Meridian Village",
+    "regulatoryNote": "Idaho ITD commercial carrier compliance and downtown alley dock bookings."
+  },
+  {
+    "slug": "richmond-va",
+    "city": "Richmond",
+    "state": "Virginia",
+    "stateCode": "VA",
+    "region": "South",
+    "costMultiplier": 0.98,
+    "hourlyRange": [
+      122,
+      167
+    ],
+    "threeMoversHourlyRange": [
+      167,
+      225
+    ],
+    "oneBedroomMoverRange": [
+      529,
+      1000
+    ],
+    "oneBedroomDiyRange": [
+      203,
+      406
+    ],
+    "twoBedroomMoverRange": [
+      902,
+      1686
+    ],
+    "twoBedroomDiyRange": [
+      302,
+      575
+    ],
+    "climateWearNote": "The Fan and Museum District historic brick walk-ups feature narrow staircases and tight street parking.",
+    "businessDistricts": "The Fan, Scott's Addition, Carytown, Shockoe Bottom, Church Hill",
+    "regulatoryNote": "City of Richmond temporary 'No Parking' signs for Fan District blocks."
+  },
+  {
+    "slug": "spokane-wa",
+    "city": "Spokane",
+    "state": "Washington",
+    "stateCode": "WA",
+    "region": "West",
+    "costMultiplier": 1.01,
+    "hourlyRange": [
+      126,
+      172
+    ],
+    "threeMoversHourlyRange": [
+      172,
+      232
+    ],
+    "oneBedroomMoverRange": [
+      545,
+      1030
+    ],
+    "oneBedroomDiyRange": [
+      206,
+      412
+    ],
+    "twoBedroomMoverRange": [
+      929,
+      1737
+    ],
+    "twoBedroomDiyRange": [
+      306,
+      583
+    ],
+    "climateWearNote": "Browne's Addition vintage apartments and winter snow/ice grades require WUTC-regulated local crews.",
+    "businessDistricts": "Kendall Yards, Browne's Addition, Downtown, South Hill, Perry District",
+    "regulatoryNote": "Washington WUTC tariff rules and winter stairway traction prep."
+  },
+  {
+    "slug": "des-moines-ia",
+    "city": "Des Moines",
+    "state": "Iowa",
+    "stateCode": "IA",
+    "region": "Midwest",
+    "costMultiplier": 0.88,
+    "hourlyRange": [
+      110,
+      150
+    ],
+    "threeMoversHourlyRange": [
+      150,
+      202
+    ],
+    "oneBedroomMoverRange": [
+      475,
+      898
+    ],
+    "oneBedroomDiyRange": [
+      194,
+      388
+    ],
+    "twoBedroomMoverRange": [
+      810,
+      1514
+    ],
+    "twoBedroomDiyRange": [
+      289,
+      549
+    ],
+    "climateWearNote": "East Village and Western Gateway lofts offer dedicated loading bays and affordable Midwest hourly labor.",
+    "businessDistricts": "East Village, Western Gateway, Sherman Hill, Ingersoll, West Des Moines",
+    "regulatoryNote": "Iowa DOT household goods authority and winter skywalk-district rules."
+  },
+  {
+    "slug": "montgomery-al",
+    "city": "Montgomery",
+    "state": "Alabama",
+    "stateCode": "AL",
+    "region": "South",
+    "costMultiplier": 0.85,
+    "hourlyRange": [
+      106,
+      144
+    ],
+    "threeMoversHourlyRange": [
+      144,
+      196
+    ],
+    "oneBedroomMoverRange": [
+      459,
+      867
+    ],
+    "oneBedroomDiyRange": [
+      191,
+      382
+    ],
+    "twoBedroomMoverRange": [
+      782,
+      1462
+    ],
+    "twoBedroomDiyRange": [
+      284,
+      541
+    ],
+    "climateWearNote": "Garden-style apartments and military PCS moves near Maxwell AFB benefit from low Southern labor rates.",
+    "businessDistricts": "Downtown Cloverdale, EastChase, Hampstead, Midtown",
+    "regulatoryNote": "Alabama PSC household goods rules and military DITY weight-ticket options."
+  },
+  {
+    "slug": "tacoma-wa",
+    "city": "Tacoma",
+    "state": "Washington",
+    "stateCode": "WA",
+    "region": "West",
+    "costMultiplier": 1.12,
+    "hourlyRange": [
+      140,
+      190
+    ],
+    "threeMoversHourlyRange": [
+      190,
+      258
+    ],
+    "oneBedroomMoverRange": [
+      605,
+      1142
+    ],
+    "oneBedroomDiyRange": [
+      216,
+      432
+    ],
+    "twoBedroomMoverRange": [
+      1030,
+      1926
+    ],
+    "twoBedroomDiyRange": [
+      321,
+      611
+    ],
+    "climateWearNote": "Stadium District historic walk-ups and hilly Puget Sound streets reflect Washington WUTC hourly wage tiers.",
+    "businessDistricts": "Stadium District, Proctor, Downtown Brewery District, Point Ruston, 6th Ave",
+    "regulatoryNote": "Washington WUTC mandatory written estimates and rain-proof wrapping."
+  },
+  {
+    "slug": "shreveport-la",
+    "city": "Shreveport",
+    "state": "Louisiana",
+    "stateCode": "LA",
+    "region": "South",
+    "costMultiplier": 0.85,
+    "hourlyRange": [
+      106,
+      144
+    ],
+    "threeMoversHourlyRange": [
+      144,
+      196
+    ],
+    "oneBedroomMoverRange": [
+      459,
+      867
+    ],
+    "oneBedroomDiyRange": [
+      191,
+      382
+    ],
+    "twoBedroomMoverRange": [
+      782,
+      1462
+    ],
+    "twoBedroomDiyRange": [
+      284,
+      541
+    ],
+    "climateWearNote": "Low hourly labor floor and direct surface parking keep 1- and 2-bedroom apartment moves under $750.",
+    "businessDistricts": "Highland, Broadmoor, South Highlands, Downtown Red River",
+    "regulatoryNote": "Louisiana LPSC regulated rates and 2-hour weekday minimums."
+  },
+  {
+    "slug": "fremont-ca",
+    "city": "Fremont",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.28,
+    "hourlyRange": [
+      160,
+      218
+    ],
+    "threeMoversHourlyRange": [
+      218,
+      294
+    ],
+    "oneBedroomMoverRange": [
+      691,
+      1306
+    ],
+    "oneBedroomDiyRange": [
+      231,
+      462
+    ],
+    "twoBedroomMoverRange": [
+      1178,
+      2202
+    ],
+    "twoBedroomDiyRange": [
+      343,
+      653
+    ],
+    "climateWearNote": "East Bay transit-oriented mid-rises require long-corridor dollies and pay Silicon Valley prevailing mover wages.",
+    "businessDistricts": "Warm Springs, Downtown Fremont, Niles, Centerville",
+    "regulatoryNote": "California BHGS permit and Double Drive Time on I-880/I-680."
+  },
+  {
+    "slug": "salt-lake-city-ut",
+    "city": "Salt Lake City",
+    "state": "Utah",
+    "stateCode": "UT",
+    "region": "West",
+    "costMultiplier": 1.01,
+    "hourlyRange": [
+      126,
+      172
+    ],
+    "threeMoversHourlyRange": [
+      172,
+      232
+    ],
+    "oneBedroomMoverRange": [
+      545,
+      1030
+    ],
+    "oneBedroomDiyRange": [
+      206,
+      412
+    ],
+    "twoBedroomMoverRange": [
+      929,
+      1737
+    ],
+    "twoBedroomDiyRange": [
+      306,
+      583
+    ],
+    "climateWearNote": "Sugar House and Downtown podium apartments combine long interior hallways with steep Avenues street grades.",
+    "businessDistricts": "Sugar House, The Avenues, Downtown 4th South, 9th & 9th, Marmalade",
+    "regulatoryNote": "Winter inversion/snow traction prep and high-rise freight elevator bookings."
+  },
+  {
+    "slug": "huntsville-al",
+    "city": "Huntsville",
+    "state": "Alabama",
+    "stateCode": "AL",
+    "region": "South",
+    "costMultiplier": 0.91,
+    "hourlyRange": [
+      114,
+      155
+    ],
+    "threeMoversHourlyRange": [
+      155,
+      209
+    ],
+    "oneBedroomMoverRange": [
+      491,
+      928
+    ],
+    "oneBedroomDiyRange": [
+      197,
+      393
+    ],
+    "twoBedroomMoverRange": [
+      837,
+      1565
+    ],
+    "twoBedroomDiyRange": [
+      293,
+      557
+    ],
+    "climateWearNote": "New MidCity and Twickenham apartments offer modern elevators and low-friction loading zones.",
+    "businessDistricts": "Downtown Twickenham, MidCity, Providence, Five Points, Research Park",
+    "regulatoryNote": "Alabama PSC tariff guidelines and Redstone Arsenal relocation traffic."
+  },
+  {
+    "slug": "grand-rapids-mi",
+    "city": "Grand Rapids",
+    "state": "Michigan",
+    "stateCode": "MI",
+    "region": "Midwest",
+    "costMultiplier": 0.93,
+    "hourlyRange": [
+      116,
+      158
+    ],
+    "threeMoversHourlyRange": [
+      158,
+      214
+    ],
+    "oneBedroomMoverRange": [
+      502,
+      949
+    ],
+    "oneBedroomDiyRange": [
+      199,
+      397
+    ],
+    "twoBedroomMoverRange": [
+      856,
+      1600
+    ],
+    "twoBedroomDiyRange": [
+      295,
+      562
+    ],
+    "climateWearNote": "Heritage Hill Victorian divided apartments have winding stairs that require furniture blankets and lifting straps.",
+    "businessDistricts": "Heritage Hill, East Hills, Downtown Monroe North, Eastown",
+    "regulatoryNote": "Michigan commercial insurance and lake-effect winter ramp protection."
+  },
+  {
+    "slug": "knoxville-tn",
+    "city": "Knoxville",
+    "state": "Tennessee",
+    "stateCode": "TN",
+    "region": "South",
+    "costMultiplier": 0.88,
+    "hourlyRange": [
+      110,
+      150
+    ],
+    "threeMoversHourlyRange": [
+      150,
+      202
+    ],
+    "oneBedroomMoverRange": [
+      475,
+      898
+    ],
+    "oneBedroomDiyRange": [
+      194,
+      388
+    ],
+    "twoBedroomMoverRange": [
+      810,
+      1514
+    ],
+    "twoBedroomDiyRange": [
+      289,
+      549
+    ],
+    "climateWearNote": "Old City lofts and UT Fort Sanders apartments see heavy August move-in congestion but low year-round rates.",
+    "businessDistricts": "Old City, Market Square, Fourth & Gill, Sequoyah Hills, Bearden",
+    "regulatoryNote": "Avoid mid-August UT move-in weekend for 15%\u201320% lower hourly rates."
+  },
+  {
+    "slug": "worcester-ma",
+    "city": "Worcester",
+    "state": "Massachusetts",
+    "stateCode": "MA",
+    "region": "Northeast",
+    "costMultiplier": 1.16,
+    "hourlyRange": [
+      145,
+      197
+    ],
+    "threeMoversHourlyRange": [
+      197,
+      267
+    ],
+    "oneBedroomMoverRange": [
+      626,
+      1183
+    ],
+    "oneBedroomDiyRange": [
+      220,
+      440
+    ],
+    "twoBedroomMoverRange": [
+      1067,
+      1995
+    ],
+    "twoBedroomDiyRange": [
+      327,
+      622
+    ],
+    "climateWearNote": "Classic New England triple-decker wooden apartments require 2- and 3-flight exterior/interior stair carries.",
+    "businessDistricts": "Canal District, Shrewsbury Street, Highland St, Tatnuck",
+    "regulatoryNote": "Massachusetts DPU licensed movers and triple-decker stair turn disassembly."
+  },
+  {
+    "slug": "providence-ri",
+    "city": "Providence",
+    "state": "Rhode Island",
+    "stateCode": "RI",
+    "region": "Northeast",
+    "costMultiplier": 1.15,
+    "hourlyRange": [
+      144,
+      195
+    ],
+    "threeMoversHourlyRange": [
+      195,
+      264
+    ],
+    "oneBedroomMoverRange": [
+      621,
+      1173
+    ],
+    "oneBedroomDiyRange": [
+      219,
+      438
+    ],
+    "twoBedroomMoverRange": [
+      1058,
+      1978
+    ],
+    "twoBedroomDiyRange": [
+      326,
+      619
+    ],
+    "climateWearNote": "College Hill and Federal Hill historic multi-family walk-ups feature steep stairs and narrow street parking.",
+    "businessDistricts": "Federal Hill, College Hill/East Side, Fox Point, Jewelry District, Wayland",
+    "regulatoryNote": "RI DPUC regulated mover rates and historic stairwell corner guards."
+  },
+  {
+    "slug": "charleston-sc",
+    "city": "Charleston",
+    "state": "South Carolina",
+    "stateCode": "SC",
+    "region": "South",
+    "costMultiplier": 0.96,
+    "hourlyRange": [
+      120,
+      163
+    ],
+    "threeMoversHourlyRange": [
+      163,
+      221
+    ],
+    "oneBedroomMoverRange": [
+      518,
+      979
+    ],
+    "oneBedroomDiyRange": [
+      201,
+      403
+    ],
+    "twoBedroomMoverRange": [
+      883,
+      1651
+    ],
+    "twoBedroomDiyRange": [
+      300,
+      570
+    ],
+    "climateWearNote": "Historic Single-House piazzas, narrow peninsula streets, and coastal humidity challenge 26-ft trucks.",
+    "businessDistricts": "Downtown Peninsula, Avondale, Mount Pleasant, Park Circle, James Island",
+    "regulatoryNote": "SC ORS Maximum Rate Tariff and peninsula truck size/shuttle planning."
+  },
+  {
+    "slug": "savannah-ga",
+    "city": "Savannah",
+    "state": "Georgia",
+    "stateCode": "GA",
+    "region": "South",
+    "costMultiplier": 0.92,
+    "hourlyRange": [
+      115,
+      156
+    ],
+    "threeMoversHourlyRange": [
+      156,
+      212
+    ],
+    "oneBedroomMoverRange": [
+      497,
+      938
+    ],
+    "oneBedroomDiyRange": [
+      198,
+      395
+    ],
+    "twoBedroomMoverRange": [
+      846,
+      1582
+    ],
+    "twoBedroomDiyRange": [
+      294,
+      559
+    ],
+    "climateWearNote": "Historic District garden and parlor-floor apartments around city squares require parking permits and tree-canopy clearance.",
+    "businessDistricts": "Historic District, Starland, Victorian District, Ardsley Park, Pooler",
+    "regulatoryNote": "Savannah Mobility & Parking Services meter bag rentals for square-adjacent moves."
+  },
+  {
+    "slug": "little-rock-ar",
+    "city": "Little Rock",
+    "state": "Arkansas",
+    "stateCode": "AR",
+    "region": "South",
+    "costMultiplier": 0.86,
+    "hourlyRange": [
+      108,
+      146
+    ],
+    "threeMoversHourlyRange": [
+      146,
+      198
+    ],
+    "oneBedroomMoverRange": [
+      464,
+      877
+    ],
+    "oneBedroomDiyRange": [
+      192,
+      384
+    ],
+    "twoBedroomMoverRange": [
+      791,
+      1479
+    ],
+    "twoBedroomDiyRange": [
+      286,
+      543
+    ],
+    "climateWearNote": "River Market lofts and Hillcrest apartments offer fast access and low regional hourly crew costs.",
+    "businessDistricts": "River Market, Hillcrest, The Heights, SoMa, West Little Rock",
+    "regulatoryNote": "Arkansas highway carrier compliance and 2-hour local minimums."
+  },
+  {
+    "slug": "jackson-ms",
+    "city": "Jackson",
+    "state": "Mississippi",
+    "stateCode": "MS",
+    "region": "South",
+    "costMultiplier": 0.85,
+    "hourlyRange": [
+      106,
+      144
+    ],
+    "threeMoversHourlyRange": [
+      144,
+      196
+    ],
+    "oneBedroomMoverRange": [
+      459,
+      867
+    ],
+    "oneBedroomDiyRange": [
+      191,
+      382
+    ],
+    "twoBedroomMoverRange": [
+      782,
+      1462
+    ],
+    "twoBedroomDiyRange": [
+      284,
+      541
+    ],
+    "climateWearNote": "Fondren and Belhaven apartment moves benefit from the lowest regional hourly labor multiplier in the US.",
+    "businessDistricts": "Fondren, Belhaven, Eastover, Ridgeland, Flowood",
+    "regulatoryNote": "Standard 2-hour crew minimum and moisture-proof summer wrapping."
+  },
+  {
+    "slug": "hartford-ct",
+    "city": "Hartford",
+    "state": "Connecticut",
+    "stateCode": "CT",
+    "region": "Northeast",
+    "costMultiplier": 1.19,
+    "hourlyRange": [
+      149,
+      202
+    ],
+    "threeMoversHourlyRange": [
+      202,
+      274
+    ],
+    "oneBedroomMoverRange": [
+      643,
+      1214
+    ],
+    "oneBedroomDiyRange": [
+      223,
+      445
+    ],
+    "twoBedroomMoverRange": [
+      1095,
+      2047
+    ],
+    "twoBedroomDiyRange": [
+      331,
+      630
+    ],
+    "climateWearNote": "West End brick apartment buildings and downtown conversions follow Connecticut DOT regulated hourly tariffs.",
+    "businessDistricts": "Downtown, West End, Asylum Hill, West Hartford Center",
+    "regulatoryNote": "CT DOT regulated household goods tariff rates and winter stair salt prep."
+  },
+  {
+    "slug": "stamford-ct",
+    "city": "Stamford",
+    "state": "Connecticut",
+    "stateCode": "CT",
+    "region": "Northeast",
+    "costMultiplier": 1.3,
+    "hourlyRange": [
+      162,
+      221
+    ],
+    "threeMoversHourlyRange": [
+      221,
+      299
+    ],
+    "oneBedroomMoverRange": [
+      702,
+      1326
+    ],
+    "oneBedroomDiyRange": [
+      233,
+      465
+    ],
+    "twoBedroomMoverRange": [
+      1196,
+      2236
+    ],
+    "twoBedroomDiyRange": [
+      346,
+      658
+    ],
+    "climateWearNote": "Harbor Point and Downtown high-rises enforce strict $2M NYC-style COIs and 3-hour freight elevator windows.",
+    "businessDistricts": "Harbor Point, Downtown Bedford St, Glenbrook, Springdale",
+    "regulatoryNote": "CT DOT tariff compliance plus mandatory luxury management COI filings."
+  },
+  {
+    "slug": "new-haven-ct",
+    "city": "New Haven",
+    "state": "Connecticut",
+    "stateCode": "CT",
+    "region": "Northeast",
+    "costMultiplier": 1.17,
+    "hourlyRange": [
+      146,
+      199
+    ],
+    "threeMoversHourlyRange": [
+      199,
+      269
+    ],
+    "oneBedroomMoverRange": [
+      632,
+      1193
+    ],
+    "oneBedroomDiyRange": [
+      221,
+      441
+    ],
+    "twoBedroomMoverRange": [
+      1076,
+      2012
+    ],
+    "twoBedroomDiyRange": [
+      328,
+      624
+    ],
+    "climateWearNote": "East Rock and Wooster Square multi-family walk-ups see heavy May/August Yale academic lease turnover.",
+    "businessDistricts": "East Rock, Wooster Square, Downtown Ninth Square, Westville",
+    "regulatoryNote": "City of New Haven temporary no-parking signs and CT DOT regulated rates."
+  },
+  {
+    "slug": "albany-ny",
+    "city": "Albany",
+    "state": "New York",
+    "stateCode": "NY",
+    "region": "Northeast",
+    "costMultiplier": 1.09,
+    "hourlyRange": [
+      136,
+      185
+    ],
+    "threeMoversHourlyRange": [
+      185,
+      251
+    ],
+    "oneBedroomMoverRange": [
+      589,
+      1112
+    ],
+    "oneBedroomDiyRange": [
+      213,
+      427
+    ],
+    "twoBedroomMoverRange": [
+      1003,
+      1875
+    ],
+    "twoBedroomDiyRange": [
+      317,
+      603
+    ],
+    "climateWearNote": "Center Square brownstone walk-ups have steep front stoops and narrow hallways requiring 2-person lifting straps.",
+    "businessDistricts": "Center Square, Lark Street, Warehouse District, Pine Hills",
+    "regulatoryNote": "NYSDOT household goods licensing and brownstone stoop protection."
+  },
+  {
+    "slug": "syracuse-ny",
+    "city": "Syracuse",
+    "state": "New York",
+    "stateCode": "NY",
+    "region": "Northeast",
+    "costMultiplier": 1.01,
+    "hourlyRange": [
+      126,
+      172
+    ],
+    "threeMoversHourlyRange": [
+      172,
+      232
+    ],
+    "oneBedroomMoverRange": [
+      545,
+      1030
+    ],
+    "oneBedroomDiyRange": [
+      206,
+      412
+    ],
+    "twoBedroomMoverRange": [
+      929,
+      1737
+    ],
+    "twoBedroomDiyRange": [
+      306,
+      583
+    ],
+    "climateWearNote": "Armory Square lofts and University Hill flats face heavy winter snow and late-summer student move waves.",
+    "businessDistricts": "Armory Square, Franklin Square, Westcott, Tipperary Hill",
+    "regulatoryNote": "NYSDOT licensed carriers and winter enclosed ramp staging."
+  },
+  {
+    "slug": "rochester-ny",
+    "city": "Rochester",
+    "state": "New York",
+    "stateCode": "NY",
+    "region": "Northeast",
+    "costMultiplier": 1.02,
+    "hourlyRange": [
+      128,
+      173
+    ],
+    "threeMoversHourlyRange": [
+      173,
+      235
+    ],
+    "oneBedroomMoverRange": [
+      551,
+      1040
+    ],
+    "oneBedroomDiyRange": [
+      207,
+      414
+    ],
+    "twoBedroomMoverRange": [
+      938,
+      1754
+    ],
+    "twoBedroomDiyRange": [
+      308,
+      585
+    ],
+    "climateWearNote": "Park Avenue and East End converted mansions feature winding stairs and deep porches.",
+    "businessDistricts": "Park Avenue, East End, South Wedge, Neighborhood of the Arts (NOTA)",
+    "regulatoryNote": "NYSDOT carrier verification and seasonal winter driveway clearing."
+  },
+  {
+    "slug": "allentown-pa",
+    "city": "Allentown",
+    "state": "Pennsylvania",
+    "stateCode": "PA",
+    "region": "Northeast",
+    "costMultiplier": 1.02,
+    "hourlyRange": [
+      128,
+      173
+    ],
+    "threeMoversHourlyRange": [
+      173,
+      235
+    ],
+    "oneBedroomMoverRange": [
+      551,
+      1040
+    ],
+    "oneBedroomDiyRange": [
+      207,
+      414
+    ],
+    "twoBedroomMoverRange": [
+      938,
+      1754
+    ],
+    "twoBedroomDiyRange": [
+      308,
+      585
+    ],
+    "climateWearNote": "Center City revitalized apartments and Lehigh Valley complexes follow PA PUC household goods tariff rules.",
+    "businessDistricts": "Center City Arts District, West End, Waterfront, Bethlehem Border",
+    "regulatoryNote": "PA PUC certificated mover tariffs and downtown loading dock reservations."
+  },
+  {
+    "slug": "wilmington-de",
+    "city": "Wilmington",
+    "state": "Delaware",
+    "stateCode": "DE",
+    "region": "South",
+    "costMultiplier": 1.13,
+    "hourlyRange": [
+      141,
+      192
+    ],
+    "threeMoversHourlyRange": [
+      192,
+      260
+    ],
+    "oneBedroomMoverRange": [
+      610,
+      1153
+    ],
+    "oneBedroomDiyRange": [
+      217,
+      434
+    ],
+    "twoBedroomMoverRange": [
+      1040,
+      1944
+    ],
+    "twoBedroomDiyRange": [
+      323,
+      614
+    ],
+    "climateWearNote": "Riverfront mid-rises and Trolley Square brick walk-ups sit between Philadelphia and Baltimore wage brackets.",
+    "businessDistricts": "Riverfront, Trolley Square, Midtown Brandywine, Highlands",
+    "regulatoryNote": "Riverfront building COI requirements and interstate I-95 corridor licensing."
+  },
+  {
+    "slug": "manchester-nh",
+    "city": "Manchester",
+    "state": "New Hampshire",
+    "stateCode": "NH",
+    "region": "Northeast",
+    "costMultiplier": 1.08,
+    "hourlyRange": [
+      135,
+      184
+    ],
+    "threeMoversHourlyRange": [
+      184,
+      248
+    ],
+    "oneBedroomMoverRange": [
+      583,
+      1102
+    ],
+    "oneBedroomDiyRange": [
+      212,
+      425
+    ],
+    "twoBedroomMoverRange": [
+      994,
+      1858
+    ],
+    "twoBedroomDiyRange": [
+      316,
+      601
+    ],
+    "climateWearNote": "Converted Amoskeag red-brick mill apartments feature extra-long corridors where 4-wheel dollies save 1+ hour.",
+    "businessDistricts": "Millyard, Downtown Elm St, North End, Rimmon Heights",
+    "regulatoryNote": "Mill-building freight elevator reservations and long-carry dolly staging."
+  },
+  {
+    "slug": "portland-me",
+    "city": "Portland",
+    "state": "Maine",
+    "stateCode": "ME",
+    "region": "Northeast",
+    "costMultiplier": 1.1,
+    "hourlyRange": [
+      138,
+      187
+    ],
+    "threeMoversHourlyRange": [
+      187,
+      253
+    ],
+    "oneBedroomMoverRange": [
+      594,
+      1122
+    ],
+    "oneBedroomDiyRange": [
+      214,
+      428
+    ],
+    "twoBedroomMoverRange": [
+      1012,
+      1892
+    ],
+    "twoBedroomDiyRange": [
+      319,
+      606
+    ],
+    "climateWearNote": "Old Port and West End brick walk-ups have narrow 1800s staircases and tight cobblestone/peninsula parking.",
+    "businessDistricts": "Old Port, West End, Munjoy Hill/East End, Bayside, Arts District",
+    "regulatoryNote": "City of Portland temporary parking space reservations on the peninsula."
+  },
+  {
+    "slug": "burlington-vt",
+    "city": "Burlington",
+    "state": "Vermont",
+    "stateCode": "VT",
+    "region": "Northeast",
+    "costMultiplier": 1.11,
+    "hourlyRange": [
+      139,
+      189
+    ],
+    "threeMoversHourlyRange": [
+      189,
+      255
+    ],
+    "oneBedroomMoverRange": [
+      599,
+      1132
+    ],
+    "oneBedroomDiyRange": [
+      215,
+      430
+    ],
+    "twoBedroomMoverRange": [
+      1021,
+      1909
+    ],
+    "twoBedroomDiyRange": [
+      320,
+      609
+    ],
+    "climateWearNote": "Hill Section multi-family walk-ups and severe winter snow seasons demand careful stair and floor protection.",
+    "businessDistricts": "Downtown Church St, Old North End, South End Arts, Hill Section",
+    "regulatoryNote": "Peak late-May/August lease turnover and winter ice-cleat stair protocols."
+  },
+  {
+    "slug": "fargo-nd",
+    "city": "Fargo",
+    "state": "North Dakota",
+    "stateCode": "ND",
+    "region": "Midwest",
+    "costMultiplier": 0.9,
+    "hourlyRange": [
+      112,
+      153
+    ],
+    "threeMoversHourlyRange": [
+      153,
+      207
+    ],
+    "oneBedroomMoverRange": [
+      486,
+      918
+    ],
+    "oneBedroomDiyRange": [
+      196,
+      392
+    ],
+    "twoBedroomMoverRange": [
+      828,
+      1548
+    ],
+    "twoBedroomDiyRange": [
+      291,
+      554
+    ],
+    "climateWearNote": "Three-story apartment complexes with underground heated garages require checking 7-ft overhead truck clearance.",
+    "businessDistricts": "Downtown Broadway, NDSU Corridor, South Fargo, Osgood",
+    "regulatoryNote": "Never drive a 10-ft+ box truck into a low-clearance underground apartment garage."
+  },
+  {
+    "slug": "sioux-falls-sd",
+    "city": "Sioux Falls",
+    "state": "South Dakota",
+    "stateCode": "SD",
+    "region": "Midwest",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "Downtown lofts and southern garden complexes offer low hourly rates and minimal traffic delays.",
+    "businessDistricts": "Downtown Phillips Ave, All Saints, South Sioux Falls, Prairie Tree",
+    "regulatoryNote": "Standard 2-hour local crew minimums and winter floor runners."
+  },
+  {
+    "slug": "billings-mt",
+    "city": "Billings",
+    "state": "Montana",
+    "stateCode": "MT",
+    "region": "West",
+    "costMultiplier": 0.92,
+    "hourlyRange": [
+      115,
+      156
+    ],
+    "threeMoversHourlyRange": [
+      156,
+      212
+    ],
+    "oneBedroomMoverRange": [
+      497,
+      938
+    ],
+    "oneBedroomDiyRange": [
+      198,
+      395
+    ],
+    "twoBedroomMoverRange": [
+      846,
+      1582
+    ],
+    "twoBedroomDiyRange": [
+      294,
+      559
+    ],
+    "climateWearNote": "Wide street access and low-rise apartment layouts make DIY truck positioning and crew loading straightforward.",
+    "businessDistricts": "Downtown, West End, Heights, Shiloh Corridor",
+    "regulatoryNote": "Montana PSC carrier compliance and winter snow ramp safety."
+  },
+  {
+    "slug": "cheyenne-wy",
+    "city": "Cheyenne",
+    "state": "Wyoming",
+    "stateCode": "WY",
+    "region": "West",
+    "costMultiplier": 0.91,
+    "hourlyRange": [
+      114,
+      155
+    ],
+    "threeMoversHourlyRange": [
+      155,
+      209
+    ],
+    "oneBedroomMoverRange": [
+      491,
+      928
+    ],
+    "oneBedroomDiyRange": [
+      197,
+      393
+    ],
+    "twoBedroomMoverRange": [
+      837,
+      1565
+    ],
+    "twoBedroomDiyRange": [
+      293,
+      557
+    ],
+    "climateWearNote": "High plains wind gusts require immediate truck door closing and secure stretch-wrapping on open breezeways.",
+    "businessDistricts": "Downtown, Western Hills, Dell Range, South Greeley",
+    "regulatoryNote": "Military DITY/PPM moves near F.E. Warren AFB and low hourly rates."
+  },
+  {
+    "slug": "charleston-wv",
+    "city": "Charleston",
+    "state": "West Virginia",
+    "stateCode": "WV",
+    "region": "South",
+    "costMultiplier": 0.86,
+    "hourlyRange": [
+      108,
+      146
+    ],
+    "threeMoversHourlyRange": [
+      146,
+      198
+    ],
+    "oneBedroomMoverRange": [
+      464,
+      877
+    ],
+    "oneBedroomDiyRange": [
+      192,
+      384
+    ],
+    "twoBedroomMoverRange": [
+      791,
+      1479
+    ],
+    "twoBedroomDiyRange": [
+      286,
+      543
+    ],
+    "climateWearNote": "Hillside driveways and East End walk-ups combine with some of the lowest hourly mover rates in the region.",
+    "businessDistricts": "East End, Downtown, South Hills, Kanawha City",
+    "regulatoryNote": "WV PSC household goods tariff rules and hillside truck braking checks."
+  },
+  {
+    "slug": "columbia-sc",
+    "city": "Columbia",
+    "state": "South Carolina",
+    "stateCode": "SC",
+    "region": "South",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "Vista lofts and USC student complexes see August peaks, while year-round moves follow SC ORS maximum tariffs.",
+    "businessDistricts": "The Vista, Five Points, Shandon, Main Street, Rosewood",
+    "regulatoryNote": "South Carolina ORS Maximum Rate Tariff protections."
+  },
+  {
+    "slug": "birmingham-al",
+    "city": "Birmingham",
+    "state": "Alabama",
+    "stateCode": "AL",
+    "region": "South",
+    "costMultiplier": 0.88,
+    "hourlyRange": [
+      110,
+      150
+    ],
+    "threeMoversHourlyRange": [
+      150,
+      202
+    ],
+    "oneBedroomMoverRange": [
+      475,
+      898
+    ],
+    "oneBedroomDiyRange": [
+      194,
+      388
+    ],
+    "twoBedroomMoverRange": [
+      810,
+      1514
+    ],
+    "twoBedroomDiyRange": [
+      289,
+      549
+    ],
+    "climateWearNote": "Highland Park vintage walk-ups and Downtown loft conversions offer affordable Southern crew pricing.",
+    "businessDistricts": "Highland Park, Avondale, Five Points South, Downtown Loft District, Homewood",
+    "regulatoryNote": "Alabama PSC household goods certification and summer humidity wrapping."
+  },
+  {
+    "slug": "chattanooga-tn",
+    "city": "Chattanooga",
+    "state": "Tennessee",
+    "stateCode": "TN",
+    "region": "South",
+    "costMultiplier": 0.89,
+    "hourlyRange": [
+      111,
+      151
+    ],
+    "threeMoversHourlyRange": [
+      151,
+      205
+    ],
+    "oneBedroomMoverRange": [
+      481,
+      908
+    ],
+    "oneBedroomDiyRange": [
+      195,
+      390
+    ],
+    "twoBedroomMoverRange": [
+      819,
+      1531
+    ],
+    "twoBedroomDiyRange": [
+      290,
+      551
+    ],
+    "climateWearNote": "NorthShore and Southside mid-rises provide easy dock access, while Lookout/Ridge apartments have steep grades.",
+    "businessDistricts": "NorthShore, Southside, St. Elmo, Downtown Riverfront, Missionary Ridge",
+    "regulatoryNote": "Check driveway slope clearance before renting a long-wheelbase 26-ft truck."
+  },
+  {
+    "slug": "wichita-ks",
+    "city": "Wichita",
+    "state": "Kansas",
+    "stateCode": "KS",
+    "region": "Midwest",
+    "costMultiplier": 0.87,
+    "hourlyRange": [
+      109,
+      148
+    ],
+    "threeMoversHourlyRange": [
+      148,
+      200
+    ],
+    "oneBedroomMoverRange": [
+      470,
+      887
+    ],
+    "oneBedroomDiyRange": [
+      193,
+      386
+    ],
+    "twoBedroomMoverRange": [
+      800,
+      1496
+    ],
+    "twoBedroomDiyRange": [
+      287,
+      546
+    ],
+    "climateWearNote": "Old Town warehouse lofts and suburban garden units keep average 1-bedroom moves well below national norms.",
+    "businessDistricts": "Old Town, Delano, College Hill, Riverside, East Wichita",
+    "regulatoryNote": "Kansas Corporation Commission household goods regulations."
+  },
+  {
+    "slug": "fort-lauderdale-fl",
+    "city": "Fort Lauderdale",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 1.04,
+    "hourlyRange": [
+      130,
+      177
+    ],
+    "threeMoversHourlyRange": [
+      177,
+      239
+    ],
+    "oneBedroomMoverRange": [
+      562,
+      1061
+    ],
+    "oneBedroomDiyRange": [
+      209,
+      417
+    ],
+    "twoBedroomMoverRange": [
+      957,
+      1789
+    ],
+    "twoBedroomDiyRange": [
+      310,
+      590
+    ],
+    "climateWearNote": "Las Olas and Victoria Park condos enforce strict $2M COI, elevator pad hangs, and 9am\u20134pm weekday windows.",
+    "businessDistricts": "Las Olas, Flagler Village, Victoria Park, Rio Vista, Harbor Beach",
+    "regulatoryNote": "Broward County mover registration and mandatory HOA elevator reservations."
+  },
+  {
+    "slug": "west-palm-beach-fl",
+    "city": "West Palm Beach",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 1.05,
+    "hourlyRange": [
+      131,
+      178
+    ],
+    "threeMoversHourlyRange": [
+      178,
+      242
+    ],
+    "oneBedroomMoverRange": [
+      567,
+      1071
+    ],
+    "oneBedroomDiyRange": [
+      210,
+      419
+    ],
+    "twoBedroomMoverRange": [
+      966,
+      1806
+    ],
+    "twoBedroomDiyRange": [
+      312,
+      593
+    ],
+    "climateWearNote": "Downtown Clematis/Rosemary towers require COI certificates and refundable $250\u2013$500 HOA move deposits.",
+    "businessDistricts": "Downtown Clematis, Flamingo Park, Northwood, El Cid",
+    "regulatoryNote": "Palm Beach County consumer affairs mover permit and condo COI filings."
+  },
+  {
+    "slug": "naples-fl",
+    "city": "Naples",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 1.03,
+    "hourlyRange": [
+      129,
+      175
+    ],
+    "threeMoversHourlyRange": [
+      175,
+      237
+    ],
+    "oneBedroomMoverRange": [
+      556,
+      1051
+    ],
+    "oneBedroomDiyRange": [
+      208,
+      416
+    ],
+    "twoBedroomMoverRange": [
+      948,
+      1772
+    ],
+    "twoBedroomDiyRange": [
+      309,
+      588
+    ],
+    "climateWearNote": "Gated luxury communities and 2nd/3rd-floor screened-lanai condos require white-glove floor and door-jamb padding.",
+    "businessDistricts": "Old Naples, Pelican Bay, North Naples, Park Shore",
+    "regulatoryNote": "Strict HOA gated-community commercial truck entry hours (usually 8am\u20135pm)."
+  },
+  {
+    "slug": "sarasota-fl",
+    "city": "Sarasota",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 0.97,
+    "hourlyRange": [
+      121,
+      165
+    ],
+    "threeMoversHourlyRange": [
+      165,
+      223
+    ],
+    "oneBedroomMoverRange": [
+      524,
+      989
+    ],
+    "oneBedroomDiyRange": [
+      202,
+      404
+    ],
+    "twoBedroomMoverRange": [
+      892,
+      1668
+    ],
+    "twoBedroomDiyRange": [
+      301,
+      572
+    ],
+    "climateWearNote": "Rosemary District mid-rises and coastal condos demand moisture-sealed mattress bags and HOA elevator bookings.",
+    "businessDistricts": "Rosemary District, Downtown Bayfront, Gulf Gate, Lakewood Ranch",
+    "regulatoryNote": "Florida IM mover registration and condo association move-in notices."
+  },
+  {
+    "slug": "el-paso-tx",
+    "city": "El Paso",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.85,
+    "hourlyRange": [
+      106,
+      144
+    ],
+    "threeMoversHourlyRange": [
+      144,
+      196
+    ],
+    "oneBedroomMoverRange": [
+      459,
+      867
+    ],
+    "oneBedroomDiyRange": [
+      191,
+      382
+    ],
+    "twoBedroomMoverRange": [
+      782,
+      1462
+    ],
+    "twoBedroomDiyRange": [
+      284,
+      541
+    ],
+    "climateWearNote": "Low West Texas labor rates and high Fort Bliss PCS volume make both full-service and DITY truck rentals economical.",
+    "businessDistricts": "Kern Place, Sunset Heights, Montecillo, Westside, Eastlake",
+    "regulatoryNote": "TxDMV registration and certified truck weight tickets for Fort Bliss PCS moves."
+  },
+  {
+    "slug": "frisco-tx",
+    "city": "Frisco",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 1.0,
+    "hourlyRange": [
+      125,
+      170
+    ],
+    "threeMoversHourlyRange": [
+      170,
+      230
+    ],
+    "oneBedroomMoverRange": [
+      540,
+      1020
+    ],
+    "oneBedroomDiyRange": [
+      205,
+      410
+    ],
+    "twoBedroomMoverRange": [
+      920,
+      1720
+    ],
+    "twoBedroomDiyRange": [
+      305,
+      580
+    ],
+    "climateWearNote": "New luxury wrap-style complexes around The Star and Frisco Station have long interior hallways requiring 4-wheel dollies.",
+    "businessDistricts": "The Star, Frisco Square, Hall Park, Stonebriar",
+    "regulatoryNote": "Building management COI ($1M) and freight elevator key reservations."
+  },
+  {
+    "slug": "mckinney-tx",
+    "city": "McKinney",
+    "state": "Texas",
+    "stateCode": "TX",
+    "region": "South",
+    "costMultiplier": 0.96,
+    "hourlyRange": [
+      120,
+      163
+    ],
+    "threeMoversHourlyRange": [
+      163,
+      221
+    ],
+    "oneBedroomMoverRange": [
+      518,
+      979
+    ],
+    "oneBedroomDiyRange": [
+      201,
+      403
+    ],
+    "twoBedroomMoverRange": [
+      883,
+      1651
+    ],
+    "twoBedroomDiyRange": [
+      300,
+      570
+    ],
+    "climateWearNote": "Three-story suburban garden complexes offer direct parking lot access, keeping 1BR move hours to 3.5\u20135 hours.",
+    "businessDistricts": "Historic Downtown, Craig Ranch, Adriatica Village, Eldorado",
+    "regulatoryNote": "TxDMV licensed crews and 1-hour North Dallas travel fee."
+  },
+  {
+    "slug": "tempe-az",
+    "city": "Tempe",
+    "state": "Arizona",
+    "stateCode": "AZ",
+    "region": "West",
+    "costMultiplier": 0.99,
+    "hourlyRange": [
+      124,
+      168
+    ],
+    "threeMoversHourlyRange": [
+      168,
+      228
+    ],
+    "oneBedroomMoverRange": [
+      535,
+      1010
+    ],
+    "oneBedroomDiyRange": [
+      204,
+      408
+    ],
+    "twoBedroomMoverRange": [
+      911,
+      1703
+    ],
+    "twoBedroomDiyRange": [
+      304,
+      577
+    ],
+    "climateWearNote": "Mill Avenue and Tempe Town Lake high-rises see massive May/August ASU turnover and require dock reservations.",
+    "businessDistricts": "Mill Avenue, Tempe Town Lake, South Tempe, Marina Heights",
+    "regulatoryNote": "Book freight elevators 2+ weeks early during May and August ASU turnover."
+  },
+  {
+    "slug": "gilbert-az",
+    "city": "Gilbert",
+    "state": "Arizona",
+    "stateCode": "AZ",
+    "region": "West",
+    "costMultiplier": 0.97,
+    "hourlyRange": [
+      121,
+      165
+    ],
+    "threeMoversHourlyRange": [
+      165,
+      223
+    ],
+    "oneBedroomMoverRange": [
+      524,
+      989
+    ],
+    "oneBedroomDiyRange": [
+      202,
+      404
+    ],
+    "twoBedroomMoverRange": [
+      892,
+      1668
+    ],
+    "twoBedroomDiyRange": [
+      301,
+      572
+    ],
+    "climateWearNote": "Heritage District and SanTan Village apartments feature wide parking bays and fast ground/2nd-floor loading.",
+    "businessDistricts": "Heritage District, Agritopia, SanTan Village, Cooley Station",
+    "regulatoryNote": "Early 6am summer starts beat 108\u00b0F Arizona afternoon temperatures."
+  },
+  {
+    "slug": "henderson-nv",
+    "city": "Henderson",
+    "state": "Nevada",
+    "stateCode": "NV",
+    "region": "West",
+    "costMultiplier": 1.01,
+    "hourlyRange": [
+      126,
+      172
+    ],
+    "threeMoversHourlyRange": [
+      172,
+      232
+    ],
+    "oneBedroomMoverRange": [
+      545,
+      1030
+    ],
+    "oneBedroomDiyRange": [
+      206,
+      412
+    ],
+    "twoBedroomMoverRange": [
+      929,
+      1737
+    ],
+    "twoBedroomDiyRange": [
+      306,
+      583
+    ],
+    "climateWearNote": "Green Valley and MacDonald Ranch gated apartments follow Nevada NTA regulated hourly moving tariffs.",
+    "businessDistricts": "Green Valley Ranch, Water Street District, Inspirada, Seven Hills",
+    "regulatoryNote": "Nevada NTA regulated hourly crew tariffs and gate code clearance."
+  },
+  {
+    "slug": "bellevue-wa",
+    "city": "Bellevue",
+    "state": "Washington",
+    "stateCode": "WA",
+    "region": "West",
+    "costMultiplier": 1.29,
+    "hourlyRange": [
+      161,
+      219
+    ],
+    "threeMoversHourlyRange": [
+      219,
+      297
+    ],
+    "oneBedroomMoverRange": [
+      697,
+      1316
+    ],
+    "oneBedroomDiyRange": [
+      232,
+      464
+    ],
+    "twoBedroomMoverRange": [
+      1187,
+      2219
+    ],
+    "twoBedroomDiyRange": [
+      345,
+      656
+    ],
+    "climateWearNote": "Downtown Bellevue luxury towers require $2M COIs, loading dock height checks, and WUTC-regulated crews.",
+    "businessDistricts": "Downtown Bellevue, Old Main, Spring District, Wilburton, Crossroads",
+    "regulatoryNote": "Washington WUTC tariff rules and strict high-rise dock scheduling."
+  },
+  {
+    "slug": "redmond-wa",
+    "city": "Redmond",
+    "state": "Washington",
+    "stateCode": "WA",
+    "region": "West",
+    "costMultiplier": 1.26,
+    "hourlyRange": [
+      158,
+      214
+    ],
+    "threeMoversHourlyRange": [
+      214,
+      290
+    ],
+    "oneBedroomMoverRange": [
+      680,
+      1285
+    ],
+    "oneBedroomDiyRange": [
+      229,
+      458
+    ],
+    "twoBedroomMoverRange": [
+      1159,
+      2167
+    ],
+    "twoBedroomDiyRange": [
+      341,
+      648
+    ],
+    "climateWearNote": "Downtown Redmond and Overlake mid-rises feature long interior corridors from subterranean loading bays.",
+    "businessDistricts": "Downtown Redmond, Overlake, Marymoor, Education Hill",
+    "regulatoryNote": "WUTC regulated rates and tech-corridor mid-rise elevator reservations."
+  },
+  {
+    "slug": "naperville-il",
+    "city": "Naperville",
+    "state": "Illinois",
+    "stateCode": "IL",
+    "region": "Midwest",
+    "costMultiplier": 1.12,
+    "hourlyRange": [
+      140,
+      190
+    ],
+    "threeMoversHourlyRange": [
+      190,
+      258
+    ],
+    "oneBedroomMoverRange": [
+      605,
+      1142
+    ],
+    "oneBedroomDiyRange": [
+      216,
+      432
+    ],
+    "twoBedroomMoverRange": [
+      1030,
+      1926
+    ],
+    "twoBedroomDiyRange": [
+      321,
+      611
+    ],
+    "climateWearNote": "Downtown Riverwalk and I-88 corridor apartments combine Chicagoland wage tiers with easier suburban truck parking.",
+    "businessDistricts": "Downtown Naperville, 5th Avenue Station, North Naperville, Route 59",
+    "regulatoryNote": "Illinois Commerce Commission (ICC) household goods license verification."
+  },
+  {
+    "slug": "schaumburg-il",
+    "city": "Schaumburg",
+    "state": "Illinois",
+    "stateCode": "IL",
+    "region": "Midwest",
+    "costMultiplier": 1.11,
+    "hourlyRange": [
+      139,
+      189
+    ],
+    "threeMoversHourlyRange": [
+      189,
+      255
+    ],
+    "oneBedroomMoverRange": [
+      599,
+      1132
+    ],
+    "oneBedroomDiyRange": [
+      215,
+      430
+    ],
+    "twoBedroomMoverRange": [
+      1021,
+      1909
+    ],
+    "twoBedroomDiyRange": [
+      320,
+      609
+    ],
+    "climateWearNote": "Woodfield corridor mid-rises and garden apartments require ICC-licensed movers and winter salt protection.",
+    "businessDistricts": "Woodfield Corridor, Algonquin Rd, Higgins Corridor",
+    "regulatoryNote": "Illinois ICC mover license and written estimate disclosure rules."
+  },
+  {
+    "slug": "reston-va",
+    "city": "Reston",
+    "state": "Virginia",
+    "stateCode": "VA",
+    "region": "South",
+    "costMultiplier": 1.2,
+    "hourlyRange": [
+      150,
+      204
+    ],
+    "threeMoversHourlyRange": [
+      204,
+      276
+    ],
+    "oneBedroomMoverRange": [
+      648,
+      1224
+    ],
+    "oneBedroomDiyRange": [
+      223,
+      447
+    ],
+    "twoBedroomMoverRange": [
+      1104,
+      2064
+    ],
+    "twoBedroomDiyRange": [
+      332,
+      632
+    ],
+    "climateWearNote": "Reston Town Center high-rises enforce strict loading dock windows, $2M COI filings, and masonry/floor protection.",
+    "businessDistricts": "Reston Town Center, Lake Anne, Wiehle-Reston East, South Lakes",
+    "regulatoryNote": "Virginia DMV HHG certificate and Reston Town Center dock permits."
+  },
+  {
+    "slug": "arlington-va",
+    "city": "Arlington",
+    "state": "Virginia",
+    "stateCode": "VA",
+    "region": "South",
+    "costMultiplier": 1.26,
+    "hourlyRange": [
+      158,
+      214
+    ],
+    "threeMoversHourlyRange": [
+      214,
+      290
+    ],
+    "oneBedroomMoverRange": [
+      680,
+      1285
+    ],
+    "oneBedroomDiyRange": [
+      229,
+      458
+    ],
+    "twoBedroomMoverRange": [
+      1159,
+      2167
+    ],
+    "twoBedroomDiyRange": [
+      341,
+      648
+    ],
+    "climateWearNote": "Rosslyn-Ballston corridor glass towers require $2M COIs, elevator padding, and County temporary street parking signs.",
+    "businessDistricts": "Clarendon, Ballston, Rosslyn, Crystal City/National Landing, Courthouse",
+    "regulatoryNote": "Arlington County temporary 'No Parking' signs (applied 5 days prior) + tower COI."
+  },
+  {
+    "slug": "bethesda-md",
+    "city": "Bethesda",
+    "state": "Maryland",
+    "stateCode": "MD",
+    "region": "South",
+    "costMultiplier": 1.24,
+    "hourlyRange": [
+      155,
+      211
+    ],
+    "threeMoversHourlyRange": [
+      211,
+      285
+    ],
+    "oneBedroomMoverRange": [
+      670,
+      1265
+    ],
+    "oneBedroomDiyRange": [
+      227,
+      454
+    ],
+    "twoBedroomMoverRange": [
+      1141,
+      2133
+    ],
+    "twoBedroomDiyRange": [
+      338,
+      643
+    ],
+    "climateWearNote": "Woodmont Triangle and Bethesda Row luxury high-rises mandate 3-hour dock bookings and $2M insurance certificates.",
+    "businessDistricts": "Bethesda Row, Woodmont Triangle, North Bethesda/Pike & Rose",
+    "regulatoryNote": "Montgomery County consumer protection rules and luxury building COI."
+  },
+  {
+    "slug": "ann-arbor-mi",
+    "city": "Ann Arbor",
+    "state": "Michigan",
+    "stateCode": "MI",
+    "region": "Midwest",
+    "costMultiplier": 1.02,
+    "hourlyRange": [
+      128,
+      173
+    ],
+    "threeMoversHourlyRange": [
+      173,
+      235
+    ],
+    "oneBedroomMoverRange": [
+      551,
+      1040
+    ],
+    "oneBedroomDiyRange": [
+      207,
+      414
+    ],
+    "twoBedroomMoverRange": [
+      938,
+      1754
+    ],
+    "twoBedroomDiyRange": [
+      308,
+      585
+    ],
+    "climateWearNote": "Late-August U-M lease turnover and historic Kerrytown house-apartments drive seasonal demand spikes.",
+    "businessDistricts": "Kerrytown, Main Street, State Street, Burns Park, South University",
+    "regulatoryNote": "Book 60 days ahead for late-August Ann Arbor student lease week."
+  },
+  {
+    "slug": "boulder-co",
+    "city": "Boulder",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "region": "West",
+    "costMultiplier": 1.16,
+    "hourlyRange": [
+      145,
+      197
+    ],
+    "threeMoversHourlyRange": [
+      197,
+      267
+    ],
+    "oneBedroomMoverRange": [
+      626,
+      1183
+    ],
+    "oneBedroomDiyRange": [
+      220,
+      440
+    ],
+    "twoBedroomMoverRange": [
+      1067,
+      1995
+    ],
+    "twoBedroomDiyRange": [
+      327,
+      622
+    ],
+    "climateWearNote": "The Hill and Pearl Street apartments face intense late-July/August CU lease gaps and narrow mountain-view streets.",
+    "businessDistricts": "Pearl Street, Mapleton Hill, University Hill, Gunbarrel, Boulder Junction",
+    "regulatoryNote": "Colorado PUC mover permit and mid-August Boulder lease-gap planning."
+  },
+  {
+    "slug": "provo-ut",
+    "city": "Provo",
+    "state": "Utah",
+    "stateCode": "UT",
+    "region": "West",
+    "costMultiplier": 0.94,
+    "hourlyRange": [
+      118,
+      160
+    ],
+    "threeMoversHourlyRange": [
+      160,
+      216
+    ],
+    "oneBedroomMoverRange": [
+      508,
+      959
+    ],
+    "oneBedroomDiyRange": [
+      199,
+      399
+    ],
+    "twoBedroomMoverRange": [
+      865,
+      1617
+    ],
+    "twoBedroomDiyRange": [
+      297,
+      564
+    ],
+    "climateWearNote": "High student and young-family turnover around BYU and Silicon Slopes keeps 2-person crew rates competitive.",
+    "businessDistricts": "Downtown Provo,Joaquin, Riverwoods, East Bay",
+    "regulatoryNote": "Standard 2-hour minimums; book early for April and August semester transitions."
+  },
+  {
+    "slug": "durham-chapel-hill-nc",
+    "city": "Durham-Chapel Hill",
+    "state": "North Carolina",
+    "stateCode": "NC",
+    "region": "South",
+    "costMultiplier": 0.96,
+    "hourlyRange": [
+      120,
+      163
+    ],
+    "threeMoversHourlyRange": [
+      163,
+      221
+    ],
+    "oneBedroomMoverRange": [
+      518,
+      979
+    ],
+    "oneBedroomDiyRange": [
+      201,
+      403
+    ],
+    "twoBedroomMoverRange": [
+      883,
+      1651
+    ],
+    "twoBedroomDiyRange": [
+      300,
+      570
+    ],
+    "climateWearNote": "Franklin Street and Meadowmont apartments follow NCUC tariff rules with heavy May/August academic peaks.",
+    "businessDistricts": "Franklin Street, Meadowmont, Southern Village, Carrboro",
+    "regulatoryNote": "NCUC Maximum Rate Tariff rules protect tenants from surprise surcharges."
+  },
+  {
+    "slug": "bakersfield-ca",
+    "city": "Bakersfield",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.03,
+    "hourlyRange": [
+      129,
+      175
+    ],
+    "threeMoversHourlyRange": [
+      175,
+      237
+    ],
+    "oneBedroomMoverRange": [
+      556,
+      1051
+    ],
+    "oneBedroomDiyRange": [
+      208,
+      416
+    ],
+    "twoBedroomMoverRange": [
+      948,
+      1772
+    ],
+    "twoBedroomDiyRange": [
+      309,
+      588
+    ],
+    "climateWearNote": "Single- and two-story garden apartments with adjacent carports make loading 15-ft trucks fast.",
+    "businessDistricts": "Downtown Arts District, Seven Oaks, Rosedale, Riverwalk",
+    "regulatoryNote": "California BHGS licensed movers and early morning summer starts."
+  },
+  {
+    "slug": "modesto-ca",
+    "city": "Modesto",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.04,
+    "hourlyRange": [
+      130,
+      177
+    ],
+    "threeMoversHourlyRange": [
+      177,
+      239
+    ],
+    "oneBedroomMoverRange": [
+      562,
+      1061
+    ],
+    "oneBedroomDiyRange": [
+      209,
+      417
+    ],
+    "twoBedroomMoverRange": [
+      957,
+      1789
+    ],
+    "twoBedroomDiyRange": [
+      310,
+      590
+    ],
+    "climateWearNote": "Accessible Central Valley garden complexes keep carry distances short under California regulated tariffs.",
+    "businessDistricts": "Downtown 10th St, Roseburg, Village One, College Area",
+    "regulatoryNote": "California BHGS permit and Double Drive Time rules."
+  },
+  {
+    "slug": "hendersonville-tn",
+    "city": "Hendersonville",
+    "state": "Tennessee",
+    "stateCode": "TN",
+    "region": "South",
+    "costMultiplier": 0.9,
+    "hourlyRange": [
+      112,
+      153
+    ],
+    "threeMoversHourlyRange": [
+      153,
+      207
+    ],
+    "oneBedroomMoverRange": [
+      486,
+      918
+    ],
+    "oneBedroomDiyRange": [
+      196,
+      392
+    ],
+    "twoBedroomMoverRange": [
+      828,
+      1548
+    ],
+    "twoBedroomDiyRange": [
+      291,
+      554
+    ],
+    "climateWearNote": "Lakefront and Indian Lake mid-rise apartments offer wide surface parking and affordable Middle Tennessee labor.",
+    "businessDistricts": "Indian Lake Village, Walton Ferry, Main Street Corridor",
+    "regulatoryNote": "Standard 2-hour crew minimums plus 1 hour Nashville-metro travel time."
+  },
+  {
+    "slug": "boca-raton-fl",
+    "city": "Boca Raton",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 1.06,
+    "hourlyRange": [
+      132,
+      180
+    ],
+    "threeMoversHourlyRange": [
+      180,
+      244
+    ],
+    "oneBedroomMoverRange": [
+      572,
+      1081
+    ],
+    "oneBedroomDiyRange": [
+      211,
+      421
+    ],
+    "twoBedroomMoverRange": [
+      975,
+      1823
+    ],
+    "twoBedroomDiyRange": [
+      313,
+      596
+    ],
+    "climateWearNote": "Mizner Park and Palmetto Park luxury condos enforce strict $2M COI, elevator reservations, and weekday-only moves.",
+    "businessDistricts": "Mizner Park, Royal Palm, Downtown Boca, Town Center",
+    "regulatoryNote": "Palm Beach County mover registration and mandatory HOA COI approval."
+  },
+  {
+    "slug": "clearwater-fl",
+    "city": "Clearwater",
+    "state": "Florida",
+    "stateCode": "FL",
+    "region": "South",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Coastal barrier-island causeway traffic and condo elevator bookings shape 1- and 2-bedroom moving times.",
+    "businessDistricts": "Downtown Cleveland St, Clearwater Beach, Countryside, Feather Sound",
+    "regulatoryNote": "Pinellas County / Florida IM mover registration and condo elevator pads."
+  },
+  {
+    "slug": "peoria-il",
+    "city": "Peoria",
+    "state": "Illinois",
+    "stateCode": "IL",
+    "region": "Midwest",
+    "costMultiplier": 0.95,
+    "hourlyRange": [
+      119,
+      162
+    ],
+    "threeMoversHourlyRange": [
+      162,
+      218
+    ],
+    "oneBedroomMoverRange": [
+      513,
+      969
+    ],
+    "oneBedroomDiyRange": [
+      200,
+      401
+    ],
+    "twoBedroomMoverRange": [
+      874,
+      1634
+    ],
+    "twoBedroomDiyRange": [
+      298,
+      567
+    ],
+    "climateWearNote": "Warehouse District lofts and bluff-top apartments follow Illinois ICC household goods tariff rules.",
+    "businessDistricts": "Warehouse District, West Bluff, Peoria Heights, Grand Prairie",
+    "regulatoryNote": "Illinois ICC licensed movers and winter stair salt precautions."
+  },
+  {
+    "slug": "springfield-mo",
+    "city": "Springfield",
+    "state": "Missouri",
+    "stateCode": "MO",
+    "region": "Midwest",
+    "costMultiplier": 0.86,
+    "hourlyRange": [
+      108,
+      146
+    ],
+    "threeMoversHourlyRange": [
+      146,
+      198
+    ],
+    "oneBedroomMoverRange": [
+      464,
+      877
+    ],
+    "oneBedroomDiyRange": [
+      192,
+      384
+    ],
+    "twoBedroomMoverRange": [
+      791,
+      1479
+    ],
+    "twoBedroomDiyRange": [
+      286,
+      543
+    ],
+    "climateWearNote": "Low Ozarks labor costs and easy surface parking make full-service 1-bedroom moves possible under $550.",
+    "businessDistricts": "Downtown Walnut St, Galloway Village, Rountree, Chesterfield",
+    "regulatoryNote": "MoDOT household goods authority and 2-hour weekday minimums."
+  },
+  {
+    "slug": "sioux-city-ia",
+    "city": "Sioux City",
+    "state": "Iowa",
+    "stateCode": "IA",
+    "region": "Midwest",
+    "costMultiplier": 0.86,
+    "hourlyRange": [
+      108,
+      146
+    ],
+    "threeMoversHourlyRange": [
+      146,
+      198
+    ],
+    "oneBedroomMoverRange": [
+      464,
+      877
+    ],
+    "oneBedroomDiyRange": [
+      192,
+      384
+    ],
+    "twoBedroomMoverRange": [
+      791,
+      1479
+    ],
+    "twoBedroomDiyRange": [
+      286,
+      543
+    ],
+    "climateWearNote": "Historic Fourth Street lofts and tri-state IA/NE/SD border location offer budget-friendly moving rates.",
+    "businessDistricts": "Historic Fourth Street, Morningside, Whispering Creek, Northside",
+    "regulatoryNote": "Verify interstate USDOT authority if crossing into NE or SD."
+  },
+  {
+    "slug": "cheektowaga-ny",
+    "city": "Cheektowaga",
+    "state": "New York",
+    "stateCode": "NY",
+    "region": "Northeast",
+    "costMultiplier": 1.02,
+    "hourlyRange": [
+      128,
+      173
+    ],
+    "threeMoversHourlyRange": [
+      173,
+      235
+    ],
+    "oneBedroomMoverRange": [
+      551,
+      1040
+    ],
+    "oneBedroomDiyRange": [
+      207,
+      414
+    ],
+    "twoBedroomMoverRange": [
+      938,
+      1754
+    ],
+    "twoBedroomDiyRange": [
+      308,
+      585
+    ],
+    "climateWearNote": "Garden-style apartment complexes with surface lots allow close truck staging outside heavy winter blizzards.",
+    "businessDistricts": "Walden Corridor, Union Road, Depew Border, Airport Plaza",
+    "regulatoryNote": "NYSDOT carrier licensing and winter walkway snow clearing."
+  },
+  {
+    "slug": "pasadena-ca",
+    "city": "Pasadena",
+    "state": "California",
+    "stateCode": "CA",
+    "region": "West",
+    "costMultiplier": 1.21,
+    "hourlyRange": [
+      151,
+      206
+    ],
+    "threeMoversHourlyRange": [
+      206,
+      278
+    ],
+    "oneBedroomMoverRange": [
+      653,
+      1234
+    ],
+    "oneBedroomDiyRange": [
+      224,
+      449
+    ],
+    "twoBedroomMoverRange": [
+      1113,
+      2081
+    ],
+    "twoBedroomDiyRange": [
+      334,
+      635
+    ],
+    "climateWearNote": "Old Pasadena courtyard lofts and Playhouse District mid-rises require street meter permits and California DDT.",
+    "businessDistricts": "Old Pasadena, Playhouse Village, South Lake, Madison Heights",
+    "regulatoryNote": "City of Pasadena temporary overnight/moving parking permits + CA DDT."
+  },
+  {
+    "slug": "concord-nh",
+    "city": "Concord",
+    "state": "New Hampshire",
+    "stateCode": "NH",
+    "region": "Northeast",
+    "costMultiplier": 1.06,
+    "hourlyRange": [
+      132,
+      180
+    ],
+    "threeMoversHourlyRange": [
+      180,
+      244
+    ],
+    "oneBedroomMoverRange": [
+      572,
+      1081
+    ],
+    "oneBedroomDiyRange": [
+      211,
+      421
+    ],
+    "twoBedroomMoverRange": [
+      975,
+      1823
+    ],
+    "twoBedroomDiyRange": [
+      313,
+      596
+    ],
+    "climateWearNote": "Historic Main Street brick apartments and three-story walk-ups require stair straps and winter floor runners.",
+    "businessDistricts": "Downtown Main St, South End, Heights, Penacook",
+    "regulatoryNote": "Standard 2- to 3-hour crew minimums and New England winter prep."
+  }
+]

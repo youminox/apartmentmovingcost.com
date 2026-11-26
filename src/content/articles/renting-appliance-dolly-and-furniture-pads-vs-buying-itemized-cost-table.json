@@ -1,0 +1,281 @@
+{
+  "slug": "renting-appliance-dolly-and-furniture-pads-vs-buying-itemized-cost-table",
+  "pillar": "movers-vs-diy-truck-rental-costs",
+  "path": "/movers-vs-diy-truck-rental-costs/renting-appliance-dolly-and-furniture-pads-vs-buying-itemized-cost-table/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "full cost breakdown table renting appliance dolly and furniture pads vs buying t20",
+  "title": "Line-Item Budget Worksheet for Truck Counter Dolly & Blanket Rental Vs. Buying [Case #20]",
+  "seoTitle": "Itemized Dolly & Pad Rental vs. Buying Cost Table (Case #20)",
+  "metaDescription": "Case #20 spreadsheet: truck counter dolly & pad rental fees vs. buying DIY gear and full-service movers across 1BR–3BR moves. Run our cost calculator.",
+  "excerpt": "Comparing '$10/day dolly' counter stickers against buying your own apartment moving kit requires tracking truck mileage, $3.55/gal fuel burn, multi-day rental stacking, and mover travel charges side by side. This Case #20 spreadsheet maps every line item across 1-bedroom, 2-bedroom, and 3-bedroom moves.",
+  "quickAnswer": "In this Case #20 itemized worksheet, renting a counter dolly plus pads keeps a 1-day 1-bedroom local move (12 mi) at $170–$263 versus $175–$283 with an owned DIY kit ($95–$160 materials) and $820–$1,530 for two full-service movers. By the time you step up to a 2-day 160-mile 2-bedroom move or 3-day 600-mile 3-bedroom move, counter equipment rental fees climb to $65–$175+ with zero asset value left—making your owned kit cheaper ($469–$705 for 2BR; $1,334–$1,948 for 3BR) than counter rentals and $1,244–$4,724 below full-service carriers.",
+  "readingMinutes": 10,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic horizontal view in a bright modern US apartment service elevator vestibule showing a black glass-filled nylon convertible hand truck in four-wheel platform mode loaded with uniform 32-ECT medium corrugated moving boxes, beside four interlocking modular plastic dollies and neatly folded heavy blankets, zero text, zero logos, zero watermarks",
+    "alt": "Glass-filled nylon convertible hand truck in platform mode loaded with uniform 32-ECT moving boxes in an apartment service elevator lobby"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Case #20 Methodology: How Counter Equipment Add-Ons Stack Across Move Days"
+    },
+    {
+      "type": "p",
+      "text": "Rental truck companies structure equipment accessories differently from base truck mileage. On local 1-day pickups, counter pricing runs roughly $7–$12/day for a standard hand dolly, $10–$15/day for an appliance cart, and $10–$15 per dozen furniture pads—meaning a 1-bedroom setup (1 dolly + 12 pads) adds $25–$45. On multi-day one-way moves, however, counters multiply those accessories across 2 to 5 days or charge tiered trip packages ($65–$120 for 2-day 2BR kits; $95–$175 for 3-day 3BR kits)."
+    },
+    {
+      "type": "p",
+      "text": "To compare cleanly in Case #20, every column locks in identical truck base rates ($30–$40/day 1BR; $40–$55/day 2BR; $50–$70/day 3BR), exact mileage rates, $3.55/gal unleaded gasoline at 10 mpg ($0.355/mile), $15–$38/day truck damage waivers, and standardized apartment material kits ($95–$160 1BR, $145–$235 2BR, $205–$330 3BR)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Case #20 Inflection Point: Day 2 Is Where Counter Rentals Lose to Ownership",
+      "text": "On a 1-day local move, counter dolly and pad rentals sit essentially neck-and-neck with an owned DIY materials kit—but you surrender all gear at drop-off. From Day 2 onward (any 160+ mile move or second local move), counter add-ons cost more cash outright than owning reusable gear."
+    },
+    {
+      "type": "h2",
+      "text": "Worksheet A: 1-Bedroom Local 12-Mile Move (Counter Gear vs. Owned Kit vs. Movers)"
+    },
+    {
+      "type": "p",
+      "text": "For a 1-bedroom apartment (420 cu ft / 3,200 lbs) relocating 12 miles locally (24 round-trip odometer miles on a 12–15 ft truck), your core equipment choices do not alter truck base fees or fuel burn—they change what you spend on accessories and what you own Monday morning. Notice how full-service 2-mover crews eliminate equipment purchasing altogether while billing $650–$1,225 in hourly crew and travel labor."
+    },
+    {
+      "type": "table",
+      "caption": "Case #20 Worksheet A: 1-Bedroom (420 Cu Ft / 3,200 Lbs) Local 12-Mile Move Itemized Comparison",
+      "headers": [
+        "Worksheet Line Item",
+        "DIY 15-Ft Truck + Counter Dolly/Pads",
+        "DIY 15-Ft Truck + Owned DIY Kit",
+        "Hybrid (Owned Kit + 2-Hr Load Help)",
+        "Full-Service 2 Movers (Self-Pack vs. Full)"
+      ],
+      "rows": [
+        [
+          "Crew Labor (On-Site + 1-Hr Travel)",
+          "$0",
+          "$0",
+          "$170–$290 (2-hr loading helpers)",
+          "$650–$1,225 (4–6 hrs + 1 hr @ $130–$175)"
+        ],
+        [
+          "Truck Daily Base (1 Day, 12–15 Ft)",
+          "$30–$40",
+          "$30–$40",
+          "$30–$40",
+          "Included in carrier transport"
+        ],
+        [
+          "Mileage (24 mi RT) / Local Carrier Fee",
+          "$26–$36 (@ $1.09–$1.49/mi)",
+          "$26–$36 (@ $1.09–$1.49/mi)",
+          "$26–$36 (@ $1.09–$1.49/mi)",
+          "$75–$145 flat local transport"
+        ],
+        [
+          "Gasoline ($3.55/gal @ 10 mpg)",
+          "$9",
+          "$9",
+          "$9",
+          "Included in transport"
+        ],
+        [
+          "Counter Damage Waiver ($15–$38/Day)",
+          "$15–$38",
+          "$15–$38",
+          "$15–$38",
+          "$0 ($0.60/lb base valuation)"
+        ],
+        [
+          "Dollies & Pads (Counter vs. Owned)",
+          "$25–$45 (rented dolly + 12 pads)",
+          "Included in $95–$160 kit + owned gear",
+          "Included in $95–$160 kit + owned gear",
+          "Included in crew rate"
+        ],
+        [
+          "35 Boxes, Tape & Mattress Bag",
+          "$65–$95 (boxes/tape/bag only)",
+          "$95–$160 (full DIY box & pad kit)",
+          "$95–$160 (full DIY box & pad kit)",
+          "$95–$160 DIY / $290–$520 mover-pack"
+        ],
+        [
+          "Total Spend & Post-Move Asset Value",
+          "$170–$263 ($0 gear kept)",
+          "$175–$283 (Reusable pads/kit kept)",
+          "$345–$573 (Reusable pads/kit kept)",
+          "$820–$1,530 DIY-Pack / $1,015–$1,890 Full"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Worksheet B: Multi-Day 2-Bedroom (160 Mi) & 3-Bedroom (600 Mi) Cost Spreadsheet"
+    },
+    {
+      "type": "p",
+      "text": "Once a move crosses 50 miles or requires 18–24 furniture blankets for a 2-bedroom (680 cu ft / 5,400 lbs) or 3-bedroom apartment (980 cu ft / 7,800 lbs), multi-day rental accessory fees tilt sharply in favor of buying your own boxes and reusable gear. Full-service movers jump to weight-based interstate tariffs ($0.42–$0.64/lb at 600 miles = $3,276–$4,992 for 7,800 lbs) plus $780–$1,350 linehaul transport."
+    },
+    {
+      "type": "table",
+      "caption": "Case #20 Worksheet B: Multi-Day 2BR Regional (160 Mi) & 3BR Interstate (600 Mi) Itemized Totals",
+      "headers": [
+        "Worksheet Line Item",
+        "2BR 160-Mi DIY (Counter vs. Owned)",
+        "2BR 160-Mi Full-Service 3 Movers",
+        "3BR 600-Mi DIY (Counter vs. Owned)",
+        "3BR 600-Mi Full-Service 4 Movers"
+      ],
+      "rows": [
+        [
+          "Labor / Weight Linehaul",
+          "$0 DIY (or +$170–$290 helpers)",
+          "$1,188–$1,944 (5,400 lbs @ $0.22–$0.36/lb)",
+          "$0 DIY (or +$170–$290 helpers)",
+          "$3,276–$4,992 (7,800 lbs @ $0.42–$0.64/lb)"
+        ],
+        [
+          "Truck Base & One-Way Mileage / Transport",
+          "$237–$337 (2d @ $40–$55 + 160 mi @ $0.98–$1.42)",
+          "$380–$690 regional transport",
+          "$810–$1,158 (3d @ $50–$70 + 600 mi @ $1.10–$1.58)",
+          "$780–$1,350 interstate transport"
+        ],
+        [
+          "Fuel ($3.55/gal @ 10 mpg)",
+          "$57 (160 mi)",
+          "Included",
+          "$213 (600 mi)",
+          "Included"
+        ],
+        [
+          "Truck Waiver ($15–$38/day)",
+          "$30–$76 (2 days)",
+          "$0 ($0.60/lb base)",
+          "$45–$114 (3 days)",
+          "$0 ($0.60/lb base)"
+        ],
+        [
+          "Equipment & Packing Materials Line",
+          "$165–$265 counter vs. $145–$235 owned",
+          "$145–$235 DIY / $460–$820 mover-pack",
+          "$245–$395 counter vs. $205–$330 owned",
+          "$205–$330 DIY / $680–$1,180 mover-pack"
+        ],
+        [
+          "All-In Bottom Line",
+          "$489–$735 Counter / $469–$705 Owned",
+          "$1,713–$2,869 (DIY-Pack)",
+          "$1,313–$1,880 Counter / $1,273–$1,815 Owned",
+          "$4,261–$6,672 (DIY-Pack)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Matching Owned Hand Trucks, Modular Dollies & 32-ECT Boxes to Apartment Layouts"
+    },
+    {
+      "type": "p",
+      "text": "Buying your own moving hardware also eliminates the one-size-fits-none problem of rental counter steel hand trucks—which weigh 35+ lbs empty and scrape tight apartment baseboards. Selecting purpose-built nylon convertible carts, modular interlocking platforms, and certified 32-ECT cartons lets you glide smoothly across freight elevators, curb lips, and narrow studio corridors."
+    },
+    {
+      "type": "table",
+      "caption": "Case #20 Equipment Matrix: Owned Carts, Interlocking Dollies & Certified 32-ECT Kits",
+      "headers": [
+        "Equipment / Material Item",
+        "Physical Capacity & Grade",
+        "Dimensions / Pack Count",
+        "Apartment Moving Advantage Over Counter Gear"
+      ],
+      "rows": [
+        [
+          "Harper Trucks 700-Lb Convertible Hand Truck & Cart",
+          "600 lb Upright / 700 lb 4-Wheel Platform",
+          "Glass-Filled Nylon | 8\" Solid Rubber + Stair Glides",
+          "Lighter than steel; converts in seconds for tall freight-elevator box stacks"
+        ],
+        [
+          "Ronlap Interlocking 4-Wheel Plastic Dollies",
+          "500 lb per Panel | Modular Snap-Together",
+          "4-Pack (16\" x 11\" panels)",
+          "Custom deck width fits wide file cabinets, plants, or stacked storage totes effortlessly"
+        ],
+        [
+          "Uboxes Economy Studio & 1BR Box Kit",
+          "32 ECT Edge-Crush Certified Corrugated",
+          "20 Boxes (Small/Medium) + Tape + Marker",
+          "Uniform carton footprints lock tight inside trucks without collapsing under top layers"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Worksheet Action Plan Before Checkout"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enter Exact Rental Days First to Spot Counter Rate Creep",
+          "text": "Check whether your move spans 1 day locally or 2–5 days regionally; any 2+ day rental pushes counter dolly and blanket fees above owning a multi-use kit."
+        },
+        {
+          "name": "Match Cart Format to Your Building's Elevator or Curb Profile",
+          "text": "Pick a convertible 2-in-1 nylon platform cart for long freight elevator runs, or modular interlocking 4-wheel panels for oversized dressers and heavy planters."
+        },
+        {
+          "name": "Order Certified 32-ECT Uniform Cartons Instead of Grocery Liquor Boxes",
+          "text": "Standardized 32-ECT boxes stack five-high inside a 15-ft or 20-ft box truck without buckling, cutting load shifts and saving 20% in truck cubic space."
+        },
+        {
+          "name": "Add Walk-Up & Long-Carry Penalties Only to the Full-Service Column",
+          "text": "Add $55–$340 stair fees, $65–$135 long carries (>75 ft), and 0.5–3.0 extra crew hours to mover estimates while keeping DIY stair costs at $0 (or $170–$290 for 2-hr loaders)."
+        },
+        {
+          "name": "Verify Trunk or Closet Storage Space Before Clicking Buy",
+          "text": "Flat-pack interlocking 16\" x 11\" dolly panels and folded nylon hand trucks tuck neatly behind apartment hall closets—ensuring zero clutter after move-in."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare owned equipment against counter rentals and full-service movers with your exact floor plan inside our Movers vs. DIY Rental Truck Comparator or Apartment Moving Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does a 32-ECT corrugated box rating matter on a moving worksheet?",
+      "a": "32-ECT (Edge Crush Test) specifies that a carton edge withstands 32 lbs per linear inch of vertical stacking pressure—allowing safe 4-to-5-box tiers inside a 15-to-26-ft box truck without crushing fragile kitchenware or requiring expensive re-packing."
+    },
+    {
+      "q": "How much does renting an appliance dolly at the truck counter add on a 3-day interstate move?",
+      "a": "Multi-day counter rentals for an appliance dolly plus 18–24 moving blankets typically run $65–$175+ depending on branch rates and trip tier, while returning zero asset value at drop-off."
+    },
+    {
+      "q": "Do full-service movers charge extra for long carries or freight elevators?",
+      "a": "Yes. Carrying beyond 75 ft from the loading curb adds $65–$135, reserved freight elevators add 0.5–1.0 crew hours plus $45–$95, and shared passenger elevators add 1.0–1.75 crew hours plus $85–$175."
+    },
+    {
+      "q": "Can four interlocking 16\" x 11\" plastic dollies replace a standard mover's wooden 4-wheeler?",
+      "a": "Yes—for flat lobbies, freight elevators, and hardwood hallways. Each panel supports up to 500 lbs, and snapping two or four panels together adapts cleanly to wide sofas, planters, or stacked plastic bins."
+    }
+  ],
+  "amazonProductIds": [
+    "harper-trucks-700-lb-glass-filled-nylon-convertible-hand-truck-a",
+    "interlocking-4-wheel-plastic-furniture-dollies-500-lb-capacity-4",
+    "uboxes-economy-studio-and-1-bedroom-apartment-moving-box-kit-20-"
+  ],
+  "related": [
+    "/movers-vs-diy-truck-rental-costs/",
+    "/movers-vs-diy-truck-rental-costs/renting-appliance-dolly-and-furniture-pads-vs-buying-hidden-fees-and-time/",
+    "/movers-vs-diy-truck-rental-costs/portable-moving-container-pods-vs-apartment-movers/",
+    "/movers-vs-diy-truck-rental-costs/portable-moving-container-pods-vs-apartment-movers-itemized-cost-table/",
+    "/moving-dollies-straps-and-sliders/cosco-shifter-vs-stanley-ft585-2-in-1-folding-truck/"
+  ]
+}

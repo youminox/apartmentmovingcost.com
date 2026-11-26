@@ -1,0 +1,205 @@
+{
+  "slug": "additional-insured-and-waiver-of-subrogation-on-cois-verification-checklist",
+  "pillar": "moving-quotes-insurance-and-hidden-fees",
+  "path": "/moving-quotes-insurance-and-hidden-fees/additional-insured-and-waiver-of-subrogation-on-cois-verification-checklist/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "renter audit questions additional insured and waiver of subrogation on cois",
+  "title": "Step-by-Step Renter Verification Checklist: Additional Insured Endorsement Wording on Mover COIs",
+  "seoTitle": "Additional Insured Endorsement Wording: COI Verification Checklist",
+  "metaDescription": "Verify additional insured endorsement wording, ACORD 25 limits, and waiver of subrogation before a $650–$2,300 apartment move. Compare DIY costs now.",
+  "excerpt": "Follow this line-by-line ACORD 25 inspection checklist to verify Additional Insured wording, Primary & Non-Contributory status, and Waiver of Subrogation riders before booking your movers. Includes email scripts, written quote clauses, and box-prep benchmarks to stay inside strict elevator windows.",
+  "quickAnswer": "Before paying a booking deposit on a $650–$2,300 local apartment move, verify seven ACORD 25 COI items in writing: exact landlord LLC and management names in the Description of Operations box, checked 'ADDL INSD' and 'SUBR WVD' boxes, $1M–$2M CGL and statutory Workers' Comp limits, policy expiration dates beyond move day, and capped COI fees ($0–$50 standard or $50–$125 with Waiver of Subrogation). Locking down COI approval at least 5 business days early prevents $130–$295/hr elevator delays and lets you finish cleanly inside a reserved 3- to 4-hour freight slot.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic editorial photo inside an organized American one-bedroom apartment prior to moving day, neatly stacked 32-ECT cardboard moving boxes sealed cleanly with clear packing tape arranged along a bright wall beside a wooden dining table holding a laptop, pen, and crisp insurance paperwork folder, warm morning sunlight through apartment blinds, 35mm lens, zero readable text, zero logos, no watermarks",
+    "alt": "Stacked apartment moving boxes sealed with clear packing tape beside an organized move-day folder on a dining table"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Pre-Deposit COI Auditing Saves Both Time and Money"
+    },
+    {
+      "type": "p",
+      "text": "On a 1-bedroom apartment move (420 cu ft, 3,200 lbs) or 2-bedroom move (680 cu ft, 5,400 lbs), your mover's hourly clock ($130–$235/hr plus a 1.0-hour travel fee) is tightly linked to your building's reserved freight elevator window. Most urban high-rises grant a rigid 3- to 4-hour move slot and refuse to release the elevator key until management signs off on the mover's Certificate of Insurance. Auditing your mover's COI capability before putting down a deposit guarantees you never book a budget carrier that lacks $2M General Liability, statutory Workers' Compensation, or Waiver of Subrogation riders."
+    },
+    {
+      "type": "h2",
+      "text": "Line-by-Line ACORD 25 COI Verification Checklist"
+    },
+    {
+      "type": "p",
+      "text": "When your moving coordinator emails the draft ACORD 25 PDF, audit every section against your leasing office's COI requirements sheet using the table below before forwarding it to building management."
+    },
+    {
+      "type": "table",
+      "caption": "ACORD 25 Certificate of Insurance Field-by-Field Renter Audit Table",
+      "headers": [
+        "ACORD 25 Section",
+        "What to Verify",
+        "Typical US Apartment Requirement",
+        "Action If Missing or Wrong"
+      ],
+      "rows": [
+        [
+          "Insured Box (Top Left)",
+          "Legal name & address match USDOT carrier on your written quote",
+          "Exact operating mover (never a broker DBA)",
+          "Stop—request COI from the actual operating carrier"
+        ],
+        [
+          "Commercial General Liability",
+          "Occurrence box checked + policy number + active dates",
+          "$1,000,000 per occurrence / $2,000,000 general aggregate",
+          "Confirm whether Umbrella policy bridges gap"
+        ],
+        [
+          "Automobile Liability",
+          "'Any Auto' or 'Scheduled/Hired Autos' checked",
+          "$1,000,000 Combined Single Limit (CSL)",
+          "Required for loading-dock and garage entry"
+        ],
+        [
+          "Umbrella / Excess Liability",
+          "Active limit if tower requires >$2M total coverage",
+          "$1,000,000–$5,000,000 (Class-A high-rises)",
+          "Verify before booking—small local crews often lack $5M"
+        ],
+        [
+          "Workers' Compensation",
+          "Per Statute box checked + Employers' Liability limits",
+          "$500,000–$1,000,000 each accident / disease",
+          "Reject 'exempt sole proprietor' workarounds"
+        ],
+        [
+          "ADDL INSD & SUBR WVD Columns",
+          "'Y' or 'X' marked on CGL, Auto, and Workers' Comp rows",
+          "Required wherever landlord demands AI or Waiver",
+          "Have insurance producer update form + attach ISO rider"
+        ],
+        [
+          "Description of Operations",
+          "Exact Owner LLC, Management Co., Unit #, Move Date, Primary & Non-Contributory",
+          "Verbatim copy-paste from landlord sample COI",
+          "Correct any typo or missing 'LLC' before submitting"
+        ],
+        [
+          "Certificate Holder Box",
+          "Landlord or Management Company mailing address",
+          "Exact address listed on leasing office instructions",
+          "Update to match building compliance portal records"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Audit Questions to Email Every Mover Before Paying a Deposit"
+    },
+    {
+      "type": "p",
+      "text": "Copy and paste these five questions into your quote-comparison emails. Reputable, fully insured US apartment movers answer all five cleanly within one business day:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "1. Will the exact legal entity performing my move match the 'Insured' name on the COI, or do you subcontract any part of the job?",
+        "2. Here are the COI requirement sheets for BOTH my move-out and move-in buildings: do your current policies meet all CGL, Commercial Auto, Umbrella, and Workers' Compensation limits shown?",
+        "3. What is your exact flat fee—if any—for issuing Additional Insured (Primary & Non-Contributory) and Waiver of Subrogation endorsements for both addresses?",
+        "4. Can your insurance broker deliver draft ACORD 25 certificates—plus actual ISO endorsement pages (CG 20 10 / CG 24 04 / WC 00 03 13) if requested—at least 7 business days before my move date?",
+        "5. If your COI is rejected by building management due to missing wording or coverage gaps after I provided the sample sheet 10+ days early, do you guarantee a full deposit refund without penalty?"
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Include Written COI Guarantee Language on Your Order for Service",
+      "text": "Ask the estimator to add one sentence to your booking confirmation: 'Deposit is 100% refundable if Carrier fails to deliver compliant COIs matching the attached origin and destination building requirements at least 5 business days prior to scheduled pickup.' Any legitimate licensed mover accepts this clause without hesitation; an uninsured rogue operator will dodge it immediately."
+    },
+    {
+      "type": "h2",
+      "text": "Packing Ahead to Beat Your Building's Strict Freight Elevator Window"
+    },
+    {
+      "type": "p",
+      "text": "Getting your COI approved is only half the battle in a managed elevator building—finishing inside your reserved 3- or 4-hour freight slot is the other half. Under US apartment moving benchmarks, a 1-bedroom requires 4–6 base hours (plus 0.5–1.0 extra hours for freight elevator staging), and a 2-bedroom requires 5–7.5 base hours. If half your closets are still loose in open tote bags when the crew arrives, you will blow past your freight reservation, get forced onto a shared passenger elevator (+$85–$175 surcharge and +1.0–1.75 extra crew hours), or pay $290–$820 in mover-packed box markups."
+    },
+    {
+      "type": "p",
+      "text": "Pre-packing every non-furniture item into uniform, sealed cartons cuts elevator trips dramatically because crews can stack 4 to 5 identical boxes onto a single hand truck. For a 1- or 2-bedroom apartment, the Uboxes 1–2 Bedroom Smart Moving Box Bundle (35 boxes in 32-ECT single-wall corrugated board across book, kitchen, and linen sizes plus packing supplies) keeps your DIY materials budget aligned with the $95–$235 benchmark instead of $290–$820 for mover-packed cartons. Seal heavy kitchen and book bottoms with Duck Max Strength Heavy-Duty Clear Packing Tape (1.88\" x 54.6 yd, 3.1-mil tear-resistant BOPP film meeting US Postal and UPS parcel standards) so cartons never burst inside a moving elevator cab. When finishing up bedrooms past 9:00 PM in a quiet apartment corridor, Duck EZ Start Frustration-Free Quiet Packaging Tape (1.88\" x 55 yd, 2.6-mil quiet-release adhesive) lets you close linen and wardrobe boxes silently without disturbing neighbors."
+    },
+    {
+      "type": "h2",
+      "text": "6-Step COI Verification & Move-Day Execution Plan"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Collect Both Sample COI PDFs (14–21 Days Out)",
+          "text": "Download or request the move-out and move-in COI specification sheets, confirming exact Additional Insured entity strings, Waiver of Subrogation rules, elevator pad requirements, and refundable move deposits."
+        },
+        {
+          "name": "Step 2: Send Specs Before Paying Your Deposit (12–14 Days Out)",
+          "text": "Attach both sample sheets to your quote request so the mover verifies Umbrella limits and quotes any $50–$125 Waiver of Subrogation fee upfront in writing."
+        },
+        {
+          "name": "Step 3: Audit the Draft ACORD 25 Against Our Table (7 Business Days Out)",
+          "text": "Check the Insured name, policy expiration dates, ADDL INSD / SUBR WVD columns, and verbatim Description of Operations wording before forwarding to your landlords."
+        },
+        {
+          "name": "Step 4: Secure Written 'Approved' Emails + Freight Slot Confirmation (5 Business Days Out)",
+          "text": "Never assume silence means approval. Get an explicit email from each property manager confirming both the COI and your exact freight elevator time block."
+        },
+        {
+          "name": "Step 5: Stage Uniform Sealed Boxes Near the Entryway (Night Before)",
+          "text": "Have all 35+ cartons taped shut, labeled on two sides (not just the top), and stacked away from the main rolling path so movers maximize every minute of your reserved freight slot."
+        },
+        {
+          "name": "Step 6: Hand Paper COI Copies to the Foreman & Dock Guard (Move Morning)",
+          "text": "Keep two printed copies of each approved COI—plus management's approval email on your phone—to clear weekend concierge desks in under two minutes."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to map out your complete move budget—including freight elevator hours, COI fees, and full-service vs. DIY supply costs? Plug your apartment details into our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far in advance should I submit my mover's COI to apartment management?",
+      "a": "Aim to deliver the verified ACORD 25 certificate to both your origin and destination buildings at least 5 to 7 business days before moving day. Many institutional property managers require a mandatory 72-business-hour compliance review, and requesting custom Waiver of Subrogation endorsements from an insurance agency can take 2 to 3 business days—never on Saturdays or Sundays."
+    },
+    {
+      "q": "What is the difference between a 'Blanket' Additional Insured endorsement and a 'Scheduled' endorsement?",
+      "a": "A Blanket Additional Insured endorsement automatically covers any party the mover agrees in a written contract to name as Additional Insured—allowing their broker to issue your COI rapidly for $0–$50. A Scheduled endorsement (such as ISO CG 20 10 or CG 20 26 naming a specific entity) must be manually endorsed onto the policy by the underwriter, taking 2–5 business days and typically costing $50–$125."
+    },
+    {
+      "q": "Do I still need a COI if I am doing an interstate move with a national van line?",
+      "a": "Yes. Whether your move is 12 miles across town or 1,800 miles cross-country ($1,450–$2,480 base transport plus $0.68–$0.98/lb), high-rise apartment buildings still require a compliant COI from the local origin agent loading your unit and the destination agent delivering it—and if a 53-ft tractor-trailer cannot access your city street, the shuttle truck agent must also be covered on the COI."
+    },
+    {
+      "q": "Can a condo board require me to buy a separate one-day policy if I rent a DIY U-Haul or Penske truck?",
+      "a": "Yes. Because rental truck companies do not issue commercial building COIs naming landlords as Additional Insureds, strict condo boards either prohibit DIY moves entirely or require you to show $300,000–$1,000,000 in personal liability coverage on your HO-4 renter's insurance policy alongside a signed indemnification waiver and $250–$500 refundable common-area deposit."
+    },
+    {
+      "q": "How does a California Double Drive Time (DDT) rule or 1-hour travel fee apply if my freight elevator reservation starts at 9:00 AM?",
+      "a": "Schedule your moving crew's arrival window to align with your elevator unlock time—typically arriving 15 minutes early for dock check-in—not an hour before the building opens the service corridor. On non-California local moves, a standard 1.0-hour travel fee ($125–$295) covers truck dispatch, while in California, BHGS Double Drive Time applies to point-to-point transit; any idle waiting at a locked elevator still bills at the full hourly crew rate."
+    }
+  ],
+  "amazonProductIds": [
+    "duck-max-strength-heavy-duty-clear-packing-tape-188-x-546-yd-6-p",
+    "duck-ez-start-frustration-free-quiet-packaging-tape-6-roll-pack",
+    "uboxes-1-2-bedroom-smart-moving-box-bundle-35-boxes-packing-supp"
+  ],
+  "related": [
+    "/moving-quotes-insurance-and-hidden-fees/",
+    "/moving-quotes-insurance-and-hidden-fees/workers-compensation-coverage-for-apartment-movers/",
+    "/moving-quotes-insurance-and-hidden-fees/workers-compensation-coverage-for-apartment-movers-red-flags-to-avoid/",
+    "/moving-quotes-insurance-and-hidden-fees/workers-compensation-coverage-for-apartment-movers-verification-checklist/",
+    "/moving-dollies-straps-and-sliders/milwaukee-hardwood-dolly-2-pack-vs-sure-max-flush-deck/"
+  ]
+}

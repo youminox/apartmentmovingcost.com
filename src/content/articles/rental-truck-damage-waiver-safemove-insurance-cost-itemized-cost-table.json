@@ -1,0 +1,274 @@
+{
+  "slug": "rental-truck-damage-waiver-safemove-insurance-cost-itemized-cost-table",
+  "pillar": "movers-vs-diy-truck-rental-costs",
+  "path": "/movers-vs-diy-truck-rental-costs/rental-truck-damage-waiver-safemove-insurance-cost-itemized-cost-table/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "dollar worksheet comparison rental truck damage waiver safemove insurance cost t19",
+  "title": "Itemized Cost Comparison Table: Rental Truck Collision Waiver & Cargo Insurance [Case #19]",
+  "seoTitle": "Itemized Rental Truck Waiver & Cargo Cost Table (Case #19)",
+  "metaDescription": "Case #19 itemized worksheet: $15–$38/day rental truck damage waivers vs. full-service mover liability across labor, mileage, fuel & kits. Run our calculator.",
+  "excerpt": "Headline daily rates hide how truck mileage, 10 mpg fuel burn, $15–$38/day collision waivers, and mover travel charges stack up on real apartment invoices. Use this Case #19 line-item worksheet to compare every dollar across 1-bedroom local and 2-bedroom regional or interstate moves.",
+  "quickAnswer": "On a 1-bedroom local 12-mile move (420 cu ft / 3,200 lbs), a DIY 15-ft rental truck totals $175–$283 with a $15–$38/day collision and cargo waiver ($30–$40 truck base, $26–$36 mileage, $9 fuel, $15–$38 waiver, $95–$160 DIY box/blanket kit), compared to $820–$1,530 for two full-service movers. On a 600-mile interstate 2-bedroom move (5,400 lbs over 3 days), adding $45–$114 in counter waivers brings DIY totals to $1,111–$1,579 versus $3,193–$5,041 for full-service carriers.",
+  "readingMinutes": 10,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic horizontal view inside a bright suburban US apartment foyer showing a heavy-duty aluminum stair-climbing hand truck with six tri-star rubber wheels positioned beside stacked medium 32-ECT cardboard moving boxes, four interlocking dark plastic rolling furniture dollies, and folded quilted pads near an open front door in natural daylight, zero text, zero logos, zero watermarks",
+    "alt": "Aluminum stair-climbing hand truck with tri-star wheels and interlocking rolling furniture dollies staged beside packed apartment moving boxes"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Case #19 Baseline Assumptions: Volume, Crew Rates, Fuel & Waiver Tiers"
+    },
+    {
+      "type": "p",
+      "text": "To keep every row of this Case #19 worksheet strictly apples-to-apples, both DIY and full-service columns use standardized US apartment benchmarks: a 1-bedroom unit at 420 cu ft and 3,200 lbs using a 12–15 ft box truck (or 2 movers at $130–$175/hr for 4.0–6.0 base hours plus 1.0 hour depot travel), and a 2-bedroom unit at 680 cu ft and 5,400 lbs using a 15–20 ft box truck (or 3 movers at $175–$235/hr for 5.0–7.5 base hours plus 1.0 hour travel)."
+    },
+    {
+      "type": "p",
+      "text": "Fuel calculations use $3.55/gallon unleaded gasoline at 10 mpg loaded box-truck economy ($0.355/mile). Rental truck insurance splits into two real-world counter brackets: Basic Damage Waiver / SafeMove ($15–$22/day) covering truck collision damage and limited cargo loss, and Full SafeMove Plus / Liability ($28–$38/day) adding Supplemental Liability Insurance (SLI)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Case #19 Key Takeaway: Waivers Represent Only 7% to 13% of Your DIY Bill",
+      "text": "Even at the maximum $38/day tier, counter truck waivers account for just $38 on a 1-day 1-bedroom local move (13% of a $283 total) and $114 on a 3-day interstate 2-bedroom move (7% of a $1,579 total). Mileage, fuel, and packing materials drive the rest—while skipping the waiver leaves you personally liable for $45,000+ in commercial truck repair exposure."
+    },
+    {
+      "type": "h2",
+      "text": "Worksheet A: 1-Bedroom Local 12-Mile Move (420 Cu Ft / 3,200 Lbs)"
+    },
+    {
+      "type": "p",
+      "text": "On local 12-mile moves (estimated 24 round-trip truck miles between branch pickup, old apartment, new apartment, and return drop-off), full-service movers bundle truck transport ($75–$145) and base $0.60/lb Released Value liability into their hourly invoice. Meanwhile, DIY renters pay unbundled daily truck, mileage, fuel, counter waiver, and kit charges—plus optional 2-hour loading helpers ($170–$290) if tackling stairs or heavy mattresses."
+    },
+    {
+      "type": "table",
+      "caption": "Case #19 Worksheet A: 1-Bedroom Ground-Floor Local 12-Mile Move Line-Item Budget",
+      "headers": [
+        "Expense Category",
+        "DIY 15-Ft Truck + Basic Waiver ($15–$22/Day)",
+        "DIY 15-Ft Truck + Full Waiver/SLI ($28–$38/Day)",
+        "Hybrid (DIY Full Waiver + 2-Hr Helpers)",
+        "Full-Service 2 Movers (Self-Packed vs. Mover-Packed)"
+      ],
+      "rows": [
+        [
+          "On-Site Moving Labor",
+          "$0 (self & friends)",
+          "$0 (self & friends)",
+          "$170–$290 (2-hr loading crew)",
+          "$520–$1,050 (4.0–6.0 hrs @ $130–$175/hr)"
+        ],
+        [
+          "Mandatory Travel / Dispatch Fee",
+          "$0",
+          "$0",
+          "$0",
+          "$130–$175 (1.0 hr travel; or CA DDT)"
+        ],
+        [
+          "Truck Base & Local Mileage (24 mi RT)",
+          "$56–$76 ($30–$40 base + $1.09–$1.49/mi)",
+          "$56–$76 ($30–$40 base + $1.09–$1.49/mi)",
+          "$56–$76 ($30–$40 base + $1.09–$1.49/mi)",
+          "$75–$145 (flat local transport fee)"
+        ],
+        [
+          "Unleaded Fuel ($3.55/gal @ 10 mpg)",
+          "$9 (24 mi ÷ 10 mpg × $3.55)",
+          "$9",
+          "$9",
+          "Included in transport fee"
+        ],
+        [
+          "Collision Waiver / Cargo Protection",
+          "$15–$22 (1 day basic CDW/cargo)",
+          "$28–$38 (1 day CDW + SLI)",
+          "$28–$38 (1 day CDW + SLI)",
+          "$0 base ($0.60/lb FMCSA Released Value)"
+        ],
+        [
+          "1BR Packing Kit (35 Boxes, 12 Pads, 1 Bag)",
+          "$95–$160 (DIY Amazon box & pad kit)",
+          "$95–$160 (DIY Amazon box & pad kit)",
+          "$95–$160 (DIY Amazon box & pad kit)",
+          "$95–$160 DIY / $290–$520 mover-packed"
+        ],
+        [
+          "Net Total Estimated Cost",
+          "$175–$267",
+          "$188–$283",
+          "$358–$573",
+          "$820–$1,530 DIY-Pack / $1,015–$1,890 Full"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Worksheet B: 2-Bedroom Regional (160 Mi) & Interstate (600 Mi) Cost Table"
+    },
+    {
+      "type": "p",
+      "text": "Longer distances shift full-service carriers from hourly labor to weight-and-mileage tariffs ($0.22–$0.36/lb at 160 miles and $0.42–$0.64/lb at 600 miles for a 5,400-lb 2-bedroom load), plus regional or interstate transport fees ($380–$690 regional; $780–$1,350 interstate). DIY one-way truck rates switch from local per-mile pricing to one-way per-mile pricing ($0.98–$1.42/mi for a 15–20 ft truck), while daily waivers multiply across 2 to 3 transit days."
+    },
+    {
+      "type": "table",
+      "caption": "Case #19 Worksheet B: 2-Bedroom Apartment (680 Cu Ft / 5,400 Lbs) — 160-Mi Regional & 600-Mi Interstate",
+      "headers": [
+        "Cost Line Item",
+        "160-Mi Regional DIY (2 Days, 15–20 Ft)",
+        "160-Mi Full-Service 3 Movers",
+        "600-Mi Interstate DIY (3 Days, 15–20 Ft)",
+        "600-Mi Full-Service 3 Movers"
+      ],
+      "rows": [
+        [
+          "Labor / Weight Linehaul (5,400 lbs)",
+          "$0 (or +$170–$290 for 2-hr loaders)",
+          "$1,188–$1,944 ($0.22–$0.36/lb)",
+          "$0 (or +$170–$290 for 2-hr loaders)",
+          "$2,268–$3,456 ($0.42–$0.64/lb)"
+        ],
+        [
+          "Truck Base & Mileage / Carrier Transport",
+          "$237–$337 (2d @ $40–$55 + 160 mi @ $0.98–$1.42)",
+          "$380–$690 (regional transport fee)",
+          "$708–$1,017 (3d @ $40–$55 + 600 mi @ $0.98–$1.42)",
+          "$780–$1,350 (interstate transport fee)"
+        ],
+        [
+          "Fuel Burn ($3.55/gal @ 10 mpg)",
+          "$57 (160 mi ÷ 10 × $3.55)",
+          "Included in carrier rate",
+          "$213 (600 mi ÷ 10 × $3.55)",
+          "Included in carrier rate"
+        ],
+        [
+          "Counter Waiver & Cargo ($15–$38/day)",
+          "$30–$76 (2 days coverage)",
+          "$0 base ($0.60/lb) + optional FVP",
+          "$45–$114 (3 days coverage)",
+          "$0 base ($0.60/lb) + optional FVP"
+        ],
+        [
+          "2BR Materials (52 Boxes, 18 Pads, 2 Bags)",
+          "$145–$235 (DIY kit)",
+          "$145–$235 DIY / $460–$820 mover-pack",
+          "$145–$235 (DIY kit)",
+          "$145–$235 DIY / $460–$820 mover-pack"
+        ],
+        [
+          "Total Pre-Surcharge Move Spend",
+          "$469–$705",
+          "$1,713–$2,869 (DIY-Pack)",
+          "$1,111–$1,579",
+          "$3,193–$5,041 (DIY-Pack)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Apartment Walk-Ups & Elevators Alter the Worksheet"
+    },
+    {
+      "type": "p",
+      "text": "Ground-floor loading docks represent the best-case baseline. Once walk-up flights, shared passenger elevators, or long carries (>75 ft from truck curb to unit door, adding $65–$135) enter your lease transition, full-service labor escalates fast: 2nd-floor walk-ups add 0.5–1.0 hours plus $55–$95 flat; 3rd-floor walk-ups add 1.0–1.75 hours plus $110–$190; and 4th–5th floor walk-ups add 1.75–3.0 hours plus $185–$340."
+    },
+    {
+      "type": "p",
+      "text": "DIY renters dodge hourly stair billing, yet carrying heavy book boxes, mini-fridges, and dressers down 24 to 48 steps without proper wheeled gear dramatically raises injury and drop risk—damage that counter cargo insurance never covers. Matching the right hand truck or modular rolling platform to your building layout keeps load times within a single rental day (avoiding an extra $30–$85 truck day plus another $15–$38 waiver fee)."
+    },
+    {
+      "type": "table",
+      "caption": "Stair & Hallway Rolling Equipment Specifications for DIY Damage Avoidance",
+      "headers": [
+        "Equipment Model",
+        "Load Rating & Wheel Geometry",
+        "Frame Material & Profile",
+        "Best Apartment Access Match"
+      ],
+      "rows": [
+        [
+          "Heavy-Duty 460-Lb Aluminum Stair-Climbing Hand Truck",
+          "460 lb Flat / 220 lb Stair | 6 Rubber Tri-Star Wheels",
+          "Aluminum Alloy Frame",
+          "2nd–5th floor walk-ups carrying stacked 32-ECT book cartons and mini-fridges"
+        ],
+        [
+          "Harper Trucks 700-Lb Glass-Filled Nylon Convertible Hand Truck",
+          "600 lb Upright / 700 lb Platform | 8\" Solid Rubber",
+          "Rust-Proof Nylon + Built-In Stair Glides",
+          "Mixed elevator + curb-step buildings needing upright hand-truck and 4-wheel cart modes"
+        ],
+        [
+          "Interlocking 4-Wheel Plastic Furniture Dollies (4-Pack)",
+          "500 lb per Panel | Modular Snap-Together Decks",
+          "4-Pack 16\" x 11\" Panels",
+          "Reserved freight elevator corridors rolling heavy file cabinets, plants, and wide chests"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Worksheet Audit Before Signing Your Truck or Mover Contract"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Lock In Exact Round-Trip or One-Way Mileage Before Pricing Waivers",
+          "text": "Map branch pickup, both apartment curbs, and the destination drop-off lot to convert vague per-mile estimates into firm dollar fuel and mileage cells."
+        },
+        {
+          "name": "Separate Daily Waiver Costs From Optional Roadside or Medical Riders",
+          "text": "Verify whether the $15–$38/day quote covers just truck collision and cargo or bundles extra towing and medical add-ons you may already hold via health insurance or auto-club plans."
+        },
+        {
+          "name": "Match Your Apartment Access Type to True Load Hours",
+          "text": "Add 1.0–1.75 hours for shared passenger elevators or 3rd-floor walk-ups so your rental stays inside a single 24-hour billing cycle without an extra day's truck and waiver fee."
+        },
+        {
+          "name": "Stage High-Capacity Dollies and 32-ECT Boxes Night-Before",
+          "text": "Pre-stack boxes along your foyer wall and keep stair-climbing or convertible dollies ready at door opening so loading finishes hours before curfew."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your apartment size, stair flights, and exact mileage into the Movers vs. DIY Rental Truck Comparator or export a tailored estimate inside the Apartment Moving Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a 2-day or 3-day truck rental double or triple the collision waiver fee?",
+      "a": "Yes. Counter waivers and cargo insurance are billed per 24-hour rental period ($15–$38/day), so a 2-day 160-mile regional trip adds $30–$76 and a 3-day 600-mile interstate trip adds $45–$114. Returning a truck even 2 hours late can trigger an additional full-day waiver charge."
+    },
+    {
+      "q": "What if my apartment building requires a Certificate of Insurance (COI) for moving?",
+      "a": "Managed high-rises and elevator buildings frequently require a $1M/$2M COI naming the property owner as additionally insured. Rental truck counter waivers cover the vehicle and renter—not building property management COIs—so you either need full-service movers ($820–$2,493 locally) or written waiver permission from your leasing office."
+    },
+    {
+      "q": "How does a non-binding mover estimate affect this cost worksheet?",
+      "a": "Under FMCSA rules, a non-binding interstate estimate allows final charges to rise if actual weight exceeds the initial 3,200-lb or 5,400-lb survey, though carriers cannot demand more than 110% of the non-binding estimate at delivery before billing the balance later. Binding estimates lock total pricing unless you add inventory or stair services."
+    },
+    {
+      "q": "Why do 1-hour travel fees and stair surcharges widen the DIY savings gap?",
+      "a": "Full-service crews bill $130–$235 for their 1.0-hour depot travel fee (or Double Drive Time in California) plus $55–$340 flat stair fees and 0.5–3.0 extra hours on walk-ups. DIY renters pay $0 in stair surcharges—though investing in a stair-climbing or convertible hand truck protects boxes and backs."
+    }
+  ],
+  "amazonProductIds": [
+    "heavy-duty-460-lb-aluminum-stair-climbing-hand-truck-with-6-tri-",
+    "harper-trucks-700-lb-glass-filled-nylon-convertible-hand-truck-a",
+    "interlocking-4-wheel-plastic-furniture-dollies-500-lb-capacity-4"
+  ],
+  "related": [
+    "/movers-vs-diy-truck-rental-costs/",
+    "/movers-vs-diy-truck-rental-costs/rental-truck-damage-waiver-safemove-insurance-cost-hidden-fees-and-time/",
+    "/movers-vs-diy-truck-rental-costs/renting-appliance-dolly-and-furniture-pads-vs-buying/",
+    "/movers-vs-diy-truck-rental-costs/renting-appliance-dolly-and-furniture-pads-vs-buying-itemized-cost-table/",
+    "/moving-dollies-straps-and-sliders/best-single-person-box-and-mattress-carry-handle-straps/"
+  ]
+}

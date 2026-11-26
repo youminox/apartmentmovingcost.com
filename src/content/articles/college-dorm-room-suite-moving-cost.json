@@ -1,0 +1,193 @@
+{
+  "slug": "college-dorm-room-suite-moving-cost",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/college-dorm-room-suite-moving-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "college dorm room suite college dorm room & suite quote#20",
+  "title": "How Much Does It Cost to Move a College Dorm Room & Suite?",
+  "seoTitle": "College Dorm Room & Suite Moving Cost: Movers vs. DIY Guide",
+  "metaDescription": "College dorm room & suite moving cost averages $375–$1,080 locally with pro movers or $65–$185 via DIY cargo van. Compare options in our calculator.",
+  "excerpt": "Compare local full-service moving crew rates, campus elevator or walk-up stair fees, and DIY cargo van rentals for a college dorm room or 4-student suite. Plan summer mini-storage padding and out-of-state transport costs accurately.",
+  "quickAnswer": "Moving a college dorm room or 4-person campus suite locally (<15 miles) runs $495–$1,080 with full-service movers—because even compact dorm loads trigger a 2-to-3-hour crew minimum plus a mandatory 1-hour travel fee ($125–$165/hr for 2 movers)—while renting a DIY cargo van or 10-ft truck with your own packing totes drops local move-in costs to $65–$185. Add $85–$340 if unreserved residence-hall elevators or 3rd-to-5th floor walk-up stairs slow move-in weekend.",
+  "readingMinutes": 9,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic brick college residence hall courtyard on sunny move-in morning with clear snap-lock plastic storage totes, a compact mini-fridge wrapped in a blue quilted moving pad, and folded rolling cart beside open double doors of a white cargo van parked at the curb, crisp natural daylight, wide-angle lens, zero text or logos",
+    "alt": "Clear snap-lock storage totes and padded dorm mini-fridge staged beside an open cargo van outside a brick college residence hall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Single Dorm Room vs. 4-Person Campus Suite: Why Volume Jumps"
+    },
+    {
+      "type": "p",
+      "text": "College housing breaks into two sharply different moving profiles. A traditional furnished single or double dorm room (`120–220 sq ft`) includes a university-owned Twin XL bed, desk, and wardrobe, meaning the student only moves bedding, clothes, a mini-fridge, desk chair, monitor, and 8–15 totes (`~100–140 cu ft`, `800–1,100 lbs`)."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, a 2-to-4-student campus suite or unfurnished university apartment (`350–550 sq ft`) mirrors a full urban studio (`250 cu ft` / `2,000 lbs`) once suitemates bring shared futons, coffee tables, microwaves, cookware, floor lamps, and personal beds. Knowing which tier applies keeps you from overpaying for a 2-person moving crew when a cargo van or single 2-hour helper slot covers the job."
+    },
+    {
+      "type": "h2",
+      "text": "Full-Service Movers vs. DIY Van / 10-ft Truck Cost Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "Full-service local moving crews rarely prorate by single-room size below their minimum dispatch block: almost all licensed US movers enforce a 2-hour or 3-hour labor minimum plus `1.0` travel hour (`3.0–5.0` total billable hours at `$125–$165/hr` for `2` movers), plus a `$75–$145` local truck fee. That minimum explains why hiring pros for a tiny dorm costs nearly as much as moving an entire studio apartment."
+    },
+    {
+      "type": "table",
+      "caption": "Local (<15 mi) College Dorm Room vs. Campus Suite Moving Cost Breakdown (USD)",
+      "headers": [
+        "Expense Category",
+        "Single Dorm Room (100–140 cu ft)",
+        "4-Person Campus Suite (250 cu ft)",
+        "DIY Cargo Van / 10-ft Truck Path"
+      ],
+      "rows": [
+        [
+          "Crew Labor (incl. 1.0-hr travel fee)",
+          "$375–$660 (3.0–4.0 hrs @ $125–$165/hr)",
+          "$500–$825 (4.0–5.0 hrs @ $125–$165/hr)",
+          "$0 self-haul ($170–$290 w/ 2-hr helpers)"
+        ],
+        [
+          "Truck / Local Transport (<15 mi)",
+          "$75–$145 carrier truck fee",
+          "$75–$145 carrier truck fee",
+          "$36–$62 (van/10-ft base + 12 mi + $3.55/gal fuel)"
+        ],
+        [
+          "Totes, Boxes & Furniture Pads",
+          "$45–$75 DIY totes/boxes",
+          "$65–$110 DIY kit ($180–$320 mover-packed)",
+          "$35–$110 (totes/boxes + reusable blankets)"
+        ],
+        [
+          "Dorm Elevator / Walk-Up Surcharge",
+          "+$85–$190 (shared elevator or 3rd fl stairs)",
+          "+$85–$340 (move-in wait or 4th–5th fl stairs)",
+          "$0 fee (adds 45–90 min cart wait time)"
+        ],
+        [
+          "Total Local Move (Base Ground Access)",
+          "$495–$880 (or $375–$590 ultra-local 2-hr min)",
+          "$640–$1,080 (DIY boxes) / $755–$1,290 (pro pack)",
+          "$65–$185 self-load ($240–$460 w/ helpers)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Move-In Day Access Friction: Timed Curb Windows, Elevators & Walk-Ups"
+    },
+    {
+      "type": "p",
+      "text": "Campus residence halls restrict vehicle unloading to 20- to 45-minute curb zones several hundred feet away from the dorm entrance (`longCarry >75 ft`, adding `$65–$135` if hired movers carry from remote lots). Inside the building, unreserved shared passenger elevators (`passenger-elevator`) jam up on August move-in and May move-out weekends, adding `1.0–1.75` billable crew hours (`$85–$175`)."
+    },
+    {
+      "type": "p",
+      "text": "Older brick quads lacking elevators push student crews up 2 to 4 flights of stairs (`stairs-3rd` adds `$110–$190` and `1.0–1.75` hrs; `stairs-4th-5th` adds `$185–$340` and `1.75–3.0` hrs). Splitting a `2-hour` labor-only booking (`$170–$290`) with three suitemates drops per-student help under `$75` while keeping parents off narrow stone stairwells."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware Long-Distance Van Line Weight Minimums on Dorm Moves",
+      "text": "For out-of-state moves (`600` to `1,800` miles), major van lines frequently enforce a 1,000-lb to 2,000-lb minimum shipment floor—meaning an 800-lb dorm room still bills `$1,450–$2,480` transport plus weight fees (`$0.42–$0.98/lb`). Compare a one-way cargo van or 10-ft truck (`$0.78–$1.15/mi` + `$0.355/mi` fuel at `10 mpg`) or shipping 6–10 heavy boxes via parcel ground before booking a van line."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Mini-Storage vs. Dorm Transit: Totes & Blanket Specs"
+    },
+    {
+      "type": "p",
+      "text": "More than half of college dorm moves terminate at a summer self-storage unit or campus storage pod for 3 months rather than heading home. Choosing stackable moisture-resistant bins and distinguishing lightweight storage pads from thick transit blankets saves both storage damage and replacement costs:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Keep textbooks, laptops, gaming consoles, and extension cords dry inside humid May storage facilities or rainy August curb staging with Fellowes Bankers Box ProStore Plastic Moving & Storage Tote Boxes (6-Pack)—36-liter clear impact-resistant polypropylene totes with snap-lock lids.",
+        "Wrap shared suite TV stands, mini-fridges, and desk chairs during active truck or van transport using Sure-Max 6 Heavy-Duty Pro Moving Blankets 80\" x 72\" (85 lb/dz Navy Blue/Black), offering thick 85-lb/dozen quilted padding across six 80 x 72 inch pads.",
+        "Cover stacked futons, desk frames, and lamps sitting in a summer storage locker without overpaying for thick transit pads using Economy Non-Woven Textile Moving & Storage Pads 72\" x 80\" (12-Pack, 35 lb/dz)—twelve lightweight breathable 35-lb/dozen textile dust and scuff blankets."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Regional & Out-of-State Dorm Moves: Freight vs. DIY Math"
+    },
+    {
+      "type": "p",
+      "text": "If a student moves `160 miles` in-state (`intrastate-200` tier), a 2-day one-way 10-ft truck (`$40–$60` base + `160 mi` at `$0.78–$1.15/mi` + `$57` fuel) runs roughly `$220–$305` plus supplies—beating full-service regional movers (`$900–$1,850` with `2,000-lb` suite volume) by more than `$650`. Across `600` miles, DIY truck + fuel totals `$680–$1,050`, while selling a `$150` used futon and flying with checked bags often beats hauling furniture `1,800` miles across the country (`$2,100–$3,100` DIY vs. `$2,800–$5,500` pro)."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Dorm & Campus Suite Cost-Cutting Plan"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Whether Your Dorm Provides Rolling Move-In Speed Bins",
+          "text": "Many universities loan large canvas laundry hampers free during official check-in slots; reserve your slot early to avoid slow shared-elevator queues."
+        },
+        {
+          "name": "Split One 10-ft Truck or 2-Hour Helper Booking Among Suitemates",
+          "text": "Dividing `$170–$290` for 2-hour loading help or `$76–$132` for a local 10-ft truck across 3 or 4 suite roommates drops individual out-of-pocket costs under `$75`."
+        },
+        {
+          "name": "Leave Bulky Low-Value Futons & Bookcases Behind on Cross-Country Moves",
+          "text": "Replacing a `$120` dorm shelf or `$180` futon at your destination costs far less than paying `$0.68–$0.98/lb` interstate linehaul freight."
+        },
+        {
+          "name": "Pack Dorm Electronics Inside Snap-Lock 36L Plastic Totes",
+          "text": "Clear stackable totes survive campus rain, load straight onto rolling carts without collapsing, and stack in dorm closets all semester."
+        },
+        {
+          "name": "Verify Campus Parking & Insurance Rules Before Signing Mover Contracts",
+          "text": "Ask Housing Services whether commercial moving trucks need a temporary curb permit or COI certificate for residence-hall unloading bays."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your dorm room or 4-person suite volume, floor walk-up level, and distance in the Apartment Moving Cost Calculator, or compare a cargo van against pro movers in the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do local movers still charge $500+ for a single small college dorm room?",
+      "a": "Licensed local movers enforce a 2-hour or 3-hour labor minimum plus a mandatory `1.0`-hour travel fee (`$125–$165/hr` for 2 movers) alongside a `$75–$145` truck dispatch fee—so fixed minimums dominate even when actual dorm carrying takes 60 minutes."
+    },
+    {
+      "q": "How much does it cost to move a 4-person college suite locally?",
+      "a": "Locally (`<15` miles), a 4-person suite carrying roughly a studio volume (`250 cu ft` / `2,000 lbs`) averages `$640–$1,080` with full-service movers and DIY boxes, or `$75–$150` using a DIY 10-ft rental truck (`$20–$30/day` + mileage/fuel)."
+    },
+    {
+      "q": "Do movers charge extra for dorm stairs and long campus parking walks?",
+      "a": "Yes—if campus unloading zones sit more than 75 feet from your dorm lobby, expect a `$65–$135` long-carry charge. Unreserved shared passenger elevators add `$85–$175`, while 3rd-to-5th floor walk-ups add `$110–$340`."
+    },
+    {
+      "q": "Should I buy 85-lb quilted moving blankets or 35-lb textile pads for summer dorm storage?",
+      "a": "Use thicker `85 lb/doz` quilted blankets to cushion mini-fridges, wood desks, and TVs during active van or truck transport, and switch to lightweight `35 lb/doz` non-woven textile pads to shield stacked furniture from dust inside a summer storage locker."
+    },
+    {
+      "q": "Is hiring 2-hour loading helpers better than full-service movers for a college suite?",
+      "a": "Yes for local and in-state moves: renting a `$20–$30` cargo van or 10-ft truck and hiring 2-hour loading help (`$170–$290`) handles heavy futons and mini-fridges while saving `$300–$600` over full-service carriers."
+    }
+  ],
+  "amazonProductIds": [
+    "fellowes-bankers-box-prostore-plastic-moving-and-storage-tote-bo",
+    "sure-max-6-heavy-duty-pro-moving-blankets-80-x-72-85-lb-dz-navy-",
+    "economy-non-woven-textile-moving-and-storage-pads-72-x-80-12-pac"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/college-dorm-room-suite-truck-size-and-cubic-feet/",
+    "/moving-cost-by-apartment-size/college-dorm-room-suite-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/off-campus-student-quad-unit-moving-cost/",
+    "/moving-dollies-straps-and-sliders/cosco-shifter-300-lb-2-in-1-hand-truck-and-cart-review/"
+  ]
+}

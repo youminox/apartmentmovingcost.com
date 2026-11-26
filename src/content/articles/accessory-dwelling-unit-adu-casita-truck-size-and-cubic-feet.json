@@ -1,0 +1,196 @@
+{
+  "slug": "accessory-dwelling-unit-adu-casita-truck-size-and-cubic-feet",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/accessory-dwelling-unit-adu-casita-truck-size-and-cubic-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "payload weight pounds accessory dwelling unit adu casita u19",
+  "title": "Cubic Feet, Weight & Truck Size Needed for a Backyard ADU & Casita Apartment",
+  "seoTitle": "Backyard ADU & Casita Truck Size, Cubic Feet & Payload Guide",
+  "metaDescription": "Backyard ADU & casita loads average 250–420 cu ft and 2,000–3,200 lbs, fitting a 10-ft to 15-ft truck ($20–$40/day). Check sizing in our calculator.",
+  "excerpt": "Calculate exact cubic footage, payload weight in pounds, crew headcount, and rental truck length for a backyard ADU or casita. Compare 10-ft cargo box trucks against 15-ft ramp trucks when backyard appliances or patio gear push volume up.",
+  "quickAnswer": "A studio backyard ADU or casita averages 250 cu ft and 2,000 lbs, fitting cleanly inside a 10-ft rental box truck ($20–$30/day base + $0.99–$1.39/mi local) with a 2-person crew. A 1-bedroom casita expands to 420 cu ft and 3,200 lbs (or up to ~512 cu ft / 3,900 lbs if heavily furnished with a stacked washer/dryer), requiring a 12–15 ft moving truck ($30–$40/day + $1.09–$1.49/mi) and an integrated walk-up ramp.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic residential street curb outside an American suburban bungalow with a 15-foot white moving box truck parked with its metal loading ramp extended, padded queen mattress, stacked corrugated cartons, and an upright compact appliance dolly beside a backyard wooden side gate, crisp late-morning sunlight, wide-angle shot, zero text or logos",
+    "alt": "15-foot rental moving truck with extended loading ramp and upright appliance dolly staged beside a backyard ADU side gate"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Backyard ADU Cubic Feet & Weight Scale by Square Footage"
+    },
+    {
+      "type": "p",
+      "text": "Backyard ADUs and detached casitas vary sharply depending on whether the structure was converted from a 400 sq ft detached studio garage or built fresh as a 750 sq ft 1-bedroom cottage with its own laundry closet and patio dining nook. Even modest differences in sofa length, solid-wood bed frames, and tenant-owned appliances shift both total cubic feet and payload weight by more than 60%."
+    },
+    {
+      "type": "p",
+      "text": "Professional estimators convert visual room surveys into cubic feet (`cu ft`) and estimated pounds (`lbs`) at roughly `7.5 to 8.0 lbs per cu ft`. Underestimating payload weight—especially when an ADU contains dense bookcases, cast-iron cookware, or a compact laundry stack—pushes a 10-ft truck past safe floor space and forces expensive second shuttle trips."
+    },
+    {
+      "type": "h2",
+      "text": "ADU Volume, Payload Weight, Crew Count & Rental Truck Matrix"
+    },
+    {
+      "type": "p",
+      "text": "Use the benchmark table below to match your ADU floor plan and furniture density (`0.85x` minimalist, `1.0x` standard, `1.22x` heavy/fully furnished) to the exact crew headcount and rental truck chassis."
+    },
+    {
+      "type": "table",
+      "caption": "Backyard ADU & Casita Volume, Weight (lbs), Crew & Truck Sizing Benchmarks",
+      "headers": [
+        "ADU Layout & Furniture Load",
+        "Usable Volume (cu ft)",
+        "Payload Weight (lbs)",
+        "Crew & Hours (incl. 1-hr travel)",
+        "Recommended Truck & Base Rate"
+      ],
+      "rows": [
+        [
+          "Minimalist Studio Casita (350–450 sq ft, 0.85x)",
+          "~210 cu ft",
+          "~1,700 lbs",
+          "2 movers (3.5–4.5 hrs)",
+          "Cargo Van / 10-ft Box Truck ($20–$30/day)"
+        ],
+        [
+          "Standard Studio ADU (400–550 sq ft, 1.0x)",
+          "250 cu ft",
+          "2,000 lbs",
+          "2 movers (4.0–5.0 hrs)",
+          "10-ft Box Truck ($20–$30/day + $0.99–$1.39/mi)"
+        ],
+        [
+          "Heavy Studio / Standard 1BR Casita (600–850 sq ft)",
+          "305–420 cu ft",
+          "2,440–3,200 lbs",
+          "2 movers (5.0–7.0 hrs)",
+          "12–15 ft Box Truck ($30–$40/day + $1.09–$1.49/mi)"
+        ],
+        [
+          "Fully Furnished 1BR ADU + Laundry/Patio (1.22x)",
+          "~512 cu ft",
+          "~3,900 lbs",
+          "2–3 movers (6.0–8.0 hrs)",
+          "15-ft Box Truck (step up from 10-ft mandatory)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "10-ft Box Truck vs. 15-ft Moving Truck: Why the $10 Upgrade Matters"
+    },
+    {
+      "type": "p",
+      "text": "Most DIY renters reserve a `10-ft` box truck (`~402 cu ft` total interior cube, roughly `300–320 cu ft` real usable space once padded gaps are factored in) because its `$20–$30` daily base rate looks cheapest. That works reliably for a true 250 cu ft studio casita without bulky patio sets or full-size appliances."
+    },
+    {
+      "type": "p",
+      "text": "However, 10-ft trucks lack a pull-out loading ramp—forcing you to lift dressers, mattresses, and heavy totes waist-high over the rear bumper—and they top out quickly once a queen bed, 80-inch sofa, dining table, and 35 boxes enter the box. Stepping up to a `12–15 ft` moving truck (`~764 cu ft` gross, `550–600 cu ft` practical load capacity) raises the daily base fee by only `$10` (`$30–$40/day`) and local per-mile rate by `$0.10/mi` (`$1.09–$1.49/mi`, or `$0.88–$1.28/mi` one-way) while giving you a gentle pull-out ramp and space to stand a tall bookcase or compact laundry tower upright."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Check Payload GVWR When Adding Appliances, Tile Planters & Patio Stone",
+      "text": "A 10-ft box truck carries roughly 2,800–3,200 lbs of legal payload, while a 15-ft truck carries ~3,500–6,000 lbs depending on chassis. Adding a 180-lb stacked washer-dryer, heavy ceramic garden planters, or home-gym dumbbells pushes a heavily loaded 1-bedroom ADU right to 3,500–3,900 lbs—making the 15-ft chassis safer on braking and highway grades."
+    },
+    {
+      "type": "h2",
+      "text": "Appliance Dollies, Harnesses & Tie-Down Straps for Backyard Loading"
+    },
+    {
+      "type": "p",
+      "text": "Backyard ADU payloads require moving heavy items across narrow flagstone pavers, threshold steps, and wooden side gates before strapping them securely inside a 10-ft to 15-ft box. Match your equipment to these proven load limits:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Wheel stacked compact laundry units, mini-fridges, and heavy patio planters over porch steps cleanly with the 800-Lb Appliance Hand Truck with Ratchet Belt & Stair-Climber Belt Tracks (VEVOR), featuring an 800 lb capacity, 24-inch frame, built-in tension belt, and rear rubber stair-glide tracks.",
+        "Navigate tight 34-inch wooden side gates where wide two-wheel carts bind using the Shoulder Dolly LD1000 2-Person Hands-Free Harness Moving System (800-Lb Rated), pairing two ergonomic shoulder vests with a 12 ft x 5 in, 800-lb polypropylene strap so both carriers keep hands free to hold open garden gates.",
+        "Lock furniture rows and appliance tiers flush against rental truck E-track or wood rub rails with Rhino USA Retractable Ratchet Tie-Down Straps 1\" x 10 ft with Padded S-Hooks (4-Pack), built with push-button self-retracting 1 in x 10 ft webbing rated to a 1,209 lb break strength."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Crew Headcount Math: When 2 Movers Need a 3rd Pair of Hands"
+    },
+    {
+      "type": "p",
+      "text": "For 90% of studio (`250 cu ft`) and 1-bedroom (`420 cu ft`) ADU moves with flat access, `2` professional movers (`$125–$175/hr`) finish cleanly in `4.0–7.0` total billable hours including the standard `1.0` travel hour. Paying extra for a 3-person crew (`$175–$235/hr`) rarely finishes fast enough inside narrow 36-inch side-yard paths because carriers simply bottleneck single-file behind each other."
+    },
+    {
+      "type": "p",
+      "text": "The exception is an ADU paired with a long >100-ft backyard walk plus a 3rd-floor walk-up destination (`stairs-3rd`, `+$110–$190` / `+1.0–1.75 hrs`): staging a relay chain (one carrier walking items from the ADU patio to the side gate, two carriers shuttling from gate to truck and up the destination steps) trims total clock hours enough to keep costs near parity."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Truck Loading Plan for ADU & Casita Inventories"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh High-Density Items Before Picking 10-ft vs. 15-ft",
+          "text": "Inventory any washer/dryer (`+160–220 lbs`), solid-wood desk, sleeper sofa (`+180–240 lbs`), or ceramic outdoor pots; if total furniture plus 30+ boxes exceeds 2,500 lbs, book the 15-ft ramp truck."
+        },
+        {
+          "name": "Load Heavy Boxes & Appliances Tight Against the Cab Bulkhead",
+          "text": "Center heavy 1.5 cu ft book boxes and strapped laundry appliances in the forward attic/bulkhead zone over the front box axle so steering and braking remain balanced."
+        },
+        {
+          "name": "Stand Sofas, Mattresses & Tables Vertically to Save Floor Space",
+          "text": "Use 10-ft box walls to brace padded mattresses upright on edge and anchor each furniture row with `1,209-lb` ratchet tie-down straps before building the next tier."
+        },
+        {
+          "name": "Budget Real Fuel Consumption at 10 MPG ($3.55/gal National Average)",
+          "text": "Multiply round-trip local or one-way highway mileage by `$0.355/mi` (`$3.55/gal` divided by `10 mpg`) so fuel never catches your move-out budget short."
+        },
+        {
+          "name": "Confirm Curb Clearance Outside Both Origin and Destination",
+          "text": "Verify a 25-ft curb parking space for a 15-ft truck (or 20 ft for a 10-ft truck) free of low oak branches or strict neighborhood permit-only curb signs."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact ADU cubic footage, crew hours, and fuel total inside the Apartment Moving Cost Calculator, or compare a 10-ft vs. 15-ft rental truck inside the Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a 10-ft U-Haul or box truck fit a 1-bedroom backyard ADU?",
+      "a": "Usually no—while a 10-ft box truck holds a studio ADU (`250 cu ft` / `2,000 lbs`), a true 1-bedroom casita (`420 cu ft` / `3,200 lbs`) with a sofa, queen bed, dining set, and 35 boxes needs a 12–15 ft truck (`$30–$40/day` base) to avoid leaving items behind or making two trips."
+    },
+    {
+      "q": "How much does a fully loaded backyard ADU weigh in pounds?",
+      "a": "Studio ADUs average `1,700–2,000 lbs`, while 1-bedroom casitas run `2,700–3,200 lbs` for standard furnishings—or up to `3,900 lbs` if you own heavy solid-wood pieces, patio stone sets, and a compact washer/dryer."
+    },
+    {
+      "q": "Should I hire 2 or 3 movers for a casita move?",
+      "a": "Book 2 movers (`$125–$175/hr`) for almost every studio and 1-bedroom casita. Narrow 34-to-36-inch backyard side gates restrict passing lanes, meaning a 3rd mover often ends up waiting behind the first two carriers until loading reaches the street curb."
+    },
+    {
+      "q": "Can a cargo van replace a 10-ft box truck for a minimalist ADU?",
+      "a": "Yes—if your ADU is under `210 cu ft` (`0.85x` minimalist load) with no tall upright bookcase or wide dining table. Cargo vans lack a ramp and sit lower inside (~53 inches high), so check mattress width and sofa height before booking."
+    },
+    {
+      "q": "How do I stop appliances and boxes from shifting inside a half-empty 15-ft truck?",
+      "a": "Build flat vertical walls across the full truck width starting at the cab bulkhead, sandwich 85-lb quilted blankets between wood surfaces, and anchor every tier to wall rub rails with `1,209-lb` ratchet tie-down straps."
+    }
+  ],
+  "amazonProductIds": [
+    "800-lb-appliance-hand-truck-with-ratchet-belt-and-stair-climber-",
+    "shoulder-dolly-ld1000-2-person-hands-free-harness-moving-system-",
+    "rhino-usa-retractable-ratchet-tie-down-straps-1-x-10-ft-with-pad"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/accessory-dwelling-unit-adu-casita-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/college-dorm-room-suite-moving-cost/",
+    "/moving-cost-by-apartment-size/college-dorm-room-suite-truck-size-and-cubic-feet/",
+    "/moving-dollies-straps-and-sliders/best-single-person-box-and-mattress-carry-handle-straps/"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "slug": "carriage-house-garage-apartment-truck-size-and-cubic-feet",
+  "pillar": "moving-cost-by-apartment-size",
+  "path": "/moving-cost-by-apartment-size/carriage-house-garage-apartment-truck-size-and-cubic-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "box truck length carriage house garage apartment u18",
+  "title": "10-Ft vs. 15-Ft vs. 20-Ft Truck Size for Garage & Carriage-House Apartments",
+  "seoTitle": "Carriage House Apartment Truck Size: 10-Ft vs. 15-Ft vs. 20-Ft",
+  "metaDescription": "Carriage-house & garage apartment truck sizing for 250–680 cu ft loads (2,000–5,400 lbs): 10-ft vs. 15-ft vs. 20-ft ($155–$394 DIY). Check alley fit now.",
+  "excerpt": "Choosing a rental truck for a garage or carriage-house apartment is a dual puzzle: matching 250 to 680 cubic feet of upstairs living space and garage-bay overflow while navigating tight 9-to-12-foot alleys and low tree limbs. Compare 10-ft, 15-ft, and 20-ft truck capacities, crew sizes, and stair-handling gear.",
+  "quickAnswer": "An over-garage studio loft (250 cu ft, 2,000 lbs) fits inside a nimble 10-ft box truck ($20–$30/day local base, ~17 ft bumper-to-bumper) that clears most rear alleys. A standard 1-bedroom carriage house (420 cu ft, 3,200 lbs) requires a 15-ft truck ($30–$40/day base, ~22–24 ft overall length) with 2 movers, while a 2-bedroom coach house (680 cu ft, 5,400 lbs) steps up to a 20-ft truck ($40–$55/day base, ~27 ft overall length) and 3 movers—often requiring curb staging if alleys are under 12 feet wide.",
+  "readingMinutes": 8,
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "image": {
+    "prompt": "Photorealistic side-by-side exterior architectural view of a detached two-story carriage-house garage apartment bordering a narrow residential driveway and back alley in a US neighborhood, with a compact 15-ft moving truck positioned cleanly near the open garage bay alongside an upright stair-climbing appliance dolly and ergonomic shoulder lifting straps resting near the bottom landing of the exterior wood staircase, afternoon sunlight, 35mm photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "15-ft box truck positioned near the exterior stairs and open garage bay of a carriage-house apartment with an upright appliance hand truck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Carriage-House Dilemma: Cargo Volume vs. Alley Turning Radius"
+    },
+    {
+      "type": "p",
+      "text": "For most standard apartments, sizing a moving truck follows one rule: pick a cargo box 20% larger than your household cubic footage so everything fits in a single load. On a carriage-house or above-garage apartment, you have to balance interior cubic space against external vehicle geometry. A 20-ft moving truck holds ample space for a large carriage house, yet stretching nearly 27 feet long and 12 feet tall makes turning off a narrow 12-foot alley into a 9-foot garage apron nearly impossible without scraping fences, power meters, or low tree limbs."
+    },
+    {
+      "type": "p",
+      "text": "At the same time, under-sizing to a 10-ft truck just to fit down a tight driveway backfires on a 420 cu ft 1-bedroom carriage apartment: once a queen mattress, sofa, dresser, and 37 boxes eat past the 10-footer's ~340 cu ft usable DIY threshold, you end up paying double mileage ($1.09–$1.49/mi locally), double fuel at 10 mpg ($3.55/gal), and two extra hours of stair climbs for a second shuttle run."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Quick Length & Clearance Comparison: 10-Ft vs. 15-Ft vs. 20-Ft Trucks",
+      "text": "A 10-ft truck measures ~17 ft bumper-to-bumper with ~10'0\" overall height (~340 cu ft usable DIY); a 15-ft truck measures ~22–24 ft long and ~10'6\"–11'0\" tall (~615 cu ft usable); a 20-ft truck spans ~27 ft long and ~11'6\"–12'0\" tall (~820 cu ft usable). Adding just $10 to $15 in daily base fee jumps you from a cramped 10-ft to a safe 15-ft box without blowing up alley maneuverability."
+    },
+    {
+      "type": "h2",
+      "text": "10-Ft vs. 15-Ft vs. 20-Ft Truck Sizing Matrix for Carriage-House Loads"
+    },
+    {
+      "type": "p",
+      "text": "Match your upstairs bedroom layout—and any lower garage-bay bikes, shelves, or compact laundry units—against the benchmark specifications below, including minimalist (0.85x), standard (1.0x), and heavy furnished (1.22x) volume multipliers."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Carriage-House Truck Length, Cubic Footage, Weight & Crew Comparison",
+      "headers": [
+        "Carriage Layout & Load Density",
+        "Cubic Feet & Weight (Lbs)",
+        "Best-Fit Truck & Usable DIY Space",
+        "External Length & Alley Fit",
+        "Truck Base + Mileage Rate",
+        "Crew Headcount & Stair Factor"
+      ],
+      "rows": [
+        [
+          "Over-Garage Studio Loft (1.0x · 350–550 sq ft)",
+          "250 cu ft · 2,000 lbs",
+          "10-ft Truck (~340 cu ft usable)",
+          "~17 ft long · Clears 10–12 ft alleys easily",
+          "$20–$30/day + $0.99–$1.39/mi",
+          "2 Movers · +0.5–1.0 hr stairs"
+        ],
+        [
+          "1BR Carriage Minimalist (0.85x)",
+          "357 cu ft · 2,720 lbs",
+          "12–15 ft Truck (~500–615 usable)",
+          "~20–24 ft long · Fits standard driveways",
+          "$30–$40/day + $1.09–$1.49/mi",
+          "2 Movers · +0.5–1.0 hr stairs"
+        ],
+        [
+          "1BR Carriage Standard (1.0x · 600–850 sq ft)",
+          "420 cu ft · 3,200 lbs",
+          "15-ft Box Truck (~615 cu ft usable)",
+          "~22–24 ft long · Watch tight 90° turns",
+          "$30–$40/day + $1.09–$1.49/mi",
+          "2 Movers · +0.5–1.0 hr stairs"
+        ],
+        [
+          "1BR Heavy + Garage Bay Storage (1.22x)",
+          "512 cu ft · 3,904 lbs",
+          "15-ft Truck (tight) or 20-ft Truck",
+          "~24–27 ft long · Confirm 12' height clearance",
+          "$35–$50/day + $1.09–$1.59/mi",
+          "2–3 Movers · +0.5–1.0 hr stairs"
+        ],
+        [
+          "2BR Coach House Minimalist (0.85x)",
+          "578 cu ft · 4,590 lbs",
+          "15-ft to 20-ft Truck",
+          "~24–27 ft long · Often stages at street curb",
+          "$40–$55/day + $1.19–$1.59/mi",
+          "3 Movers · +0.5–1.0 hr stairs"
+        ],
+        [
+          "2BR Coach House Standard (1.0x · 900–1,250 sq ft)",
+          "680 cu ft · 5,400 lbs",
+          "20-ft Moving Truck (~820 cu ft usable)",
+          "~27 ft long · Requires street curb or wide alley",
+          "$40–$55/day + $1.19–$1.59/mi",
+          "3 Movers · +0.5–1.0 hr stairs"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Attic Knee Walls & Garage-Bay Overflow Skew Volume Math"
+    },
+    {
+      "type": "p",
+      "text": "Carriage-house floor plans tuck storage into two places regular apartments don't have: low knee-wall eaves under pitched roofs and a shared corner of the garage below. While eaves hold lightweight suitcases and winter coats (low weight, moderate cubic volume), garage storage frequently holds heavy metal tool chests, free weights, kayaks, or stacked compact washer-dryer pairs (+$75–$160 heavy appliance add-on in mover bids)."
+    },
+    {
+      "type": "p",
+      "text": "Additionally, 15-ft and 20-ft commercial rental trucks include a mother's attic overhang cab above the passenger roof, adding 50 to 70 cubic feet strictly suited for lightweight suitcases, lampshades, and 5-mil-bagged mattresses or light boxes—never heavy toolboxes—freeing main floor deck space for upright dressers and dining tables."
+    },
+    {
+      "type": "h2",
+      "text": "Stair-Climbing & Harness Rigging Gear for Garage-Apartment Moves"
+    },
+    {
+      "type": "p",
+      "text": "Because carriage-house furniture must travel down a 12-to-16-step staircase before rolling across an alley or driveway, pairing the right truck size with dedicated stair-handling equipment protects both drywall corners and lower backs:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Alley & Driveway Heavy Rolling — Snap-Loc 1,500-Lb Heavy-Duty Interlocking Plastic Push Cart & E-Track Dolly: Commercial 32\"x20\" deck with 4-inch polyurethane casters that interlocks end-to-end with a second cart to roll long 8-foot sectionals smoothly down long driveways when a 20-ft truck must park out on the main street.",
+        "Stacked Washers, Mini Fridges & Tool Chests — 800-Lb Appliance Hand Truck with Ratchet Belt & Stair-Climber Belt Tracks: Built with an integrated tightening belt and rear rubber stair-glide tracks that walk heavy upright appliances down exterior wood carriage treads one step at a time.",
+        "Narrow Stairwell Dressers & Sofas — Shoulder Dolly LD1000 2-Person Hands-Free Harness Moving System (800-Lb Rated): Ergonomic twin shoulder vests connected by a 12-foot by 5-inch polypropylene lifting strap transfer dresser weight from wrists to shoulders and legs, leaving both hands free to grip handrails and open storm doors."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Choose a 15-Ft Truck Over a 20-Ft Truck if Your Alley Measures Under 12 Feet",
+      "text": "If you have a heavy 1-bedroom or minimalist 2-bedroom carriage apartment (480–580 cu ft) behind a cramped 11-foot rear alley, reserve a 15-ft truck (~22–24 ft long) rather than a 20-footer (~27 ft long). Pulling the 15-ft ramp right up to the garage base avoids a 120-foot front-street carry ($65–$135 fee) while still swallowing every carton with careful floor-to-ceiling stacking."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Alley Clearance & Truck Sizing Check Before Booking"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure Alley Width & Lowest Overhead Utility Drop",
+          "text": "Verify at least 10 feet of lane clearance and 12 feet of overhead wire/branch height—remember standard 15-ft and 20-ft trucks stand 10'6\" to 12'0\" tall."
+        },
+        {
+          "name": "Tally Upstairs Cubic Feet Plus Garage-Bay Storage",
+          "text": "Combine your floor plan baseline (250 cu ft studio, 420 cu ft 1BR, 680 cu ft 2BR) with any bikes, tool racks, or washer/dryer units stored in the lower garage."
+        },
+        {
+          "name": "Add a 20% DIY Buffer Before Picking 10-Ft, 15-Ft, or 20-Ft",
+          "text": "Confirm your adjusted volume fits well under the truck's usable DIY ceiling (340 cu ft for 10-ft, 615 cu ft for 15-ft, 820 cu ft for 20-ft) so you avoid a double-mileage second trip."
+        },
+        {
+          "name": "Match Crew Size to Your Walk-Up Stairs & Long-Carry Distance",
+          "text": "Book 2 movers for 10-ft/15-ft 1BR carriage moves, or upgrade to 3 movers ($175–$235/hr) if a 20-ft truck must stay parked on the front street 100+ feet from your garage stairs."
+        },
+        {
+          "name": "Stage Shoulder Straps, Stair Dolly & 85-Lb Pads at the Landing",
+          "text": "Wrap wooden dressers in 85-lb-per-dozen quilted pads and strap upright appliances onto a stair-track hand truck before lifting down the top exterior step."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Still debating between a 10-ft, 15-ft, or 20-ft truck—or comparing a DIY rental against full-service carriage-house movers? Check your exact cubic feet, truck fees, and crew estimates in our Apartment Moving Cost Calculator or Movers vs. DIY Rental Truck Comparator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 20-ft moving truck fit down a standard residential rear alley behind a carriage house?",
+      "a": "Often no. While a 20-ft truck is roughly 8 feet wide (similar to a 15-ft truck), its 27-foot bumper-to-bumper wheelbase and 12-foot roof height frequently strike backyard garage corners, utility poles, and low residential tree branches on 12-foot alleys. Always walk the alley path with a tape measure before booking anything larger than a 15-ft truck."
+    },
+    {
+      "q": "What is the actual difference in local DIY cost between a 10-ft, 15-ft, and 20-ft rental truck?",
+      "a": "On a 12-mile local move, a 10-ft truck runs $20–$30/day plus $0.99–$1.39/mile, a 15-ft truck runs $30–$40/day plus $1.09–$1.49/mile, and a 20-ft truck runs $40–$55/day plus $1.19–$1.59/mile—with fuel averaging 10 mpg at $3.55/gallon. Upgrading one truck size adds just $12–$20 locally while completely eliminating second-trip mileage risk."
+    },
+    {
+      "q": "How does extra weight from garage-bay items affect interstate moving costs?",
+      "a": "Under FMCSA interstate weight tariffs ($0.22–$0.36/lb at 160 mi, $0.42–$0.64/lb at 600 mi, $0.68–$0.98/lb at 1,800 mi), adding 600 lbs of lower-garage gym plates, steel shelves, and tools adds $250 to $590 to a cross-state bill—even if it fits easily inside the truck."
+    },
+    {
+      "q": "Does parking a larger 20-ft truck on the street trigger a long-carry fee or COI requirement?",
+      "a": "Parking on the front street when the backyard alley is too tight commonly creates a 90-to-150-foot carry past the main house, triggering a $65–$135 long-carry surcharge and extra hourly carry time (subject to the standard 1-hour travel fee or California Double Drive Time). Private homeowners rarely require a formal COI unless an HOA manages the shared private lane."
+    },
+    {
+      "q": "Should I still use 85-lb blankets, 5-mil mattress bags, and 32-ECT/48-ECT boxes inside a smaller 10-ft or 15-ft truck?",
+      "a": "Yes—tight 10-ft and 15-ft cargo boxes force furniture and cartons right against steel E-track rails and wheel wells. Wrap wood furniture in 85-lb-per-dozen quilted pads, seal beds inside 5-mil mattress bags before stepping down outdoor garage stairs, and keep dense items inside 32-ECT small boxes (upgrading to 48-ECT double-wall cartons for heavy dish packs)."
+    }
+  ],
+  "amazonProductIds": [
+    "snap-loc-1-500-lb-heavy-duty-interlocking-plastic-push-cart-and-",
+    "800-lb-appliance-hand-truck-with-ratchet-belt-and-stair-climber-",
+    "shoulder-dolly-ld1000-2-person-hands-free-harness-moving-system-"
+  ],
+  "related": [
+    "/moving-cost-by-apartment-size/",
+    "/moving-cost-by-apartment-size/carriage-house-garage-apartment-box-count-and-packing-list/",
+    "/moving-cost-by-apartment-size/accessory-dwelling-unit-adu-casita-moving-cost/",
+    "/moving-cost-by-apartment-size/accessory-dwelling-unit-adu-casita-truck-size-and-cubic-feet/",
+    "/moving-dollies-straps-and-sliders/best-2-person-furniture-lifting-straps-for-walk-up-stairs/"
+  ]
+}
